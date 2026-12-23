@@ -1,0 +1,51 @@
+{
+ "_about": "The first night is written by hand: Hedwig comes for tomorrow's papers, a tram driver sits at her table, and the closing dish ends the night. The second night is built by the engine from the calendar.",
+ "clock": {
+  "open": 0,
+  "lastOrders": 150,
+  "close": 180,
+  "closingFrom": 90
+ },
+ "nights": [
+  {
+   "n": 1,
+   "day": "fri",
+   "weather": "snow",
+   "deg": -2,
+   "cold": true,
+   "start": 8,
+   "tutorial": true,
+   "intro": "intro",
+   "arrivals": [
+    {
+     "who": "hedwig",
+     "at": 12,
+     "greet": "hedwig-1-door",
+     "shime": "hedwig-buchteln",
+     "billAt": 120,
+     "rounds": [
+      {
+       "scene": "hedwig-1-order",
+       "eat": 6
+      },
+      {
+       "choose": "food",
+       "eat": 10
+      }
+     ]
+    },
+    {
+     "who": "tram",
+     "after": "seated:hedwig",
+     "delay": 4,
+     "order": 0,
+     "eat": 10
+    }
+   ],
+   "conversations": [
+    "conv-hedwig-tram"
+   ],
+   "next": "next.n1"
+  }
+ ]
+}

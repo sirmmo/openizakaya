@@ -1,0 +1,45 @@
+{
+ "id": "conv-hedwig-tram",
+ "cast": [
+  "tram",
+  "hedwig"
+ ],
+ "overheard": true,
+ "pair": [
+  "tram",
+  "hedwig"
+ ],
+ "budget": 8,
+ "teaser": {
+  "en": "“…nineteen seventy-eight, the timetable page…”",
+  "it": "“…millenovecentosettantotto, la pagina degli orari…”"
+ },
+ "lines": [
+  {
+   "id": "nf-ht-01",
+   "who": "tram",
+   "en": "Tomorrow’s paper already? I keep an old one in my locker. Nineteen seventy-eight.",
+   "it": "Già il giornale di domani? Io ne tengo uno vecchio nell’armadietto. Millenovecentosettantotto."
+  },
+  {
+   "id": "nf-ht-02",
+   "who": "tram",
+   "en": "The timetable page. Line 38, last car at 25:10. Twenty-five! I’ve driven that line since.",
+   "it": "La pagina degli orari. Linea 38, ultima corsa alle 25:10. Venticinque! Da allora guido quella linea.",
+   "note": "t_misprint"
+  },
+  {
+   "id": "nf-ht-03",
+   "who": "hedwig",
+   "en": "Twenty-five past midnight. Hm. Someone was tired that night.",
+   "it": "Venticinque dopo mezzanotte. Mh. Qualcuno era stanco, quella notte."
+  },
+  {
+   "id": "nf-ht-04",
+   "who": "hedwig",
+   "en": "I set those pages. Thirty years of timetables, for a Vienna daily.",
+   "it": "Quelle pagine le componevo io. Trent’anni di orari, per un quotidiano di Vienna.",
+   "note": "h_misprint"
+  }
+ ]
+}

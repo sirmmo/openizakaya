@@ -1,0 +1,12 @@
+{
+ "_about": "Every file in this folder.",
+ "scenes": [
+  "conv-hedwig-tram",
+  "finale",
+  "hedwig-1-door",
+  "hedwig-1-order",
+  "hedwig-2-misprint",
+  "hedwig-buchteln",
+  "intro"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "_about": "Two played weeks of one night each (Friday). Between them, market day. 'span' 1: each played week stands for itself; the Nachtfalter's other five nights each week are the nights you didn't see.",
+ "seasons": {
+  "winter": {
+   "en": "winter",
+   "it": "inverno"
+  }
+ },
+ "days": [
+  "fri"
+ ],
+ "coldBelow": 2,
+ "weeks": [
+  {
+   "w": 1,
+   "season": "winter",
+   "label": {
+    "en": "early January",
+    "it": "inizio gennaio"
+   },
+   "span": 1,
+   "nights": [
+    {
+     "day": "fri",
+     "weather": "snow",
+     "deg": -2
+    }
+   ]
+  },
+  {
+   "w": 2,
+   "season": "winter",
+   "label": {
+    "en": "mid January",
+    "it": "metà gennaio"
+   },
+   "span": 1,
+   "nights": [
+    {
+     "day": "fri",
+     "weather": "clear",
+     "deg": 1
+    }
+   ]
+  }
+ ],
+ "eventRules": {},
+ "economy": {
+  "_about": "Euro. Rent and bills by the week.",
+  "weekly": {
+   "rent": 160,
+   "bills": 40
+  },
+  "offNightFactor": 0.7,
+  "ingredientShare": 0.3,
+  "overdraft": -200,
+  "offNightFloor": 60
+ },
+ "walkins": {
+  "fri": 2
+ }
+}

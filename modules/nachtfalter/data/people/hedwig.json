@@ -1,0 +1,241 @@
+{
+ "_about": "Hedwig Aschauer, a retired typesetter who comes for tomorrow's papers. Two beats: the first night (written by hand), then the misprint.",
+ "id": "hedwig",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#e3b48f",
+   "hair": "#c9c4b8",
+   "coat": "#5a3a24",
+   "band": "#9fae5a"
+  },
+  "name": {
+   "en": "Hedwig",
+   "it": "Hedwig"
+  },
+  "full": {
+   "en": "Hedwig Aschauer",
+   "it": "Hedwig Aschauer"
+  },
+  "role": {
+   "en": "retired typesetter, 74, here for tomorrow’s papers",
+   "it": "tipografa in pensione, 74 anni, qui per i giornali di domani"
+  },
+  "topics": [
+   "print",
+   "city",
+   "night"
+  ],
+  "traits": [],
+  "seat": 3,
+  "patience": 4,
+  "drink": "melange",
+  "likes": {
+   "items": [
+    "strudel"
+   ],
+   "tags": [
+    "sweet"
+   ],
+   "option": "lang"
+  },
+  "dislikes": {
+   "tags": [
+    "hearty"
+   ]
+  },
+  "likesText": {
+   "en": "a long Melange, Apfelstrudel",
+   "it": "una Melange lunga, lo strudel"
+  },
+  "dislikesText": {
+   "en": "anything heavy at night",
+   "it": "le cose pesanti, di notte"
+  },
+  "remember": {
+   "firstOption": "hedwig_first",
+   "is": "lang",
+   "line": {
+    "en": "long, like last time",
+    "it": "lunga, come l’altra volta"
+   }
+  },
+  "barks": {
+   "good": [
+    {
+     "id": "nf-he-good1",
+     "en": "Just right. Set in the right type.",
+     "it": "Giusto. Composto nel carattere giusto."
+    }
+   ],
+   "ok": [
+    {
+     "id": "nf-he-ok1",
+     "en": "That will do.",
+     "it": "Va bene così."
+    }
+   ],
+   "bad": [
+    {
+     "id": "nf-he-bad1",
+     "en": "Hm. Not tonight’s edition.",
+     "it": "Mh. Non è l’edizione di stasera."
+    }
+   ],
+   "temp": [
+    {
+     "id": "nf-he-temp1",
+     "en": "Long, like last time. You remembered.",
+     "it": "Lunga, come l’altra volta. Se lo ricorda."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "nf-he-tempoff1",
+     "en": "Short? I’m in no hurry, dear.",
+     "it": "Corta? Non ho fretta, cara."
+    }
+   ],
+   "wait": [
+    {
+     "id": "nf-he-wait1",
+     "en": "The papers wait. So can I.",
+     "it": "I giornali aspettano. Anch’io."
+    }
+   ],
+   "hello": [
+    {
+     "id": "nf-he-hello1",
+     "en": "Evening, Vera. Are the papers in?",
+     "it": "Buonasera, Vera. Sono arrivati i giornali?"
+    }
+   ],
+   "cold": [
+    {
+     "id": "nf-he-cold1",
+     "en": "It has gone cold. Like the news.",
+     "it": "Si è freddato. Come le notizie."
+    }
+   ],
+   "soldout": [
+    {
+     "id": "nf-he-so1",
+     "en": "Then surprise me.",
+     "it": "Allora mi sorprenda."
+    }
+   ],
+   "leave": [
+    {
+     "id": "nf-he-leave1",
+     "en": "Until Friday.",
+     "it": "A venerdì."
+    }
+   ]
+  }
+ },
+ "notes": [
+  {
+   "id": "h_misprint",
+   "about": "hedwig",
+   "subject": "misprint",
+   "en": "Hedwig set the timetables for a Vienna daily for thirty years, and still remembers one misprint.",
+   "it": "Hedwig ha composto gli orari per un quotidiano di Vienna per trent’anni, e ricorda ancora un refuso."
+  }
+ ],
+ "joins": [
+  {
+   "id": "misprint",
+   "kind": "question",
+   "who": "hedwig",
+   "notes": [
+    "h_misprint",
+    "t_misprint"
+   ],
+   "scene": "hedwig-2-misprint",
+   "en": "Ask Hedwig about the 1978 timetable misprint.",
+   "it": "Chiedi a Hedwig del refuso nell’orario del 1978.",
+   "short": {
+    "en": "Ask about the misprint",
+    "it": "Chiedi del refuso"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "fri"
+  ],
+  "from": 1,
+  "at": [
+   14,
+   24
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "hedwig-1",
+    "title": {
+     "en": "Tomorrow’s papers",
+     "it": "I giornali di domani"
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "authored": true,
+    "main": "hedwig-1-order",
+    "summary": {
+     "en": "She comes in from the snow for the morning editions.",
+     "it": "Entra dalla neve per le edizioni del mattino."
+    }
+   },
+   {
+    "n": 2,
+    "id": "hedwig-2",
+    "title": {
+     "en": "The misprint",
+     "it": "Il refuso"
+    },
+    "weeks": [
+     2,
+     2
+    ],
+    "needs": [
+     "join:misprint"
+    ],
+    "visit": {
+     "question": "misprint"
+    },
+    "main": "hedwig-2-misprint",
+    "summary": {
+     "en": "The tram driver’s page was her mistake, and she is glad someone kept it.",
+     "it": "La pagina del tranviere era un suo errore, ed è contenta che qualcuno l’abbia tenuta."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:hedwig-2"
+  ]
+ },
+ "postcards": {
+  "resolved": {
+   "en": "Dear Vera, I have framed the tram driver’s page. A misprint, kept for forty years by a stranger: that is a kind of fame. Your cup is on the shelf; keep it warm. Hedwig",
+   "it": "Cara Vera, ho incorniciato la pagina del tranviere. Un refuso tenuto quarant’anni da uno sconosciuto: è una specie di gloria. La mia tazza è sullo scaffale; tienila calda. Hedwig"
+  },
+  "open": {
+   "en": "Dear Vera, the papers still come in at ten. I still read them at your table. Hedwig",
+   "it": "Cara Vera, i giornali arrivano ancora alle dieci. Li leggo ancora al tuo tavolo. Hedwig"
+  },
+  "drifted": {
+   "en": "Dear Vera, I read the papers at home now. Hedwig",
+   "it": "Cara Vera, ormai leggo i giornali a casa. Hedwig"
+  }
+ },
+ "bottle": {
+  "item": "melange",
+  "label": {
+   "en": "Hedwig — a long Melange. Table one, by the papers.",
+   "it": "Hedwig — una Melange lunga. Primo tavolo, vicino ai giornali."
+  }
+ },
+ "conversations": []
+}

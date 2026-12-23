@@ -1,0 +1,22 @@
+{
+ "_about": "One upgrade, bought on market day.",
+ "upgrades": [
+  {
+   "id": "second_group",
+   "price": 120,
+   "effects": {
+    "slots": {
+     "machine": 1
+    }
+   },
+   "name": {
+    "en": "A second group head",
+    "it": "Un secondo gruppo"
+   },
+   "effect": {
+    "en": "two coffees at once",
+    "it": "due caffè insieme"
+   }
+  }
+ ]
+}

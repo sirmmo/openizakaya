@@ -1,0 +1,57 @@
+{
+ "id": "hedwig-1-order",
+ "cast": [
+  "hedwig"
+ ],
+ "budget": 6,
+ "beat": "hedwig-1",
+ "lines": [
+  {
+   "id": "nf-h1o-01",
+   "who": "narr",
+   "en": "A glass of water arrives by itself, as it always does here.",
+   "it": "Arriva da solo un bicchiere d’acqua, come sempre qui."
+  },
+  {
+   "id": "nf-h1o-02",
+   "who": "hedwig",
+   "en": "A Melange. Long, please: I read slowly.",
+   "it": "Una Melange. Lunga, per favore: leggo piano."
+  },
+  {
+   "id": "nf-h1o-03",
+   "choice": [
+    {
+     "id": "nf-h1o-c1",
+     "en": "“Long it is.”",
+     "it": "«Lunga, allora.»",
+     "tag": {
+      "en": "as she likes it",
+      "it": "come le piace"
+     },
+     "set": {
+      "wants": [
+       "melange"
+      ],
+      "option": "lang"
+     }
+    },
+    {
+     "id": "nf-h1o-c2",
+     "en": "“Try it short tonight, it’s cold.”",
+     "it": "«Stasera la provi corta, fa freddo.»",
+     "tag": {
+      "en": "a suggestion",
+      "it": "un suggerimento"
+     },
+     "set": {
+      "wants": [
+       "melange"
+      ],
+      "option": "kurz"
+     }
+    }
+   ]
+  }
+ ]
+}

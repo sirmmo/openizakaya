@@ -1,0 +1,127 @@
+{
+ "_about": "The sample's own interface words; everything else comes from the engine's lang/ui.json.",
+ "title.sub": {
+  "en": "A coffee house that stays open late, somewhere in Vienna.",
+  "it": "Un caffè che resta aperto fino a tardi, da qualche parte a Vienna."
+ },
+ "title.goal": {
+  "en": "Two Fridays at the Nachtfalter: seat people well, listen, and someone may leave her cup on your shelf.",
+  "it": "Due venerdì al Nachtfalter: fai sedere bene la gente, ascolta, e forse qualcuno lascerà la sua tazza sul tuo scaffale."
+ },
+ "title.year": {
+  "en": "A sample of OpenIzakaya: two nights, one regular.",
+  "it": "Un esempio di OpenIzakaya: due notti, una cliente fissa."
+ },
+ "day.fri": {
+  "en": "Friday",
+  "it": "venerdì"
+ },
+ "goal.n1": {
+  "en": "Tonight: seat Hedwig, listen to her table, and offer the Buchteln late.",
+  "it": "Stanotte: fai sedere Hedwig, ascolta il suo tavolo, e più tardi offri le Buchteln."
+ },
+ "goal.final": {
+  "en": "Tonight: the last Friday of the sample.",
+  "it": "Stanotte: l’ultimo venerdì dell’esempio."
+ },
+ "next.n1": {
+  "en": "Tomorrow is market day: the sums, the board and the market. Then Friday again.",
+  "it": "Domani è giorno di mercato: i conti, la lavagna e il mercato. Poi di nuovo venerdì."
+ },
+ "stage.stranger": {
+  "en": "a stranger",
+  "it": "una sconosciuta"
+ },
+ "stage.familiar": {
+  "en": "a familiar face",
+  "it": "un volto noto"
+ },
+ "stage.stammgast": {
+  "en": "Stammgast, with her own cup",
+  "it": "Stammgast, con la sua tazza"
+ },
+ "topic.print": {
+  "en": "print",
+  "it": "la stampa"
+ },
+ "topic.city": {
+  "en": "the city",
+  "it": "la città"
+ },
+ "topic.night": {
+  "en": "night work",
+  "it": "il lavoro di notte"
+ },
+ "topic.music": {
+  "en": "music",
+  "it": "la musica"
+ },
+ "tag.sweet": {
+  "en": "sweet",
+  "it": "dolce"
+ },
+ "tag.light": {
+  "en": "light",
+  "it": "leggero"
+ },
+ "tag.hearty": {
+  "en": "hearty",
+  "it": "sostanzioso"
+ },
+ "tag.warming": {
+  "en": "warming",
+  "it": "scalda"
+ },
+ "tag.cooling": {
+  "en": "cooling",
+  "it": "rinfresca"
+ },
+ "weather.snow": {
+  "en": "snow, {deg}°",
+  "it": "neve, {deg}°"
+ },
+ "weather.clear": {
+  "en": "clear, {deg}°",
+  "it": "sereno, {deg}°"
+ },
+ "weather.cold": {
+  "en": "a cold night",
+  "it": "notte fredda"
+ },
+ "season.winter": {
+  "en": "winter",
+  "it": "inverno"
+ },
+ "sun.stall.baker": {
+  "en": "from the baker",
+  "it": "dal fornaio"
+ },
+ "sun.stall.butcher": {
+  "en": "from the butcher",
+  "it": "dal macellaio"
+ },
+ "help.1": {
+  "en": "You are Vera. The Nachtfalter is open from 21:00 to midnight.",
+  "it": "Sei Vera. Il Nachtfalter è aperto dalle 21 a mezzanotte."
+ },
+ "help.2": {
+  "en": "Greet whoever comes in, seat them, take the order, choose how the coffee is pulled, serve when it’s ready, bring the bill.",
+  "it": "Accogli chi entra, fallo sedere, prendi l’ordine, scegli come tirare il caffè, servi quando è pronto, porta il conto."
+ },
+ "help.3": {
+  "en": "People at the same table talk. Listen, and what you hear goes in your notebook; two notes on one subject make a question.",
+  "it": "Chi siede allo stesso tavolo parla. Ascolta: quello che senti va nel taccuino; due appunti sullo stesso argomento fanno una domanda."
+ },
+ "help.4": {
+  "en": "Getting someone drunk leads nowhere: the tea counts as much as the wine.",
+  "it": "Ubriacare qualcuno non porta a niente: la tisana vale quanto il vino."
+ },
+ "cr.1": {
+  "en": "Café Nachtfalter is the sample module of the OpenIzakaya engine. Everything in it is made up.",
+  "it": "Café Nachtfalter è il modulo d’esempio del motore OpenIzakaya. È tutto inventato."
+ },
+ "cr.2": {
+  "en": "No bought art: every picture is the engine’s own stand-in drawing.",
+  "it": "Nessuna grafica comprata: ogni immagine è un disegno sostitutivo del motore."
+ }
+}

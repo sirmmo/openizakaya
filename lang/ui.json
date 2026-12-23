@@ -1,0 +1,1942 @@
+{
+ "_about": {
+  "en": "OpenIzakaya's own interface words (written for the engine, CC0-1.0), used for whatever a module's ui.json leaves out. {host}, {venue}, {cover}, {closing}, {cur} and {nights} are filled in from the module.",
+  "it": "Le parole d'interfaccia di OpenIzakaya (scritte per il motore, CC0-1.0), per quello che il ui.json di un modulo non dice."
+ },
+ "title.continueDone": {
+  "en": "Show the ending again",
+  "it": "Rivedi il finale"
+ },
+ "title.continue2": {
+  "en": "Continue: night {n} of {of} ({day})",
+  "it": "Continua: notte {n} di {of} ({day})"
+ },
+ "title.continueEnding": {
+  "en": "Continue: the end of the year",
+  "it": "Continua: la fine dell’anno"
+ },
+ "title.continueSunday": {
+  "en": "Continue: market day after week {w}",
+  "it": "Continua: giorno di mercato dopo la settimana {w}"
+ },
+ "title.new": {
+  "en": "Start a new game",
+  "it": "Nuova partita"
+ },
+ "title.load": {
+  "en": "Saved games",
+  "it": "Salvataggi"
+ },
+ "title.settings": {
+  "en": "Settings",
+  "it": "Impostazioni"
+ },
+ "title.glossary": {
+  "en": "Glossary",
+  "it": "Glossario"
+ },
+ "title.help": {
+  "en": "How it works",
+  "it": "Come si gioca"
+ },
+ "title.credits": {
+  "en": "Credits",
+  "it": "Riconoscimenti"
+ },
+ "title.lang": {
+  "en": "Language",
+  "it": "Lingua"
+ },
+ "title.standin": {
+  "en": "No art packs loaded: the pictures are stand-in drawings.",
+  "it": "Nessun pacchetto grafico: le immagini sono disegni provvisori."
+ },
+ "title.newConfirm": {
+  "en": "Start again from the first night? The autosave is overwritten when that night ends.",
+  "it": "Ricominciare dalla prima notte? Il salvataggio automatico verrà sostituito alla fine di quella notte."
+ },
+ "title.yes": {
+  "en": "Start again",
+  "it": "Ricomincia"
+ },
+ "title.no": {
+  "en": "Keep playing",
+  "it": "Continua a giocare"
+ },
+ "title.sub": {
+  "en": "A night behind the counter.",
+  "it": "Una notte dietro il banco."
+ },
+ "title.goal": {
+  "en": "Seat people well, serve them, and listen: strangers become regulars.",
+  "it": "Fai sedere bene la gente, servila e ascolta: gli sconosciuti diventano clienti fissi."
+ },
+ "title.year": {
+  "en": "{nights} nights.",
+  "it": "{nights} notti."
+ },
+ "top.hours": {
+  "en": "opening hours",
+  "it": "orario di apertura"
+ },
+ "top.tonight": {
+  "en": "tonight: {cur}{t}",
+  "it": "stanotte: {cur}{t}"
+ },
+ "top.till": {
+  "en": "money in the till",
+  "it": "soldi in cassa"
+ },
+ "top.attention": {
+  "en": "Attention",
+  "it": "Attenzione"
+ },
+ "top.attentionShort": {
+  "en": "Ears",
+  "it": "Orecchie"
+ },
+ "top.attentionHelp": {
+  "en": "{n} left: how many more conversations you can follow tonight",
+  "it": "ne restano {n}: quante conversazioni puoi ancora seguire stanotte"
+ },
+ "top.attentionFree": {
+  "en": "listening costs nothing",
+  "it": "ascoltare non costa niente"
+ },
+ "top.wait": {
+  "en": "Wait ▸▸",
+  "it": "Aspetta ▸▸"
+ },
+ "top.waitHelp": {
+  "en": "Let time pass until something needs you",
+  "it": "Lascia passare il tempo finché serve qualcosa"
+ },
+ "top.notebook": {
+  "en": "Notebook",
+  "it": "Taccuino"
+ },
+ "top.menu": {
+  "en": "Menu",
+  "it": "Menu"
+ },
+ "top.nightOf": {
+  "en": "{day} · night {n} of {of}",
+  "it": "{day} · notte {n} di {of}"
+ },
+ "guide.now": {
+  "en": "Now:",
+  "it": "Ora:"
+ },
+ "guide.greet": {
+  "en": "{who} is at the door: tap Welcome.",
+  "it": "{who} è alla porta: tocca Benvenuto."
+ },
+ "guide.seat": {
+  "en": "choose a seat for {who}. Seat {seat} works.",
+  "it": "scegli un posto per {who}. Il {seat} va bene."
+ },
+ "guide.seatFav": {
+  "en": "seat {who} at seat {seat}: it is their usual one.",
+  "it": "fai sedere {who} al posto {seat}: è il suo solito."
+ },
+ "guide.seatShare": {
+  "en": "seat {who} at {seat}, beside {other}: both care about “{topic}”.",
+  "it": "fai sedere {who} al {seat}, accanto a {other}: a entrambi interessa «{topic}»."
+ },
+ "guide.seatClash": {
+  "en": "keep {who} away from {other}, they would not get along: try seat {seat}.",
+  "it": "tieni {who} lontano da {other}, non andrebbero d’accordo: prova il posto {seat}."
+ },
+ "guide.seatPartner": {
+  "en": "{who} came with {other}: seat them together, at {seat}.",
+  "it": "{who} è venuto con {other}: falli sedere vicini, al {seat}."
+ },
+ "guide.seatTalk": {
+  "en": "seat {who} at {seat}, beside {other}: they have something to tell each other tonight.",
+  "it": "fai sedere {who} al {seat}, accanto a {other}: stanotte hanno qualcosa da dirsi."
+ },
+ "guide.serve": {
+  "en": "{item} is ready for {who}: tap Serve at seat {seat}.",
+  "it": "{item} è pronto per {who}: tocca Servi al posto {seat}."
+ },
+ "guide.listen": {
+  "en": "seats {a} and {b} are talking. Tap the overheard bubble to listen.",
+  "it": "i posti {a} e {b} chiacchierano. Tocca la nuvoletta per ascoltare."
+ },
+ "guide.bill": {
+  "en": "{who} would like to pay: tap Bill at seat {seat}.",
+  "it": "{who} vuole pagare: tocca Conto al posto {seat}."
+ },
+ "guide.order": {
+  "en": "{who} is ready to order: tap Order at seat {seat}.",
+  "it": "{who} è pronto a ordinare: tocca Ordina al posto {seat}."
+ },
+ "guide.join": {
+  "en": "two notes share a subject ({subject}): open the notebook and join them.",
+  "it": "due appunti hanno lo stesso argomento ({subject}): apri il taccuino e uniscili."
+ },
+ "guide.ask": {
+  "en": "you have a question for {who}: tap Ask at seat {seat}.",
+  "it": "hai una domanda per {who}: tocca Chiedi al posto {seat}."
+ },
+ "guide.gesture": {
+  "en": "you have something to offer {who}: tap Offer at seat {seat}.",
+  "it": "hai qualcosa da offrire a {who}: tocca Offri al posto {seat}."
+ },
+ "guide.shime": {
+  "en": "it is late: offer {who} {closing}, the dish that closes the night, at seat {seat}.",
+  "it": "è tardi: offri a {who} {closing}, il piatto che chiude la notte, al posto {seat}."
+ },
+ "guide.close": {
+  "en": "everyone has gone and nobody else is coming. Tap Close at the door.",
+  "it": "sono andati via tutti e non arriverà nessun altro. Tocca Chiudi alla porta."
+ },
+ "guide.cooking": {
+  "en": "{item} for {who} needs {mins} more min. Tap Wait ▸▸ if nothing else needs you.",
+  "it": "{item} per {who} vuole ancora {mins} min. Tocca Aspetta ▸▸ se non c’è altro da fare."
+ },
+ "guide.eating": {
+  "en": "people are eating and drinking. Tap Wait ▸▸.",
+  "it": "si mangia e si beve. Tocca Aspetta ▸▸."
+ },
+ "guide.smoke": {
+  "en": "someone stepped outside to smoke (never indoors) and will be back. Tap Wait ▸▸.",
+  "it": "qualcuno è uscito a fumare (mai dentro) e tornerà. Tocca Aspetta ▸▸."
+ },
+ "guide.quiet": {
+  "en": "nobody yet. Tap Wait ▸▸ for the next guest.",
+  "it": "ancora nessuno. Tocca Aspetta ▸▸ per il prossimo cliente."
+ },
+ "guide.full": {
+  "en": "every seat is taken: {who} waits. A bill paid frees a seat.",
+  "it": "tutti i posti sono occupati: {who} aspetta. Un conto pagato libera un posto."
+ },
+ "guide.scene": {
+  "en": "read on, and tap Continue.",
+  "it": "leggi e tocca Continua."
+ },
+ "guide.sheet": {
+  "en": "pick what to serve, then Send.",
+  "it": "scegli cosa servire, poi Manda."
+ },
+ "guide.nightCard": {
+  "en": "tap Open to begin the night.",
+  "it": "tocca Apri per cominciare la notte."
+ },
+ "guide.tip": {
+  "en": "read it, then tap OK.",
+  "it": "leggi, poi tocca OK."
+ },
+ "guide.notebook": {
+  "en": "join two matching notes, or close the notebook (✕).",
+  "it": "unisci due appunti gemelli, o chiudi il taccuino (✕)."
+ },
+ "guide.overlay": {
+  "en": "close this (✕) to get back to the room.",
+  "it": "chiudi qui (✕) per tornare in sala."
+ },
+ "night.start": {
+  "en": "Open ▸",
+  "it": "Apri ▸"
+ },
+ "night.card2": {
+  "en": "{day}, {season} · {weather}",
+  "it": "{day}, {season} · {weather}"
+ },
+ "night.expect": {
+  "en": "You may see: {names}.",
+  "it": "Potresti vedere: {names}."
+ },
+ "night.quick": {
+  "en": "Let it run on its own",
+  "it": "Lascia andare da sola"
+ },
+ "night.quietHint": {
+  "en": "Nobody has a story ready tonight: play it, or let it run and read the ledger.",
+  "it": "Stanotte nessuno ha una storia pronta: giocala, o lasciala andare e leggi i conti."
+ },
+ "night.quiet": {
+  "en": "A slow start: it is already {time}.",
+  "it": "Un inizio lento: sono già le {time}."
+ },
+ "night.boardList": {
+  "en": "On the board tonight (portions left)",
+  "it": "Sulla lavagna stanotte (porzioni rimaste)"
+ },
+ "goal.event": {
+  "en": "Tonight is not like other nights. Follow the Now: line.",
+  "it": "Stanotte non è come le altre. Segui la riga Ora:."
+ },
+ "goal.quiet": {
+  "en": "Tonight: an ordinary night. Serve well and listen.",
+  "it": "Stanotte: una notte qualunque. Servi bene e ascolta."
+ },
+ "goal.story": {
+  "en": "Tonight: {names} has something to share. Seat them well and listen.",
+  "it": "Stanotte: {names} ha qualcosa da raccontare. Fallo sedere bene e ascolta."
+ },
+ "goal.storyMany": {
+  "en": "Tonight: {names} and {last} have something to share.",
+  "it": "Stanotte: {names} e {last} hanno qualcosa da raccontare."
+ },
+ "goal.final": {
+  "en": "Tonight: the last night of the year.",
+  "it": "Stanotte: l’ultima notte dell’anno."
+ },
+ "bub.greet": {
+  "en": "Welcome",
+  "it": "Benvenuto"
+ },
+ "bub.seatHere": {
+  "en": "Sit here",
+  "it": "Siediti qui"
+ },
+ "bub.order": {
+  "en": "Order",
+  "it": "Ordina"
+ },
+ "bub.ready": {
+  "en": "Serve",
+  "it": "Servi"
+ },
+ "bub.bill": {
+  "en": "Bill",
+  "it": "Conto"
+ },
+ "bub.ask": {
+  "en": "? Ask",
+  "it": "? Chiedi"
+ },
+ "bub.gesture": {
+  "en": "Offer {item}",
+  "it": "Offri {item}"
+ },
+ "bub.shime": {
+  "en": "{closing}",
+  "it": "{closing}"
+ },
+ "bub.out": {
+  "en": "outside for a smoke",
+  "it": "fuori a fumare"
+ },
+ "bub.overheard": {
+  "en": "Overheard · seats {a} and {b}",
+  "it": "Si sente · posti {a} e {b}"
+ },
+ "bub.overheardCost": {
+  "en": "uses 1 attention ({left} left)",
+  "it": "costa 1 attenzione (ne restano {left})"
+ },
+ "bub.overheardFree": {
+  "en": "free to listen",
+  "it": "ascoltare è gratis"
+ },
+ "bub.noAttention": {
+  "en": "no attention left",
+  "it": "attenzione finita"
+ },
+ "bub.noren": {
+  "en": "Close",
+  "it": "Chiudi"
+ },
+ "bub.cooking": {
+  "en": "{mins}′",
+  "it": "{mins}′"
+ },
+ "bub.more": {
+  "en": "+{n} waiting",
+  "it": "+{n} in attesa"
+ },
+ "hint.share": {
+  "en": "beside {other}: “{topics}”",
+  "it": "accanto a {other}: «{topics}»"
+ },
+ "hint.clash": {
+  "en": "beside {other}: {why}",
+  "it": "accanto a {other}: {why}"
+ },
+ "hint.fav": {
+  "en": "their usual seat",
+  "it": "il suo posto"
+ },
+ "hint.draught": {
+  "en": "cold from the door",
+  "it": "freddo dalla porta"
+ },
+ "hint.talk": {
+  "en": "✓ a conversation",
+  "it": "✓ una conversazione"
+ },
+ "hint.partner": {
+  "en": "✓ together",
+  "it": "✓ insieme"
+ },
+ "legend.patience": {
+  "en": "patience: how long they will still wait",
+  "it": "pazienza: quanto aspettano ancora"
+ },
+ "legend.patienceOff": {
+  "en": "patience is off: nobody is in a hurry",
+  "it": "pazienza spenta: nessuno ha fretta"
+ },
+ "legend.seat": {
+  "en": "③ seat",
+  "it": "③ posto"
+ },
+ "legend.arrows": {
+  "en": "◀ ▶ move along the room",
+  "it": "◀ ▶ scorri la sala"
+ },
+ "legend.emi": {
+  "en": "{Host}, at work: that is you",
+  "it": "{Host}, al lavoro: sei tu"
+ },
+ "edge.door": {
+  "en": "at the door",
+  "it": "alla porta"
+ },
+ "edge.leaving": {
+  "en": "on the way out",
+  "it": "se ne va"
+ },
+ "edge.toSeat": {
+  "en": "to seat {seat}",
+  "it": "verso il posto {seat}"
+ },
+ "edge.walking": {
+  "en": "walking",
+  "it": "cammina"
+ },
+ "panel.orders": {
+  "en": "Guests",
+  "it": "Clienti"
+ },
+ "panel.ordersSub": {
+  "en": "{n} seated",
+  "it": "{n} seduti"
+ },
+ "panel.kitchen": {
+  "en": "Kitchen",
+  "it": "Cucina"
+ },
+ "panel.kitchenSub": {
+  "en": "things cook while you work",
+  "it": "si cucina mentre lavori"
+ },
+ "panel.notes": {
+  "en": "Notebook",
+  "it": "Taccuino"
+ },
+ "panel.notesTab": {
+  "en": "Notes",
+  "it": "Appunti"
+ },
+ "panel.notesSub": {
+  "en": "{n} tonight",
+  "it": "{n} stanotte"
+ },
+ "panel.noOne": {
+  "en": "Nobody has come in yet.",
+  "it": "Non è ancora entrato nessuno."
+ },
+ "panel.notesEmpty": {
+  "en": "Empty for now: what matters in what you hear is written here.",
+  "it": "Vuoto, per ora: quello che conta di ciò che senti finisce qui."
+ },
+ "panel.joinHint": {
+  "en": "Two notes on one subject join into a question or a gesture.",
+  "it": "Due appunti sullo stesso argomento diventano una domanda o un gesto."
+ },
+ "panel.openNotebook": {
+  "en": "Open the notebook",
+  "it": "Apri il taccuino"
+ },
+ "panel.matches": {
+  "en": "{n} ready to join",
+  "it": "{n} da unire"
+ },
+ "tab.ready": {
+  "en": "ready",
+  "it": "pronto"
+ },
+ "tab.join": {
+  "en": "join",
+  "it": "unisci"
+ },
+ "st.door": {
+  "en": "at the door",
+  "it": "alla porta"
+ },
+ "st.seating": {
+  "en": "looking for a seat",
+  "it": "cerca posto"
+ },
+ "st.settling": {
+  "en": "sitting down: {cover}",
+  "it": "si siede: {cover}"
+ },
+ "st.order": {
+  "en": "ready to order",
+  "it": "pronto a ordinare"
+ },
+ "st.waiting": {
+  "en": "waiting",
+  "it": "aspetta"
+ },
+ "st.eating": {
+  "en": "eating and drinking",
+  "it": "mangia e beve"
+ },
+ "st.done": {
+  "en": "staying a while",
+  "it": "si trattiene"
+ },
+ "st.bill": {
+  "en": "wants to pay",
+  "it": "vuole pagare"
+ },
+ "st.leaving": {
+  "en": "leaving",
+  "it": "esce"
+ },
+ "st.out": {
+  "en": "outside for a smoke",
+  "it": "fuori a fumare"
+ },
+ "st.gone": {
+  "en": "gone",
+  "it": "andato"
+ },
+ "kit.free": {
+  "en": "idle",
+  "it": "libera"
+ },
+ "kit.slots": {
+  "en": "{busy}/{slots} busy",
+  "it": "{busy}/{slots} occupati"
+ },
+ "kit.queued": {
+  "en": "queued",
+  "it": "in coda"
+ },
+ "kit.mins": {
+  "en": "{mins} min",
+  "it": "{mins} min"
+ },
+ "kit.portions": {
+  "en": "{item}: {n} of {of} left",
+  "it": "{item}: {n} su {of}"
+ },
+ "kit.for": {
+  "en": "for {who}",
+  "it": "per {who}"
+ },
+ "kit.off": {
+  "en": "not working tonight",
+  "it": "spenta stanotte"
+ },
+ "kit.stock": {
+  "en": "Portions left",
+  "it": "Porzioni rimaste"
+ },
+ "btn.serve": {
+  "en": "Serve",
+  "it": "Servi"
+ },
+ "btn.close": {
+  "en": "Close",
+  "it": "Chiudi"
+ },
+ "station.counter": {
+  "en": "Counter",
+  "it": "Banco"
+ },
+ "station.counter.sub": {
+  "en": "served at once",
+  "it": "servito subito"
+ },
+ "sheet.title": {
+  "en": "Seat {seat} · {Who} orders",
+  "it": "Posto {seat} · {Who} ordina"
+ },
+ "sheet.wants": {
+  "en": "They ask for",
+  "it": "Chiede"
+ },
+ "sheet.temp": {
+  "en": "How should it be served?",
+  "it": "Come lo servi?"
+ },
+ "sheet.tempNote": {
+  "en": "Each way has its name. The wrong one is not a mistake, just a little less right.",
+  "it": "Ogni modo ha un nome. Quello sbagliato non è un errore, solo un po’ meno giusto."
+ },
+ "sheet.choose": {
+  "en": "Choose the dish:",
+  "it": "Scegli il piatto:"
+ },
+ "sheet.likes": {
+  "en": "Likes {x} · not {y}",
+  "it": "Gli piace {x} · non {y}"
+ },
+ "sheet.memory": {
+  "en": "Had before: {list}",
+  "it": "Già preso: {list}"
+ },
+ "sheet.remember": {
+  "en": "You remember: “{line}”",
+  "it": "Ricordi: «{line}»"
+ },
+ "sheet.fromNotes": {
+  "en": "from your notes",
+  "it": "dai tuoi appunti"
+ },
+ "sheet.send": {
+  "en": "Send",
+  "it": "Manda"
+ },
+ "sheet.later": {
+  "en": "Not yet",
+  "it": "Non ancora"
+ },
+ "sheet.needTemp": {
+  "en": "First choose how to serve it.",
+  "it": "Prima scegli come servirlo."
+ },
+ "sheet.needDish": {
+  "en": "First choose a dish.",
+  "it": "Prima scegli un piatto."
+ },
+ "sheet.free": {
+  "en": "on the house",
+  "it": "offerto"
+ },
+ "sheet.soldOut": {
+  "en": "sold out",
+  "it": "finito"
+ },
+ "sheet.station": {
+  "en": "{station} · {mins} min",
+  "it": "{station} · {mins} min"
+ },
+ "sheet.careTitle": {
+  "en": "One drink too many?",
+  "it": "Un bicchiere di troppo?"
+ },
+ "sheet.careBody": {
+  "en": "No guest should leave {venue} worse than they came. Pour it anyway, or offer something without alcohol: it counts just the same.",
+  "it": "Nessuno dovrebbe uscire da {venue} peggio di com’è entrato. Versalo lo stesso, o proponi qualcosa senza alcol: conta allo stesso modo."
+ },
+ "sheet.carePour": {
+  "en": "Pour it",
+  "it": "Versalo"
+ },
+ "sheet.careTea": {
+  "en": "Offer something without alcohol",
+  "it": "Proponi qualcosa senza alcol"
+ },
+ "sheet.noAlcohol": {
+  "en": "alcohol-free",
+  "it": "senza alcol"
+ },
+ "sheet.suggest": {
+  "en": "{Host} would say: {temp}.",
+  "it": "{Host} direbbe: {temp}."
+ },
+ "sheet.left": {
+  "en": "{n} left",
+  "it": "ne restano {n}"
+ },
+ "sheet.noPower": {
+  "en": "off tonight",
+  "it": "spento stanotte"
+ },
+ "sheet.shun": {
+  "en": "in season",
+  "it": "di stagione"
+ },
+ "sheet.always": {
+  "en": "always there",
+  "it": "c’è sempre"
+ },
+ "sheet.loves": {
+  "en": "a favourite",
+  "it": "un preferito"
+ },
+ "sheet.avoids": {
+  "en": "not for them",
+  "it": "non fa per lui"
+ },
+ "dlg.continue": {
+  "en": "Continue ▸",
+  "it": "Continua ▸"
+ },
+ "dlg.noted": {
+  "en": "✎ Noted: {note}",
+  "it": "✎ Annotato: {note}"
+ },
+ "dlg.note": {
+  "en": "✎ Write this down",
+  "it": "✎ Annota"
+ },
+ "dlg.listening": {
+  "en": "You listen to seats {a} and {b}",
+  "it": "Ascolti i posti {a} e {b}"
+ },
+ "dlg.listenTime": {
+  "en": "Listening takes a few minutes; the kitchen does not stop.",
+  "it": "Ascoltare richiede qualche minuto; la cucina non si ferma."
+ },
+ "dlg.choose": {
+  "en": "What does {host} do?",
+  "it": "Cosa fa {host}?"
+ },
+ "dlg.memory": {
+  "en": "remembers",
+  "it": "ricorda"
+ },
+ "dlg.thought": {
+  "en": "thinking",
+  "it": "pensa"
+ },
+ "card.stage": {
+  "en": "{stage}",
+  "it": "{stage}"
+ },
+ "card.topics": {
+  "en": "Talks about",
+  "it": "Parla di"
+ },
+ "card.likes": {
+  "en": "Likes",
+  "it": "Gli piace"
+ },
+ "card.dislikes": {
+  "en": "Not for them",
+  "it": "Non gli piace"
+ },
+ "card.served": {
+  "en": "Had before",
+  "it": "Già preso"
+ },
+ "card.story6": {
+  "en": "Their story so far: {n} moments",
+  "it": "La sua storia finora: {n} momenti"
+ },
+ "card.walkin": {
+  "en": "Passing through",
+  "it": "Di passaggio"
+ },
+ "card.actions": {
+  "en": "You can",
+  "it": "Puoi"
+ },
+ "card.nothing": {
+  "en": "Nothing right now.",
+  "it": "Niente, per ora."
+ },
+ "card.seat": {
+  "en": "seat {seat}",
+  "it": "posto {seat}"
+ },
+ "card.patience": {
+  "en": "Patience",
+  "it": "Pazienza"
+ },
+ "card.noneYet": {
+  "en": "nothing yet",
+  "it": "ancora niente"
+ },
+ "nb.title": {
+  "en": "Notebook",
+  "it": "Taccuino"
+ },
+ "nb.help": {
+  "en": "What you hear becomes notes. Two notes on one subject can be joined into a question to ask or a gesture to make.",
+  "it": "Quello che senti diventa appunti. Due appunti sullo stesso argomento si uniscono in una domanda da fare o in un gesto."
+ },
+ "nb.match": {
+  "en": "Both about {subject}",
+  "it": "Tutti e due su {subject}"
+ },
+ "nb.join": {
+  "en": "Join",
+  "it": "Unisci"
+ },
+ "nb.joins": {
+  "en": "Questions and gestures",
+  "it": "Domande e gesti"
+ },
+ "nb.question": {
+  "en": "Question",
+  "it": "Domanda"
+ },
+ "nb.gesture": {
+  "en": "Gesture",
+  "it": "Gesto"
+ },
+ "nb.used": {
+  "en": "done",
+  "it": "fatto"
+ },
+ "nb.whenQuestion": {
+  "en": "Ask when {who} is seated (Ask, at their seat).",
+  "it": "Chiedi quando {who} è seduto (Chiedi, al suo posto)."
+ },
+ "nb.whenGesture": {
+  "en": "Offer when {who} is seated (Offer, at their seat).",
+  "it": "Offri quando {who} è seduto (Offri, al suo posto)."
+ },
+ "nb.whenCold": {
+  "en": "On a cold night only.",
+  "it": "Solo in una notte fredda."
+ },
+ "nb.needStage": {
+  "en": "{who} must know you better first.",
+  "it": "{who} deve prima conoscerti meglio."
+ },
+ "nb.notes": {
+  "en": "Notes",
+  "it": "Appunti"
+ },
+ "nb.about": {
+  "en": "{who}",
+  "it": "{who}"
+ },
+ "nb.empty": {
+  "en": "Nothing written yet: listen.",
+  "it": "Ancora niente: ascolta."
+ },
+ "nb.waiting": {
+  "en": "needs a second note",
+  "it": "aspetta un secondo appunto"
+ },
+ "nb.subject": {
+  "en": "on {subject}",
+  "it": "su {subject}"
+ },
+ "reg.title": {
+  "en": "Regulars",
+  "it": "Clienti fissi"
+ },
+ "reg.none": {
+  "en": "Nobody yet.",
+  "it": "Ancora nessuno."
+ },
+ "reg.visits": {
+  "en": "{n} nights at {venue}",
+  "it": "{n} sere a {venue}"
+ },
+ "reg.ahead": {
+  "en": "to come",
+  "it": "da venire"
+ },
+ "reg.drifted": {
+  "en": "stopped coming",
+  "it": "non viene più"
+ },
+ "reg.missed": {
+  "en": "a moment that passed",
+  "it": "un momento passato"
+ },
+ "reg.shelf": {
+  "en": "The shelf (a keepsake per regular, with their name): {n} of {of}",
+  "it": "Lo scaffale (un ricordo per cliente fisso, col nome): {n} su {of}"
+ },
+ "reg.story": {
+  "en": "Their story",
+  "it": "La sua storia"
+ },
+ "led.title": {
+  "en": "The night in numbers",
+  "it": "La notte in numeri"
+ },
+ "led.nightOf": {
+  "en": "{day}, night {n} of {of}",
+  "it": "{day}, notte {n} di {of}"
+ },
+ "led.takings": {
+  "en": "Taken",
+  "it": "Incassato"
+ },
+ "led.otoshi": {
+  "en": "{cover} × {n}",
+  "it": "{cover} × {n}"
+ },
+ "led.early": {
+  "en": "Paid by guests who left early",
+  "it": "Pagato da chi è uscito prima"
+ },
+ "led.costs": {
+  "en": "Ingredients",
+  "it": "Ingredienti"
+ },
+ "led.costsDrinks": {
+  "en": "Drinks and cover",
+  "it": "Bevande e coperto"
+ },
+ "led.net": {
+  "en": "The night’s net",
+  "it": "Netto della notte"
+ },
+ "led.till": {
+  "en": "Till: {cur}{a} → {cur}{b}",
+  "it": "Cassa: {cur}{a} → {cur}{b}"
+ },
+ "led.rent": {
+  "en": "The first nights are quiet. Rent and the other costs are paid on market day.",
+  "it": "Le prime notti sono tranquille. L’affitto e le altre spese si pagano il giorno del mercato."
+ },
+ "led.rentSunday": {
+  "en": "Rent and the other costs are paid on market day, with the nights you did not see.",
+  "it": "L’affitto e le altre spese si pagano il giorno del mercato, con le notti che non hai visto."
+ },
+ "led.money": {
+  "en": "Money",
+  "it": "Soldi"
+ },
+ "led.guests": {
+  "en": "Guests",
+  "it": "Clienti"
+ },
+ "led.notes": {
+  "en": "Noted tonight",
+  "it": "Annotato stanotte"
+ },
+ "led.joins": {
+  "en": "Joined: {n}",
+  "it": "Uniti: {n}"
+ },
+ "led.noNotes": {
+  "en": "nothing",
+  "it": "niente"
+ },
+ "led.missed": {
+  "en": "{a} and {b} talked and you were elsewhere. It will come round again.",
+  "it": "{a} e {b} hanno parlato e tu eri altrove. Ricapiterà."
+ },
+ "led.care": {
+  "en": "{Who}: one fewer drink, and a good choice.",
+  "it": "{Who}: un bicchiere in meno, ed è stata la scelta giusta."
+ },
+ "led.poured": {
+  "en": "{Who} had one more. It did no one any good.",
+  "it": "{Who} ne ha preso un altro. Non ha fatto bene a nessuno."
+ },
+ "led.clash": {
+  "en": "{A} and {B} sat together and did not get along.",
+  "it": "{A} e {B} erano vicini e non sono andati d’accordo."
+ },
+ "led.left": {
+  "en": "Left over",
+  "it": "Avanzi"
+ },
+ "led.turnedAway": {
+  "en": "{Who} came just as you were closing.",
+  "it": "{Who} è arrivato mentre chiudevi."
+ },
+ "led.draught": {
+  "en": "{Who} sat in the cold from the door.",
+  "it": "{Who} ha preso il freddo della porta."
+ },
+ "led.full": {
+  "en": "{Who} found no seat and left.",
+  "it": "{Who} non ha trovato posto ed è andato via."
+ },
+ "led.shime": {
+  "en": "Closing dishes: {n}",
+  "it": "Piatti di chiusura: {n}"
+ },
+ "led.next": {
+  "en": "Next:",
+  "it": "Poi:"
+ },
+ "led.saved": {
+  "en": "Saved.",
+  "it": "Salvato."
+ },
+ "led.continue": {
+  "en": "Next night ▸",
+  "it": "Notte seguente ▸"
+ },
+ "led.toTitle": {
+  "en": "Title screen",
+  "it": "Schermata iniziale"
+ },
+ "led.free": {
+  "en": "{n} on the house",
+  "it": "{n} offerti"
+ },
+ "led.stage": {
+  "en": "{who} is now {to}",
+  "it": "{who} ora è {to}"
+ },
+ "led.what": {
+  "en": "What happened",
+  "it": "Cos’è successo"
+ },
+ "led.bottle": {
+  "en": "{Who} keeps something on your shelf now, with their name on it.",
+  "it": "{Who} ora tiene qualcosa sul tuo scaffale, col suo nome."
+ },
+ "led.shelfFull": {
+  "en": "{Who} would keep something on the shelf, but it is full.",
+  "it": "{Who} terrebbe qualcosa sullo scaffale, ma è pieno."
+ },
+ "led.finishYear": {
+  "en": "End the year ▸",
+  "it": "Chiudi l’anno ▸"
+ },
+ "led.quietRun": {
+  "en": "This night ran on its own.",
+  "it": "Questa notte è andata da sola."
+ },
+ "led.stories": {
+  "en": "Stories tonight",
+  "it": "Storie di stanotte"
+ },
+ "led.toSunday": {
+  "en": "To market day ▸",
+  "it": "Al giorno del mercato ▸"
+ },
+ "led.pantry": {
+  "en": "{n} dishes came from the pantry, bought on market day.",
+  "it": "{n} piatti dalla dispensa, comprati al mercato."
+ },
+ "feel.happy": {
+  "en": "happy",
+  "it": "contento"
+ },
+ "feel.content": {
+  "en": "fine",
+  "it": "a posto"
+ },
+ "feel.letDown": {
+  "en": "disappointed",
+  "it": "deluso"
+ },
+ "next.generic": {
+  "en": "Who told you something tonight will return. Join notes: they turn into questions and gestures.",
+  "it": "Chi stanotte ti ha raccontato qualcosa tornerà. Unisci gli appunti: diventano domande e gesti."
+ },
+ "next.sunday": {
+  "en": "Next comes market day: the sums, the board and the market.",
+  "it": "Ora viene il giorno del mercato: i conti, la lavagna e il mercato."
+ },
+ "next.final": {
+  "en": "The year is over: the shelf tells it.",
+  "it": "L’anno è finito: lo racconta lo scaffale."
+ },
+ "menu.title": {
+  "en": "Menu",
+  "it": "Menu"
+ },
+ "menu.resume": {
+  "en": "Back to the room",
+  "it": "Torna in sala"
+ },
+ "menu.notebook": {
+  "en": "Notebook",
+  "it": "Taccuino"
+ },
+ "menu.regulars": {
+  "en": "Regulars",
+  "it": "Clienti fissi"
+ },
+ "menu.glossary": {
+  "en": "Glossary",
+  "it": "Glossario"
+ },
+ "menu.settings": {
+  "en": "Settings",
+  "it": "Impostazioni"
+ },
+ "menu.help": {
+  "en": "How it works",
+  "it": "Come si gioca"
+ },
+ "menu.saves": {
+  "en": "Saved games",
+  "it": "Salvataggi"
+ },
+ "menu.quit": {
+  "en": "To the title (this night starts over)",
+  "it": "Alla schermata iniziale (la notte ricomincia)"
+ },
+ "set.title": {
+  "en": "Settings",
+  "it": "Impostazioni"
+ },
+ "set.preset": {
+  "en": "Mode",
+  "it": "Modalità"
+ },
+ "set.presetHelp": {
+  "en": "Relaxed turns off patience, cooling plates and the cost of listening, and slows the clock. Every rule has its own switch too.",
+  "it": "Rilassata spegne pazienza, piatti che si freddano e il costo dell’ascolto, e rallenta l’orologio. Ogni regola ha anche il suo interruttore."
+ },
+ "preset.normal": {
+  "en": "Normal",
+  "it": "Normale"
+ },
+ "preset.relaxed": {
+  "en": "Relaxed",
+  "it": "Rilassata"
+ },
+ "preset.custom": {
+  "en": "Your own",
+  "it": "Personalizzata"
+ },
+ "group.general": {
+  "en": "General",
+  "it": "Generale"
+ },
+ "group.play": {
+  "en": "Pace",
+  "it": "Ritmo"
+ },
+ "group.rules": {
+  "en": "Rules of the night",
+  "it": "Regole della notte"
+ },
+ "group.help": {
+  "en": "Help",
+  "it": "Aiuti"
+ },
+ "set.lang": {
+  "en": "Language",
+  "it": "Lingua"
+ },
+ "set.textSize": {
+  "en": "Text size",
+  "it": "Dimensione del testo"
+ },
+ "set.textSpeed": {
+  "en": "Text speed",
+  "it": "Velocità del testo"
+ },
+ "set.reducedMotion": {
+  "en": "Less motion",
+  "it": "Meno animazioni"
+ },
+ "set.sound": {
+  "en": "Sounds",
+  "it": "Suoni"
+ },
+ "set.music": {
+  "en": "Music",
+  "it": "Musica"
+ },
+ "set.rain": {
+  "en": "Rain",
+  "it": "Pioggia"
+ },
+ "set.musicLayers": {
+  "en": "Music that grows with the room",
+  "it": "Musica che cresce con la sala"
+ },
+ "set.musicLayers.h": {
+  "en": "More instruments as more people sit down.",
+  "it": "Più strumenti quando si siede più gente."
+ },
+ "set.clockSpeed": {
+  "en": "Clock speed",
+  "it": "Velocità dell’orologio"
+ },
+ "set.quickNights": {
+  "en": "Let quiet nights run",
+  "it": "Notti tranquille da sole"
+ },
+ "set.quickNights.h": {
+  "en": "A night with no story waiting can play itself.",
+  "it": "Una notte senza storie in attesa può giocarsi da sola."
+ },
+ "set.sunday": {
+  "en": "Market day",
+  "it": "Giorno del mercato"
+ },
+ "set.sunday.h": {
+  "en": "Full: board, market, shop. Quick: {host} shops alone.",
+  "it": "Completo: lavagna, mercato, bottega. Veloce: {host} fa la spesa da sola."
+ },
+ "set.spoilage": {
+  "en": "Fresh food spoils",
+  "it": "Il fresco si guasta"
+ },
+ "set.spoilage.h": {
+  "en": "Fresh portions left at the end of the week are thrown out.",
+  "it": "Le porzioni fresche avanzate a fine settimana si buttano."
+ },
+ "set.patience": {
+  "en": "Patience",
+  "it": "Pazienza"
+ },
+ "set.patience.h": {
+  "en": "Guests kept waiting lose patience; a walk-in may leave.",
+  "it": "Chi aspetta troppo perde la pazienza; un cliente di passaggio può andarsene."
+ },
+ "set.dishesCool": {
+  "en": "Plates go cold",
+  "it": "I piatti si freddano"
+ },
+ "set.dishesCool.h": {
+  "en": "A hot plate left waiting pleases less.",
+  "it": "Un piatto caldo lasciato ad aspettare piace meno."
+ },
+ "set.listeningTime": {
+  "en": "Listening takes time",
+  "it": "Ascoltare richiede tempo"
+ },
+ "set.listeningTime.h": {
+  "en": "A conversation lets a few minutes go by.",
+  "it": "Una conversazione fa passare qualche minuto."
+ },
+ "set.attentionLimit": {
+  "en": "Limited attention",
+  "it": "Attenzione limitata"
+ },
+ "set.attentionLimit.h": {
+  "en": "You can follow only a few conversations a night.",
+  "it": "Puoi seguire solo poche conversazioni a notte."
+ },
+ "set.clashes": {
+  "en": "Neighbours who clash",
+  "it": "Vicini che non vanno d’accordo"
+ },
+ "set.clashes.h": {
+  "en": "Two people who do not get along spoil each other’s night.",
+  "it": "Due persone che non vanno d’accordo si rovinano la serata."
+ },
+ "set.draught": {
+  "en": "Cold by the door",
+  "it": "Freddo dalla porta"
+ },
+ "set.draught.h": {
+  "en": "On cold nights the seat by the door is less welcome.",
+  "it": "Nelle notti fredde il posto vicino alla porta è meno gradito."
+ },
+ "set.careNudge": {
+  "en": "{Host} thinks twice",
+  "it": "{Host} ci pensa due volte"
+ },
+ "set.careNudge.h": {
+  "en": "After a few drinks {host} offers something without alcohol. Getting anyone drunk never earns anything.",
+  "it": "Dopo qualche bicchiere {host} propone qualcosa senza alcol. Ubriacare qualcuno non dà mai niente."
+ },
+ "set.autoNotes": {
+  "en": "Notes by themselves",
+  "it": "Appunti automatici"
+ },
+ "set.autoNotes.h": {
+  "en": "Off: you write each note down yourself.",
+  "it": "Spento: annoti tu ogni appunto."
+ },
+ "set.guideLine": {
+  "en": "The Now: line",
+  "it": "La riga Ora:"
+ },
+ "set.guideLine.h": {
+  "en": "The line at the top that says what to do next.",
+  "it": "La riga in alto che dice cosa fare."
+ },
+ "set.tips": {
+  "en": "Explain things the first time",
+  "it": "Spiega le cose la prima volta"
+ },
+ "set.highlight": {
+  "en": "Highlight the next step",
+  "it": "Evidenzia il prossimo passo"
+ },
+ "set.glossInline": {
+  "en": "Explain glossary words in the text",
+  "it": "Spiega nel testo le parole del glossario"
+ },
+ "set.glossInline.h": {
+  "en": "Once a night, beside the word; tap it any time.",
+  "it": "Una volta a notte, accanto alla parola; toccala quando vuoi."
+ },
+ "set.seatHints": {
+  "en": "Hints under free seats",
+  "it": "Suggerimenti sui posti liberi"
+ },
+ "set.autoPan": {
+  "en": "Follow the action (phone)",
+  "it": "Segui l’azione (telefono)"
+ },
+ "set.waitButton": {
+  "en": "Wait button",
+  "it": "Pulsante Aspetta"
+ },
+ "set.reset": {
+  "en": "Back to the defaults",
+  "it": "Torna alle impostazioni iniziali"
+ },
+ "choice.it": {
+  "en": "Italiano",
+  "it": "Italiano"
+ },
+ "choice.en": {
+  "en": "English",
+  "it": "English"
+ },
+ "choice.de": {
+  "en": "Deutsch",
+  "it": "Deutsch"
+ },
+ "choice.normal": {
+  "en": "normal",
+  "it": "normale"
+ },
+ "choice.large": {
+  "en": "large",
+  "it": "grande"
+ },
+ "choice.instant": {
+  "en": "instant",
+  "it": "subito"
+ },
+ "choice.fast": {
+  "en": "fast",
+  "it": "veloce"
+ },
+ "choice.slow": {
+  "en": "slow",
+  "it": "lento"
+ },
+ "choice.full": {
+  "en": "full",
+  "it": "completo"
+ },
+ "choice.quick": {
+  "en": "quick",
+  "it": "veloce"
+ },
+ "sv.title": {
+  "en": "Saved games",
+  "it": "Salvataggi"
+ },
+ "sv.when": {
+  "en": "The game saves itself after every night. Leaving during a night starts that night over.",
+  "it": "Il gioco si salva da solo dopo ogni notte. Uscire durante una notte la fa ricominciare."
+ },
+ "sv.auto": {
+  "en": "Automatic",
+  "it": "Automatico"
+ },
+ "sv.slot": {
+  "en": "Slot {n}",
+  "it": "Posto {n}"
+ },
+ "sv.empty": {
+  "en": "empty",
+  "it": "vuoto"
+ },
+ "sv.desc": {
+  "en": "night {n} next · {cur}{money} · {date}",
+  "it": "prossima: notte {n} · {cur}{money} · {date}"
+ },
+ "sv.descDone": {
+  "en": "year finished · {cur}{money} · {date}",
+  "it": "anno finito · {cur}{money} · {date}"
+ },
+ "sv.save": {
+  "en": "Save here",
+  "it": "Salva qui"
+ },
+ "sv.load": {
+  "en": "Load",
+  "it": "Carica"
+ },
+ "sv.export": {
+  "en": "Save to a file",
+  "it": "Salva in un file"
+ },
+ "sv.import": {
+  "en": "Load a file",
+  "it": "Carica un file"
+ },
+ "sv.delete": {
+  "en": "Delete",
+  "it": "Cancella"
+ },
+ "sv.saved": {
+  "en": "Saved.",
+  "it": "Salvato."
+ },
+ "sv.noGame": {
+  "en": "Nothing to save yet.",
+  "it": "Ancora niente da salvare."
+ },
+ "sv.err.notASave": {
+  "en": "That file is not a save of this game.",
+  "it": "Quel file non è un salvataggio di questo gioco."
+ },
+ "sv.err.newer": {
+  "en": "That save is from a newer version.",
+  "it": "Quel salvataggio viene da una versione più nuova."
+ },
+ "sv.err.older": {
+  "en": "That save is from a version too old to load.",
+  "it": "Quel salvataggio è di una versione troppo vecchia."
+ },
+ "sv.err.damaged": {
+  "en": "That save is damaged.",
+  "it": "Quel salvataggio è danneggiato."
+ },
+ "sv.err.empty": {
+  "en": "Nothing saved there.",
+  "it": "Lì non c’è niente."
+ },
+ "gl.title": {
+  "en": "Glossary",
+  "it": "Glossario"
+ },
+ "gl.help": {
+  "en": "The words of the glossary. Tap an underlined word in the text to come here.",
+  "it": "Le parole del glossario. Tocca una parola sottolineata nel testo per arrivare qui."
+ },
+ "help.title": {
+  "en": "How it works",
+  "it": "Come si gioca"
+ },
+ "help.1": {
+  "en": "You run the room at night. Follow the Now: line at the top: it always says what to do.",
+  "it": "Di notte gestisci la sala. Segui la riga Ora: in alto: dice sempre cosa fare."
+ },
+ "help.2": {
+  "en": "Welcome guests, give them a seat, take their order, serve it when it is ready, and bring the bill.",
+  "it": "Accogli i clienti, dagli un posto, prendi l’ordine, servi quando è pronto e porta il conto."
+ },
+ "help.3": {
+  "en": "People seated side by side talk when they share a topic. Listen: what matters goes in the notebook.",
+  "it": "Chi siede accanto parla, se ha un argomento in comune. Ascolta: quello che conta va nel taccuino."
+ },
+ "help.4": {
+  "en": "Two notes on one subject join into a question or a gesture, for the right person on the right night.",
+  "it": "Due appunti sullo stesso argomento diventano una domanda o un gesto, per la persona giusta nella notte giusta."
+ },
+ "help.5": {
+  "en": "Getting someone drunk leads nowhere; alcohol-free drinks count as much as any other.",
+  "it": "Ubriacare qualcuno non porta da nessuna parte; le bevande senza alcol contano come le altre."
+ },
+ "cr.title": {
+  "en": "Credits",
+  "it": "Riconoscimenti"
+ },
+ "cr.1": {
+  "en": "Made with OpenIzakaya, a narrative bar-counter engine.",
+  "it": "Fatto con OpenIzakaya, un motore narrativo per locali al banco."
+ },
+ "cr.packs": {
+  "en": "Art and sound packs",
+  "it": "Pacchetti di grafica e suono"
+ },
+ "cr.noPacks": {
+  "en": "No art packs: the pictures are the engine’s stand-ins.",
+  "it": "Nessun pacchetto grafico: le immagini sono quelle provvisorie del motore."
+ },
+ "tip.ok": {
+  "en": "OK",
+  "it": "OK"
+ },
+ "tip.door.t": {
+  "en": "At the door",
+  "it": "Alla porta"
+ },
+ "tip.door.b": {
+  "en": "A guest waits to be welcomed. Tap Welcome above them.",
+  "it": "Un cliente aspetta di essere accolto. Tocca Benvenuto sopra di lui."
+ },
+ "tip.seat.t": {
+  "en": "Seats",
+  "it": "I posti"
+ },
+ "tip.seat.b": {
+  "en": "Pick a free seat. Under each one you read who would sit beside them, and how that might go.",
+  "it": "Scegli un posto libero. Sotto ognuno leggi chi avrebbe accanto, e come potrebbe andare."
+ },
+ "tip.otoshi.t": {
+  "en": "The cover",
+  "it": "Il coperto"
+ },
+ "tip.otoshi.b": {
+  "en": "Once seated, every guest gets {cover} without asking; it goes on the bill.",
+  "it": "Appena seduto, ogni cliente riceve {cover} senza chiedere; va in conto."
+ },
+ "tip.order.t": {
+  "en": "Orders",
+  "it": "Ordinazioni"
+ },
+ "tip.order.b": {
+  "en": "When a guest is ready, Order appears above them. Tap it, see what they want, send it to the kitchen.",
+  "it": "Quando un cliente è pronto, sopra di lui compare Ordina. Toccalo, guarda cosa vuole, manda in cucina."
+ },
+ "tip.cooking.t": {
+  "en": "The kitchen",
+  "it": "La cucina"
+ },
+ "tip.cooking.b": {
+  "en": "Each order goes to its station, which works on a few things at once. Things cook by themselves; the Kitchen panel shows the minutes.",
+  "it": "Ogni ordine va alla sua postazione, che lavora su poche cose alla volta. Si cucina da solo; il pannello Cucina mostra i minuti."
+ },
+ "tip.ready.t": {
+  "en": "Ready",
+  "it": "Pronto"
+ },
+ "tip.ready.b": {
+  "en": "Serve appears above the guest when their order is ready. A hot plate left waiting goes cold.",
+  "it": "Quando l’ordine è pronto, sopra il cliente compare Servi. Un piatto caldo lasciato lì si fredda."
+ },
+ "tip.overheard.t": {
+  "en": "Overheard",
+  "it": "Si sente"
+ },
+ "tip.overheard.b": {
+  "en": "Neighbours who share a topic start talking. Tap the dashed bubble to listen in.",
+  "it": "I vicini con un argomento in comune cominciano a parlare. Tocca la nuvoletta tratteggiata per ascoltare."
+ },
+ "tip.notebook.t": {
+  "en": "Notebook",
+  "it": "Taccuino"
+ },
+ "tip.notebook.b": {
+  "en": "Lines that matter were written in the notebook. They stay, night after night.",
+  "it": "Le frasi che contano sono finite nel taccuino. Restano, notte dopo notte."
+ },
+ "tip.bill.t": {
+  "en": "The bill",
+  "it": "Il conto"
+ },
+ "tip.bill.b": {
+  "en": "A guest who is done asks to pay: tap Bill.",
+  "it": "Chi ha finito chiede di pagare: tocca Conto."
+ },
+ "tip.lastOrders.t": {
+  "en": "Last orders",
+  "it": "Ultimi ordini"
+ },
+ "tip.lastOrders.b": {
+  "en": "Nobody new comes in now. When the room is empty, close the door.",
+  "it": "Ora non entra più nessuno. Quando la sala è vuota, chiudi la porta."
+ },
+ "tip.clash.t": {
+  "en": "A bad match",
+  "it": "Vicini sbagliati"
+ },
+ "tip.clash.b": {
+  "en": "Some people do not get along side by side. The hints under free seats warn you.",
+  "it": "Certe persone vicine non vanno d’accordo. I suggerimenti sotto i posti liberi ti avvisano."
+ },
+ "tip.smoke.t": {
+  "en": "Outside",
+  "it": "Fuori"
+ },
+ "tip.smoke.b": {
+  "en": "Nobody smokes indoors: smokers step out and come back.",
+  "it": "Dentro non si fuma: chi fuma esce e torna."
+ },
+ "tip.join.t": {
+  "en": "Two notes that match",
+  "it": "Due appunti gemelli"
+ },
+ "tip.join.b": {
+  "en": "Two notes share a subject. Open the notebook and tap Join.",
+  "it": "Due appunti hanno lo stesso argomento. Apri il taccuino e tocca Unisci."
+ },
+ "tip.question.t": {
+  "en": "A question",
+  "it": "Una domanda"
+ },
+ "tip.question.b": {
+  "en": "When that person is seated, Ask appears above them.",
+  "it": "Quando quella persona è seduta, sopra di lei compare Chiedi."
+ },
+ "tip.gesture.t": {
+  "en": "A gesture",
+  "it": "Un gesto"
+ },
+ "tip.gesture.b": {
+  "en": "When that person is seated, on the right night, Offer appears above them. It is on the house.",
+  "it": "Quando quella persona è seduta, nella notte giusta, sopra di lei compare Offri. È offerto."
+ },
+ "tip.shime.t": {
+  "en": "The closing dish",
+  "it": "Il piatto di chiusura"
+ },
+ "tip.shime.b": {
+  "en": "{closing} closes the night. Offering it says the night is ending, and invites one last confidence.",
+  "it": "{closing} chiude la notte. Offrirlo dice che la serata finisce, e invita un’ultima confidenza."
+ },
+ "tip.temperature.t": {
+  "en": "How it is served",
+  "it": "Come si serve"
+ },
+ "tip.temperature.b": {
+  "en": "Some drinks can be served in more than one way. Guests have their preferences.",
+  "it": "Certe bevande si servono in più modi. I clienti hanno le loro preferenze."
+ },
+ "tip.gift.t": {
+  "en": "On the house",
+  "it": "Offerto"
+ },
+ "tip.gift.b": {
+  "en": "Tonight something goes to everyone seated. It is in the kitchen: serve it when ready.",
+  "it": "Stanotte c’è qualcosa per tutti i seduti. È in cucina: servilo quando è pronto."
+ },
+ "end.again": {
+  "en": "Play the year again",
+  "it": "Rigioca l’anno"
+ },
+ "end.kicker": {
+  "en": "The year is over",
+  "it": "L’anno è finito"
+ },
+ "end.help": {
+  "en": "Every keepsake has a name on it. Tap one, or a postcard, to read what they wrote.",
+  "it": "Ogni ricordo ha un nome. Toccane uno, o una cartolina, per leggere cosa hanno scritto."
+ },
+ "end.noBottle": {
+  "en": "no keepsake: a postcard",
+  "it": "nessun ricordo: una cartolina"
+ },
+ "end.title": {
+  "en": "The shelf",
+  "it": "Lo scaffale"
+ },
+ "end.sums": {
+  "en": "Till: {cur}{money} · nights: {nights} · notes: {notes} · keepsakes: {bottles}",
+  "it": "Cassa: {cur}{money} · notti: {nights} · appunti: {notes} · ricordi: {bottles}"
+ },
+ "end.outcome.resolved": {
+  "en": "their story came to rest",
+  "it": "la sua storia ha trovato pace"
+ },
+ "end.outcome.open": {
+  "en": "their story goes on",
+  "it": "la sua storia continua"
+ },
+ "end.outcome.drifted": {
+  "en": "drifted away",
+  "it": "si è allontanato"
+ },
+ "toast.beat": {
+  "en": "{who}: {title}",
+  "it": "{who}: {title}"
+ },
+ "toast.gift": {
+  "en": "For everyone: {item}",
+  "it": "Per tutti: {item}"
+ },
+ "sun.title": {
+  "en": "Market day",
+  "it": "Giorno di mercato"
+ },
+ "sun.kicker": {
+  "en": "Market day · week {w} of {of}",
+  "it": "Giorno di mercato · settimana {w} di {of}"
+ },
+ "sun.goal": {
+  "en": "Today you get the next week ready: {venue} opens again, in {season}.",
+  "it": "Oggi prepari la settimana: {venue} riapre, in {season}."
+ },
+ "sun.steps": {
+  "en": "The steps of market day",
+  "it": "I passi del giorno di mercato"
+ },
+ "sun.step.week": {
+  "en": "Sums",
+  "it": "Conti"
+ },
+ "sun.step.letter": {
+  "en": "Letter",
+  "it": "Lettera"
+ },
+ "sun.step.board": {
+  "en": "Board",
+  "it": "Lavagna"
+ },
+ "sun.step.market": {
+  "en": "Market",
+  "it": "Mercato"
+ },
+ "sun.step.shop": {
+  "en": "Shop",
+  "it": "Bottega"
+ },
+ "sun.now.week": {
+  "en": "Look over the week’s sums, then go on.",
+  "it": "Guarda i conti della settimana, poi vai avanti."
+ },
+ "sun.now.letter": {
+  "en": "Read the letter.",
+  "it": "Leggi la lettera."
+ },
+ "sun.now.board": {
+  "en": "Pick the week’s dishes: {n} more to choose, {size} in all.",
+  "it": "Scegli i piatti della settimana: ancora {n}, {size} in tutto."
+ },
+ "sun.now.boardFull": {
+  "en": "The board is full ({size}): swap a dish if you like, then go on.",
+  "it": "La lavagna è piena ({size}): cambia un piatto se vuoi, poi vai avanti."
+ },
+ "sun.now.market": {
+  "en": "Decide how many portions of each dish to buy.",
+  "it": "Decidi quante porzioni comprare per ogni piatto."
+ },
+ "sun.now.shop": {
+  "en": "Buy an upgrade if you want, then open.",
+  "it": "Compra una miglioria se vuoi, poi apri."
+ },
+ "sun.next": {
+  "en": "{step} ▸",
+  "it": "{step} ▸"
+ },
+ "sun.back": {
+  "en": "◂ Back",
+  "it": "◂ Indietro"
+ },
+ "sun.open": {
+  "en": "Open ▸",
+  "it": "Apri ▸"
+ },
+ "sun.till": {
+  "en": "Till: {cur}{now} → after today: {cur}{after}",
+  "it": "Cassa: {cur}{now} → dopo oggi: {cur}{after}"
+ },
+ "sun.tillParts": {
+  "en": "week {week} · market −{cur}{market} · upgrades −{cur}{ups}",
+  "it": "settimana {week} · mercato −{cur}{market} · migliorie −{cur}{ups}"
+ },
+ "sun.red": {
+  "en": "below zero",
+  "it": "sotto zero"
+ },
+ "sun.first": {
+  "en": "Your first market day: the sums, the board (this week’s dishes), the market (how much to buy) and the shop. It is all filled in with {host}’s own choices, so you can simply go on.",
+  "it": "Il tuo primo giorno di mercato: i conti, la lavagna (i piatti della settimana), il mercato (quanto comprare) e la bottega. È già tutto compilato con le scelte di {host}: puoi anche solo andare avanti."
+ },
+ "sun.weekTitle": {
+  "en": "The week’s sums",
+  "it": "I conti della settimana"
+ },
+ "sun.played": {
+  "en": "Nights you played: {n} (already in the till)",
+  "it": "Notti giocate: {n} (già in cassa)"
+ },
+ "sun.off2": {
+  "en": "Nights you did not see: {n} ({more} more weeks before the next), {cur}{each} each",
+  "it": "Notti che non hai visto: {n} (altre {more} settimane prima della prossima), {cur}{each} l’una"
+ },
+ "sun.offCosts": {
+  "en": "Ingredients for those nights",
+  "it": "Ingredienti per quelle notti"
+ },
+ "sun.rent": {
+  "en": "Rent ({weeks} wk)",
+  "it": "Affitto ({weeks} sett.)"
+ },
+ "sun.bills": {
+  "en": "Bills",
+  "it": "Bollette"
+ },
+ "sun.result": {
+  "en": "This market day",
+  "it": "Questo giorno di mercato"
+ },
+ "sun.marketLine": {
+  "en": "The market",
+  "it": "Il mercato"
+ },
+ "sun.upsLine": {
+  "en": "Upgrades",
+  "it": "Migliorie"
+ },
+ "sun.afterLine": {
+  "en": "In the till afterwards",
+  "it": "In cassa dopo"
+ },
+ "sun.avgNote2": {
+  "en": "A played week stands for a stretch of the season. The nights you do not see take a little less than yours (yours: {cur}{a} on average): {cur}{each} each.",
+  "it": "Una settimana giocata vale per un tratto della stagione. Le notti che non vedi incassano un po’ meno delle tue (le tue: in media {cur}{a}): {cur}{each} l’una."
+ },
+ "sun.spoiled": {
+  "en": "Thrown out: {list} ({cur}{v}).",
+  "it": "Buttato: {list} ({cur}{v})."
+ },
+ "sun.people": {
+  "en": "Your guests",
+  "it": "I tuoi clienti"
+ },
+ "sun.ready": {
+  "en": "Someone has something to tell you: {names}.",
+  "it": "Qualcuno ha qualcosa da raccontarti: {names}."
+ },
+ "sun.readyNone": {
+  "en": "No story is waiting yet: keep listening and joining notes.",
+  "it": "Nessuna storia in attesa per ora: continua ad ascoltare e a unire appunti."
+ },
+ "sun.drifted": {
+  "en": "Not seen lately: {names}.",
+  "it": "Non si vedono da un po’: {names}."
+ },
+ "sun.word.great": {
+  "en": "Word about {venue} is very good: people come back.",
+  "it": "Di {venue} si parla molto bene: la gente torna."
+ },
+ "sun.word.good": {
+  "en": "{Venue} is getting known.",
+  "it": "{Venue} si sta facendo conoscere."
+ },
+ "sun.word.mixed": {
+  "en": "People are not sure about {venue} yet.",
+  "it": "La gente non sa ancora cosa pensare di {venue}."
+ },
+ "sun.word.poor": {
+  "en": "A few guests left unhappy, and word travels.",
+  "it": "Qualcuno è uscito scontento, e la voce gira."
+ },
+ "sun.letterTitle": {
+  "en": "The letter",
+  "it": "La lettera"
+ },
+ "sun.letterBlurb": {
+  "en": "A letter came this week.",
+  "it": "Questa settimana è arrivata una lettera."
+ },
+ "sun.letterRead": {
+  "en": "Read it",
+  "it": "Leggila"
+ },
+ "sun.letterAgain": {
+  "en": "Read it again",
+  "it": "Rileggila"
+ },
+ "sun.boardTitle": {
+  "en": "The board: {n} of {size}",
+  "it": "La lavagna: {n} di {size}"
+ },
+ "sun.boardHelp": {
+  "en": "Pick {size} dishes for the week. Dishes in season cost less and please more; ♥ shows who loves one; mix the stations.",
+  "it": "Scegli {size} piatti per la settimana. Quelli di stagione costano meno e piacciono di più; ♥ indica chi ne ama uno; mescola le postazioni."
+ },
+ "sun.legendOn": {
+  "en": "light: on the board",
+  "it": "chiaro: in lavagna"
+ },
+ "sun.legendOff": {
+  "en": "grey: not on it",
+  "it": "grigio: fuori"
+ },
+ "sun.legendTap": {
+  "en": "tap a dish to add or remove it",
+  "it": "tocca un piatto per metterlo o toglierlo"
+ },
+ "sun.mixHelp": {
+  "en": "A station cooks only a few things at once: too many dishes on one and orders queue.",
+  "it": "Una postazione cucina poche cose alla volta: troppi piatti sulla stessa e gli ordini fanno la coda."
+ },
+ "sun.slots": {
+  "en": "{n} at once",
+  "it": "{n} alla volta"
+ },
+ "sun.shun": {
+  "en": "in season",
+  "it": "di stagione"
+ },
+ "sun.sells": {
+  "en": "price",
+  "it": "prezzo"
+ },
+ "sun.costPortion": {
+  "en": "{cur}{c} a portion",
+  "it": "{cur}{c} a porzione"
+ },
+ "sun.fresh": {
+  "en": "fresh: what is left at the week’s end is thrown out",
+  "it": "fresco: quello che avanza a fine settimana si butta"
+ },
+ "sun.otoshiTitle": {
+  "en": "The week’s cover",
+  "it": "Il coperto della settimana"
+ },
+ "sun.otoshiHelp": {
+  "en": "What every guest gets on sitting down. One in season pleases.",
+  "it": "Quello che riceve ogni cliente quando si siede. Uno di stagione fa piacere."
+ },
+ "sun.marketTitle": {
+  "en": "The market",
+  "it": "Il mercato"
+ },
+ "sun.marketHelp": {
+  "en": "For each dish, buy a little, a normal amount or a lot. A dish that runs out is off until next market day; fresh leftovers are thrown out.",
+  "it": "Per ogni piatto compra poco, normale o tanto. Un piatto finito resta fuori fino al prossimo mercato; il fresco avanzato si butta."
+ },
+ "sun.marketNights": {
+  "en": "Portions must last the whole week.",
+  "it": "Le porzioni devono bastare per tutta la settimana."
+ },
+ "sun.amount.0": {
+  "en": "Little",
+  "it": "Poco"
+ },
+ "sun.amount.1": {
+  "en": "Normal",
+  "it": "Normale"
+ },
+ "sun.amount.2": {
+  "en": "Lots",
+  "it": "Tanto"
+ },
+ "sun.each": {
+  "en": "each",
+  "it": "l’una"
+ },
+ "sun.sellsAt": {
+  "en": "sold at {cur}{p}",
+  "it": "venduto a {cur}{p}"
+ },
+ "sun.have": {
+  "en": "{n} in the pantry",
+  "it": "{n} in dispensa"
+ },
+ "sun.freshShort": {
+  "en": "fresh",
+  "it": "fresco"
+ },
+ "sun.sold": {
+  "en": "last week {n} of {of} sold",
+  "it": "la settimana scorsa venduti {n} su {of}"
+ },
+ "sun.marketTotal": {
+  "en": "At the market: {cur}{v}",
+  "it": "Al mercato: {cur}{v}"
+ },
+ "sun.keeps": {
+  "en": "What is not fresh keeps for next week, if the dish stays on the board.",
+  "it": "Quello che non è fresco si conserva per la settimana dopo, se il piatto resta in lavagna."
+ },
+ "sun.shopTitle": {
+  "en": "The shop",
+  "it": "La bottega"
+ },
+ "sun.shopHelp": {
+  "en": "An upgrade stays for good.",
+  "it": "Una miglioria resta per sempre."
+ },
+ "sun.buy": {
+  "en": "Buy · {cur}{p}",
+  "it": "Compra · {cur}{p}"
+ },
+ "sun.undo": {
+  "en": "Undo",
+  "it": "Annulla"
+ },
+ "sun.owned": {
+  "en": "yours",
+  "it": "tua"
+ },
+ "weather.cold": {
+  "en": "cold",
+  "it": "freddo"
+ }
+}

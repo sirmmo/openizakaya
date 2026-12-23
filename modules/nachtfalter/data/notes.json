@@ -1,0 +1,19 @@
+{
+ "_about": "Notes heard at the tables. Two on the same subject join into a question.",
+ "subjects": {
+  "misprint": {
+   "en": "the misprint",
+   "it": "il refuso"
+  }
+ },
+ "notes": [
+  {
+   "id": "t_misprint",
+   "about": "tram",
+   "subject": "misprint",
+   "en": "The tram driver keeps a newspaper page from 1978 with a misprint in the timetable.",
+   "it": "Il tranviere conserva una pagina di giornale del 1978 con un refuso nell’orario."
+  }
+ ],
+ "joins": []
+}

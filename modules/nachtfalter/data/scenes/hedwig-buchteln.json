@@ -1,0 +1,21 @@
+{
+ "id": "hedwig-buchteln",
+ "cast": [
+  "hedwig"
+ ],
+ "budget": 4,
+ "lines": [
+  {
+   "id": "nf-hb-01",
+   "who": "narr",
+   "en": "The Buchteln come out of the oven in a row, sugar on top.",
+   "it": "Le Buchteln escono dal forno in fila, zucchero sopra."
+  },
+  {
+   "id": "nf-hb-02",
+   "who": "hedwig",
+   "en": "My mother made these when the paper went to bed. That is what we called it: the paper went to bed.",
+   "it": "Mia madre le faceva quando il giornale andava a letto. Si diceva così: il giornale va a letto."
+  }
+ ]
+}

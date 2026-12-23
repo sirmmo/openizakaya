@@ -1,0 +1,251 @@
+{
+ "_about": "The people of the sample module: Vera, who runs the Nachtfalter (the host), the narrator, and two kinds of walk-in.",
+ "topics": [
+  "print",
+  "city",
+  "night",
+  "music"
+ ],
+ "clashes": [],
+ "people": {
+  "vera": {
+   "kind": "host",
+   "standin": {
+    "skin": "#e9c29b",
+    "hair": "#7a4a28",
+    "coat": "#2b2230",
+    "band": "#e8e0d0"
+   },
+   "name": {
+    "en": "Vera",
+    "it": "Vera"
+   },
+   "role": {
+    "en": "who runs the Nachtfalter",
+    "it": "che manda avanti il Nachtfalter"
+   }
+  },
+  "narr": {
+   "kind": "voice",
+   "name": {
+    "en": "",
+    "it": ""
+   }
+  },
+  "tram": {
+   "kind": "walkin",
+   "smokes": true,
+   "standin": {
+    "skin": "#d9a57a",
+    "hair": "#2b2230",
+    "coat": "#2c4d6a",
+    "band": "#e9b45a"
+   },
+   "name": {
+    "en": "Tram driver",
+    "it": "Tranviere"
+   },
+   "role": {
+    "en": "off the last tram of the night",
+    "it": "sceso dall’ultimo tram della notte"
+   },
+   "topics": [
+    "city",
+    "night",
+    "print"
+   ],
+   "traits": [],
+   "patience": 3,
+   "orders": [
+    [
+     "melange",
+     "wuerstel"
+    ]
+   ],
+   "prefers": {
+    "drinks": [
+     "melange",
+     "schwarzer",
+     "tee"
+    ],
+    "tags": [
+     "hearty"
+    ]
+   },
+   "likes": {
+    "items": [
+     "gulasch"
+    ],
+    "tags": [
+     "hearty"
+    ]
+   },
+   "dislikes": {
+    "tags": []
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "nf-tr-arr1",
+      "en": "Still open? The last car’s in the depot.",
+      "it": "Ancora aperto? L’ultima vettura è in rimessa."
+     }
+    ],
+    "order": [
+     {
+      "id": "nf-tr-ord1",
+      "en": "Something hot. I’ve been cold since the Ring.",
+      "it": "Qualcosa di caldo. Ho freddo dal Ring."
+     }
+    ],
+    "good": [
+     {
+      "id": "nf-tr-good1",
+      "en": "That’s what I came in for.",
+      "it": "Ecco perché sono entrato."
+     }
+    ],
+    "ok": [
+     {
+      "id": "nf-tr-ok1",
+      "en": "Fine. Warm, anyway.",
+      "it": "Va bene. Almeno è caldo."
+     }
+    ],
+    "wait": [
+     {
+      "id": "nf-tr-wait1",
+      "en": "I drive slower than this.",
+      "it": "Guido più piano di così."
+     }
+    ],
+    "smoke": [
+     {
+      "id": "nf-tr-smoke1",
+      "en": "One outside, by the door. Back in a minute.",
+      "it": "Una fuori, sulla porta. Torno subito."
+     }
+    ],
+    "leave": [
+     {
+      "id": "nf-tr-leave1",
+      "en": "Good night. Mind the ice.",
+      "it": "Buonanotte. Attenti al ghiaccio."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "nf-tr-so1",
+      "en": "Gone? Then whatever is warm.",
+      "it": "Finito? Allora quello che c’è di caldo."
+     }
+    ]
+   }
+  },
+  "student": {
+   "kind": "walkin",
+   "standin": {
+    "skin": "#f0c8a4",
+    "hair": "#c0642c",
+    "coat": "#6a4a8a",
+    "band": "#e8e0d0"
+   },
+   "name": {
+    "en": "Music student",
+    "it": "Studentessa di musica"
+   },
+   "role": {
+    "en": "from the conservatory, after a late rehearsal",
+    "it": "del conservatorio, dopo una prova tardi"
+   },
+   "topics": [
+    "music",
+    "city"
+   ],
+   "traits": [
+    "quiet"
+   ],
+   "patience": 3,
+   "orders": [
+    [
+     "tee",
+     "strudel"
+    ]
+   ],
+   "prefers": {
+    "drinks": [
+     "tee",
+     "himbeer",
+     "melange"
+    ],
+    "tags": [
+     "sweet"
+    ]
+   },
+   "likes": {
+    "items": [
+     "strudel"
+    ],
+    "tags": [
+     "sweet"
+    ]
+   },
+   "dislikes": {
+    "tags": [
+     "hearty"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "nf-st-arr1",
+      "en": "Is there a quiet corner?",
+      "it": "C’è un angolo tranquillo?"
+     }
+    ],
+    "order": [
+     {
+      "id": "nf-st-ord1",
+      "en": "Something sweet, please. It was a long rehearsal.",
+      "it": "Qualcosa di dolce, per favore. È stata una prova lunga."
+     }
+    ],
+    "good": [
+     {
+      "id": "nf-st-good1",
+      "en": "Oh. That’s lovely.",
+      "it": "Oh. È buonissimo."
+     }
+    ],
+    "ok": [
+     {
+      "id": "nf-st-ok1",
+      "en": "Thank you.",
+      "it": "Grazie."
+     }
+    ],
+    "wait": [
+     {
+      "id": "nf-st-wait1",
+      "en": "I’ll wait. I’m good at counting rests.",
+      "it": "Aspetto. Le pause le so contare."
+     }
+    ],
+    "leave": [
+     {
+      "id": "nf-st-leave1",
+      "en": "Good night.",
+      "it": "Buonanotte."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "nf-st-so1",
+      "en": "Then something else sweet.",
+      "it": "Allora un’altra cosa dolce."
+     }
+    ]
+   }
+  }
+ }
+}

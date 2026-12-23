@@ -1,0 +1,365 @@
+{
+ "_about": "The coffee house's menu. Coffee comes short, normal or long (the service options, from the machine); the glass of water is the cover and costs nothing; Buchteln close the night.",
+ "cover": {
+  "price": 0,
+  "cost": 0.05,
+  "name": {
+   "en": "a glass of water",
+   "it": "un bicchiere d’acqua"
+  }
+ },
+ "covers": [],
+ "stations": [
+  {
+   "id": "machine",
+   "slots": 1,
+   "name": {
+    "en": "Espresso machine",
+    "it": "Macchina dell’espresso"
+   },
+   "sub": {
+    "en": "one group head, one coffee at a time",
+    "it": "un gruppo, un caffè alla volta"
+   }
+  },
+  {
+   "id": "kitchen",
+   "slots": 1,
+   "name": {
+    "en": "Kitchen",
+    "it": "Cucina"
+   },
+   "sub": {
+    "en": "one stove",
+    "it": "un fornello"
+   }
+  }
+ ],
+ "counter": {
+  "name": {
+   "en": "Counter",
+   "it": "Banco"
+  },
+  "sub": {
+   "en": "cakes and drinks at once",
+   "it": "dolci e bibite subito"
+  }
+ },
+ "options": [
+  {
+   "id": "kurz",
+   "station": "machine",
+   "minutes": 2,
+   "hot": true,
+   "name": {
+    "en": "short",
+    "it": "corto"
+   },
+   "sub": {
+    "en": "strong, a mouthful",
+    "it": "forte, un sorso"
+   }
+  },
+  {
+   "id": "normal",
+   "station": "machine",
+   "minutes": 2,
+   "hot": true,
+   "name": {
+    "en": "normal",
+    "it": "normale"
+   },
+   "sub": {
+    "en": "as it comes",
+    "it": "come viene"
+   }
+  },
+  {
+   "id": "lang",
+   "station": "machine",
+   "minutes": 3,
+   "hot": true,
+   "name": {
+    "en": "long",
+    "it": "lungo"
+   },
+   "sub": {
+    "en": "more water, a longer cup",
+    "it": "più acqua, una tazza più lunga"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "melange",
+   "kind": "drink",
+   "term": "melange",
+   "station": "machine",
+   "minutes": 2,
+   "price": 4.6,
+   "cost": 0.9,
+   "options": true,
+   "hot": true,
+   "tags": [
+    "warming"
+   ],
+   "name": {
+    "en": "Melange",
+    "it": "Melange"
+   },
+   "sub": {
+    "en": "coffee with foamed milk",
+    "it": "caffè con latte montato"
+   }
+  },
+  {
+   "id": "schwarzer",
+   "kind": "drink",
+   "term": "schwarzer",
+   "station": "machine",
+   "minutes": 2,
+   "price": 3.4,
+   "cost": 0.6,
+   "options": true,
+   "hot": true,
+   "name": {
+    "en": "Kleiner Schwarzer",
+    "it": "Kleiner Schwarzer"
+   },
+   "sub": {
+    "en": "a small black coffee",
+    "it": "un caffè nero, piccolo"
+   }
+  },
+  {
+   "id": "tee",
+   "kind": "drink",
+   "station": "counter",
+   "minutes": 2,
+   "price": 3.8,
+   "cost": 0.4,
+   "tags": [
+    "warming"
+   ],
+   "name": {
+    "en": "Herbal tea",
+    "it": "Tisana"
+   },
+   "sub": {
+    "en": "no alcohol, no caffeine",
+    "it": "senza alcol, senza caffeina"
+   }
+  },
+  {
+   "id": "himbeer",
+   "kind": "drink",
+   "station": "counter",
+   "minutes": 1,
+   "price": 3.2,
+   "cost": 0.5,
+   "tags": [
+    "cooling"
+   ],
+   "name": {
+    "en": "Raspberry soda",
+    "it": "Soda al lampone"
+   },
+   "sub": {
+    "en": "no alcohol",
+    "it": "senza alcol"
+   }
+  },
+  {
+   "id": "achterl",
+   "kind": "drink",
+   "station": "counter",
+   "minutes": 1,
+   "price": 3.9,
+   "cost": 1.2,
+   "alcohol": true,
+   "name": {
+    "en": "An eighth of white",
+    "it": "Un ottavo di bianco"
+   },
+   "sub": {
+    "en": "a small glass of white wine",
+    "it": "un bicchierino di vino bianco"
+   }
+  },
+  {
+   "id": "strudel",
+   "kind": "dish",
+   "station": "counter",
+   "minutes": 1,
+   "price": 5.2,
+   "cost": 1.4,
+   "tags": [
+    "sweet"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "shun": [
+    "winter"
+   ],
+   "board": true,
+   "name": {
+    "en": "Apfelstrudel",
+    "it": "Strudel di mele"
+   },
+   "sub": {
+    "en": "apple, cinnamon, thin pastry",
+    "it": "mele, cannella, pasta sottile"
+   }
+  },
+  {
+   "id": "kipferl",
+   "kind": "dish",
+   "station": "counter",
+   "minutes": 1,
+   "price": 2.4,
+   "cost": 0.5,
+   "tags": [
+    "sweet",
+    "light"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "shun": [],
+   "board": true,
+   "fresh": true,
+   "name": {
+    "en": "Kipferl",
+    "it": "Kipferl"
+   },
+   "sub": {
+    "en": "a crescent roll",
+    "it": "un cornetto di pane dolce"
+   }
+  },
+  {
+   "id": "gulasch",
+   "kind": "dish",
+   "station": "kitchen",
+   "minutes": 4,
+   "price": 9.8,
+   "cost": 2.8,
+   "tags": [
+    "hearty",
+    "warming"
+   ],
+   "hot": true,
+   "seasons": [
+    "winter"
+   ],
+   "shun": [],
+   "board": true,
+   "name": {
+    "en": "Goulash",
+    "it": "Gulasch"
+   },
+   "sub": {
+    "en": "beef, paprika, a roll",
+    "it": "manzo, paprica, un panino"
+   }
+  },
+  {
+   "id": "wuerstel",
+   "kind": "dish",
+   "station": "kitchen",
+   "minutes": 3,
+   "price": 5.9,
+   "cost": 1.6,
+   "tags": [
+    "hearty"
+   ],
+   "hot": true,
+   "seasons": [
+    "winter"
+   ],
+   "shun": [],
+   "board": true,
+   "name": {
+    "en": "A pair of sausages",
+    "it": "Un paio di würstel"
+   },
+   "sub": {
+    "en": "mustard, horseradish",
+    "it": "senape, rafano"
+   }
+  },
+  {
+   "id": "semmel",
+   "kind": "dish",
+   "station": "counter",
+   "minutes": 1,
+   "price": 2.0,
+   "cost": 0.3,
+   "tags": [
+    "light"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "shun": [],
+   "board": true,
+   "pantry": true,
+   "name": {
+    "en": "A buttered roll",
+    "it": "Un panino col burro"
+   },
+   "sub": {
+    "en": "always in the house",
+    "it": "c’è sempre"
+   }
+  },
+  {
+   "id": "buchteln",
+   "kind": "dish",
+   "station": "kitchen",
+   "minutes": 4,
+   "price": 5.5,
+   "cost": 0.9,
+   "tags": [
+    "sweet",
+    "warming"
+   ],
+   "hot": true,
+   "seasons": [
+    "winter"
+   ],
+   "shun": [],
+   "board": false,
+   "pantry": true,
+   "name": {
+    "en": "Buchteln",
+    "it": "Buchteln"
+   },
+   "sub": {
+    "en": "warm sweet buns, vanilla sauce",
+    "it": "panini dolci caldi, crema alla vaniglia"
+   }
+  }
+ ],
+ "glossary": {
+  "melange": {
+   "word": "Melange",
+   "en": "coffee with milk",
+   "it": "caffè col latte",
+   "note": {
+    "en": "Vienna’s coffee with foamed milk, served with a glass of water.",
+    "it": "Il caffè viennese col latte montato, servito con un bicchiere d’acqua."
+   }
+  },
+  "schwarzer": {
+   "word": "Schwarzer",
+   "en": "black coffee",
+   "it": "caffè nero",
+   "note": {
+    "en": "A small black coffee, the plainest thing on the list.",
+    "it": "Un caffè nero piccolo: la cosa più semplice della lista."
+   }
+  }
+ }
+}

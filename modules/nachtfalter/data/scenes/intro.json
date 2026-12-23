@@ -1,0 +1,21 @@
+{
+ "id": "intro",
+ "cast": [
+  "vera"
+ ],
+ "budget": 4,
+ "lines": [
+  {
+   "id": "nf-in-01",
+   "who": "narr",
+   "en": "Friday, a quarter past nine. Snow on the Gasse, the revolving door turning slowly.",
+   "it": "Venerdì, le nove e un quarto. Neve nella Gasse, la porta girevole che gira piano."
+  },
+  {
+   "id": "nf-in-02",
+   "who": "vera",
+   "en": "Six chairs, two marble tables, one espresso machine. And the papers come at ten.",
+   "it": "Sei sedie, due tavoli di marmo, una macchina dell’espresso. E i giornali arrivano alle dieci."
+  }
+ ]
+}

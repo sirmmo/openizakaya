@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café Nachtfalter</title>
+<meta name="description" content="The OpenIzakaya sample module: a coffee house open late, two nights, one regular.">
+<!-- No art packs: every picture is the engine's stand-in drawing. -->
+<meta name="pak-base" content="none">
+<meta name="theme-color" content="#15121d">
+<link rel="stylesheet" href="../../web/style.css">
+<style>:root { --red: #7a3d2c; --gold: #d9b44a; } .title-art .lantern { display: none; }</style>
+</head>
+<body>
+<main id="app">
+  <section id="loading" class="screen"><p class="loading">…</p></section>
+  <section id="title" class="screen" hidden></section>
+  <section id="game" class="screen" hidden>
+    <header id="top" class="top"></header>
+    <div id="guide" class="guide" aria-live="polite"></div>
+    <div id="stage" class="stage">
+      <div id="pan" class="pan">
+        <canvas id="bar" class="px" aria-label="Café Nachtfalter"></canvas>
+        <div class="tint" aria-hidden="true"></div>
+        <div class="glow" aria-hidden="true"></div>
+        <div id="marks" class="marks"></div>
+      </div>
+      <div id="edges" class="edges" aria-live="polite"></div>
+      <button id="pan-l" class="panbtn l" data-act="pan" data-dir="-1" aria-label="◀">◀</button>
+      <button id="pan-r" class="panbtn r" data-act="pan" data-dir="1" aria-label="▶">▶</button>
+    </div>
+    <div id="overstrip" class="overstrip"></div>
+    <div id="legend" class="legend"></div>
+    <nav id="tabs" class="tabs"></nav>
+    <div id="panels" class="panels">
+      <section id="p-orders" class="panel"></section>
+      <section id="p-kitchen" class="panel"></section>
+      <section id="p-notes" class="panel"></section>
+    </div>
+  </section>
+  <section id="ledger" class="screen" hidden></section>
+  <section id="sunday" class="screen" hidden></section>
+  <section id="end" class="screen" hidden></section>
+</main>
+<div id="overlay" class="overlay" hidden></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script type="module">
+  import { start } from '../../web/host.js';
+  start({ base: './' });
+</script>
+</body>
+</html>

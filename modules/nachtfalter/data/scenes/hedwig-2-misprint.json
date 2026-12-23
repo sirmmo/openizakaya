@@ -1,0 +1,62 @@
+{
+ "id": "hedwig-2-misprint",
+ "cast": [
+  "hedwig"
+ ],
+ "budget": 6,
+ "beat": "hedwig-2",
+ "lines": [
+  {
+   "id": "nf-h2-01",
+   "who": "vera",
+   "en": "The tram driver from last week keeps a page from 1978. Line 38, last car at 25:10.",
+   "it": "Il tranviere della settimana scorsa tiene una pagina del 1978. Linea 38, ultima corsa alle 25:10."
+  },
+  {
+   "id": "nf-h2-02",
+   "who": "hedwig",
+   "en": "Twenty-five ten. Oh. Oh, that was me. A Tuesday, a strike, the foreman shouting.",
+   "it": "Venticinque e dieci. Oh. Oh, sono stata io. Un martedì, uno sciopero, il caporeparto che urlava."
+  },
+  {
+   "id": "nf-h2-03",
+   "who": "hedwig",
+   "en": "Forty years, and somebody kept it. Tell him he may keep my mistake.",
+   "it": "Quarant’anni, e qualcuno l’ha tenuta. Gli dica che può tenersi il mio errore."
+  },
+  {
+   "id": "nf-h2-04",
+   "choice": [
+    {
+     "id": "nf-h2-c1",
+     "en": "“Your cup can stay here, on the shelf.”",
+     "it": "«La sua tazza può restare qui, sullo scaffale.»",
+     "tag": {
+      "en": "a cup of her own",
+      "it": "una tazza tutta sua"
+     },
+     "set": {
+      "flag": {
+       "hedwig_cup": true
+      },
+      "mood": 1
+     }
+    },
+    {
+     "id": "nf-h2-c2",
+     "en": "“I’ll tell him on Friday.”",
+     "it": "«Glielo dico venerdì.»",
+     "tag": {
+      "en": "a message",
+      "it": "un messaggio"
+     },
+     "set": {
+      "flag": {
+       "hedwig_message": true
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

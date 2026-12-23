@@ -1,0 +1,21 @@
+{
+ "id": "hedwig-1-door",
+ "cast": [
+  "hedwig"
+ ],
+ "budget": 4,
+ "lines": [
+  {
+   "id": "nf-h1d-01",
+   "who": "hedwig",
+   "en": "Good evening. Is my table free? The one by the papers.",
+   "it": "Buonasera. Il mio tavolo è libero? Quello dei giornali."
+  },
+  {
+   "id": "nf-h1d-02",
+   "who": "vera",
+   "en": "Seat three is yours, Frau Aschauer.",
+   "it": "Il posto tre è suo, signora Aschauer."
+  }
+ ]
+}

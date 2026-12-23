@@ -1,0 +1,21 @@
+{
+ "id": "finale",
+ "cast": [
+  "vera"
+ ],
+ "budget": 4,
+ "lines": [
+  {
+   "id": "nf-fi-01",
+   "who": "narr",
+   "en": "January ends. The papers still come at ten.",
+   "it": "Gennaio finisce. I giornali arrivano ancora alle dieci."
+  },
+  {
+   "id": "nf-fi-02",
+   "who": "vera",
+   "en": "Two Fridays. One cup on the shelf, if she kept one.",
+   "it": "Due venerdì. Una tazza sullo scaffale, se l’ha tenuta."
+  }
+ ]
+}
