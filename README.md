@@ -5,6 +5,8 @@ seat, serve and listen; whom you put beside whom, what you serve and what you ov
 with stories. A venue is a **module**: its seats and who sits beside whom, what it serves and how, its calendar and
 its economy, its people and their arcs, its words. The engine plays any of them.
 
+- **Site:** https://ingmmo.com/openizakaya/ — the documentation, and the sample module to play
+  ([play/](https://ingmmo.com/openizakaya/play/))
 - **Source:** https://github.com/sirmmo/openizakaya
 - **First module:** [Izakaya di mezzanotte](https://github.com/sirmmo/izakaya-di-mezzanotte), an eight-seat izakaya
   after midnight, which this engine was extracted from; it vendors the engine (its `tools/vendor-openizakaya.sh`).
@@ -49,6 +51,7 @@ python3 -m http.server 8797 --bind 127.0.0.1
 | `lang/ui.json` | the interface's own words in English and Italian, for whatever a module leaves out |
 | `modules/nachtfalter/` | the sample module |
 | `tests/` | `node --test tests/*.test.mjs`; `tests/play.mjs` plays a module in the Playwright image |
+| `site/`, `tools/site.sh`, `tools/md.py` | the site: `sh tools/site.sh` builds `_site/` (the overview, docs/*.md as pages, the sample in `play/`); `.github/workflows/pages.yml` tests and publishes it |
 
 ## Tests
 

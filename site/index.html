@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenIzakaya: a narrative engine for a room where people sit side by side</title>
+<meta name="description" content="OpenIzakaya is an open-source narrative bar-counter engine: you greet, seat, serve and listen, and strangers become regulars with stories. A venue is a module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='12' y='2' width='8' height='4' fill='%2315121d'/%3E%3Crect x='6' y='6' width='20' height='20' rx='9' fill='%23c4432f' stroke='%2315121d' stroke-width='2'/%3E%3Cpath d='M7 12h18M6.5 16h19M7 20h18' stroke='%238e2a1f' stroke-width='1.5'/%3E%3Crect x='12' y='26' width='8' height='4' fill='%2315121d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body class="home">
+<header class="bar">
+  <a class="brand" href="./">OpenIzakaya</a>
+  <nav>
+    <a href="./" class="on">Overview</a>
+    <a href="format.html">Format</a>
+    <a href="engine.html">Engine</a>
+    <a href="writing.html">Writing</a>
+    <a href="https://github.com/sirmmo/openizakaya">GitHub</a>
+    <a class="play" href="play/">Play</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="pitch">
+    <h1>OpenIzakaya</h1>
+    <p class="lead">A narrative engine for a room where people sit side by side: a counter, a few
+      tables, a bar at night. You greet, seat, serve and listen.</p>
+    <p>Whom you put beside whom, what you serve and what you overhear turn strangers into regulars
+      with stories. The engine knows nothing about sake or coffee: a venue is a <b>module</b>, a
+      folder of JSON files, and the engine plays any of them.</p>
+    <div class="cta">
+      <a class="button" href="play/">Play Café Nachtfalter</a>
+      <a class="button ghost" href="format.html">Write a module</a>
+    </div>
+  </div>
+  <figure class="shot">
+    <a href="play/"><img src="shot-nachtfalter.jpg" alt="Café Nachtfalter, the sample module, on its second night: two tables of three seats, Hedwig and the tram driver at the first; a newcomer at the door and a hint on seat 1 saying who she would sit beside; the guests, the kitchen and the notebook below" width="1280" height="800"></a>
+    <figcaption>Café Nachtfalter, the sample module, drawn with the engine's own stand-in art.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>A venue is a module</h2>
+  <p>Everything that makes one place different from another is data in the module, and the engine
+    plays it the same way every time:</p>
+  <div class="cards three">
+    <div class="c"><h3>Seats and neighbours</h3><p>How many seats, and who sits beside whom: a
+      counter in a row, two tables of three, a round table, any graph. People talk, clash and are
+      overheard only between neighbours. Some seats are quiet; some catch the draught.</p></div>
+    <div class="c"><h3>What is served</h3><p>Stations with their slots and timing, dishes and
+      drinks with tags and seasons, and <b>service options</b>: warm or cold sake, a short or long
+      coffee. A guest who likes one option is pleased by it and less by the others. Plates go cold
+      on the pass.</p></div>
+    <div class="c"><h3>The calendar</h3><p>Weeks of played nights, weather and night events,
+      walk-ins by day, and a <b>market day</b> after each week: the week's sums, the board of
+      dishes, the market and the upgrades.</p></div>
+    <div class="c"><h3>Regulars and arcs</h3><p>Each regular has an arc of a few beats, each with
+      a week window and what it needs. They move through named stages, may leave a keepsake on
+      the shelf, and end the year resolved, open or drifted.</p></div>
+    <div class="c"><h3>What you overhear</h3><p>Neighbours talk. Listening costs attention, and
+      there is only so much in a night, so you choose whose conversation to follow.</p></div>
+    <div class="c"><h3>The notebook</h3><p>What you hear goes in a notebook. Two notes on one
+      subject join into a question you can ask, or a gesture: the right dish, on the house, on the
+      right night.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="note">
+    <h3>The respect rules</h3>
+    <p>Every module keeps them, and the engine's lint checks the module's settings:</p>
+    <ul>
+      <li><b>Drunkenness is never rewarded.</b> Past a few drinks the host thinks twice and can
+        offer an alcohol-free care drink; pouring anyway earns nothing.</li>
+      <li><b>Alcohol-free drinks are equal choices</b>, on the menu beside the others, scoring like
+        any other.</li>
+      <li><b>Smoking happens outside.</b></li>
+      <li>And in the writing: no stereotypes, no comic accents, no real brands, and original work
+        only (<a href="writing.html#respect-rules-every-module">the writers' guide</a>).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="stack">
+    <figure class="shot"><a href="https://ingmmo.com/izakaya-di-mezzanotte/"><img src="shot-izakaya.jpg" alt="Izakaya di mezzanotte on its first night: Nagori's eight-seat counter, two guests at seats 3 and 4, and an overheard line between them that costs one attention to listen to" width="1280" height="800" loading="lazy"></a></figure>
+    <figure class="shot"><a href="https://ingmmo.com/izakaya-di-mezzanotte/"><img src="shot-izakaya-2.jpg" alt="Izakaya di mezzanotte: a scene with Ottavio, a regular, his portrait beside the dialogue box" width="1280" height="800" loading="lazy"></a></figure>
+  </div>
+  <div>
+    <h2>The first module: Izakaya di mezzanotte</h2>
+    <p>After midnight, in an eight-seat izakaya on Via del Pratello in Bologna, you cook, pour and
+      listen. A year at Nagori: twelve played weeks of four nights, a Sunday after each, six
+      regulars with six beats each, in Italian and English.</p>
+    <p>The game was written first; OpenIzakaya was extracted from it. It now vendors the engine and
+      keeps its content as a module, and its simulated years give the same ledgers, saves and
+      endings on the engine as they did before.</p>
+    <p class="cta"><a class="button" href="https://ingmmo.com/izakaya-di-mezzanotte/">Play Izakaya di mezzanotte</a>
+      <a class="button ghost" href="https://github.com/sirmmo/izakaya-di-mezzanotte">Its source</a></p>
+    <p class="muted">These are screenshots of the live game. Its pixel art is bought (GuttyKreum's
+      packs), loaded from packed files on its own host; none of it is in OpenIzakaya's repository.</p>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="pair phone">
+    <figure class="shot"><a href="play/"><img src="shot-nachtfalter-scene.jpg" alt="Café Nachtfalter: two notes joined into a question, and Vera asks Hedwig about the misprint" width="1280" height="800" loading="lazy"></a></figure>
+    <figure class="shot"><a href="play/"><img src="shot-nachtfalter-phone.jpg" alt="Café Nachtfalter on a phone: the room on top, the coffee ready for Hedwig at seat 3, the guests below" width="390" height="844" loading="lazy"></a></figure>
+  </div>
+  <div>
+    <h2>The sample: Café Nachtfalter</h2>
+    <p>A made-up coffee house that stays open late, small enough to read in an afternoon and to
+      copy as the start of your own venue. It is CC0: take it freely.</p>
+    <ul>
+      <li><b>Six seats at two marble tables</b>, three at each, everyone at a table beside everyone
+        else at it: not a counter in a row.</li>
+      <li><b>Coffee short, normal or long</b>, the service options, from the machine; a glass of
+        water as the cover; warm Buchteln to close the night.</li>
+      <li><b>Two nights with a market day between them</b>, and one regular, Hedwig, whose own cup
+        can end up on the shelf.</li>
+      <li><b>No art packs.</b> Every picture is the engine's stand-in drawing, so a module with no
+        art at all still has a room.</li>
+    </ul>
+    <p class="cta"><a class="button" href="play/">Play it</a>
+      <a class="button ghost" href="https://github.com/sirmmo/openizakaya/tree/main/modules/nachtfalter">Read its files</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>Write a module</h2>
+  <p>A module is a static folder; the web host is vanilla ES modules with no build step. Start
+    from the sample:</p>
+<pre><code>git clone https://github.com/sirmmo/openizakaya
+cd openizakaya
+cp -r modules/nachtfalter modules/my-venue
+# in modules/my-venue/module.json: a new id, storage, title and venueName
+python3 -m http.server 8797 --bind 127.0.0.1
+# open http://127.0.0.1:8797/modules/my-venue/index.html
+node tools/lint.mjs modules/my-venue       # seats, menu, calendar, the respect rules …</code></pre>
+  <ol class="steps">
+    <li><b>The venue</b> in <code>module.json</code>: seats and neighbours, the host, the currency,
+      the opening time, the languages.</li>
+    <li><b>What is served</b> in <code>data/menu.json</code>: stations, service options, items, the
+      cover, the closing dish, an alcohol-free drink beside every alcoholic one.</li>
+    <li><b>The clock and the calendar</b> in <code>data/nights.json</code> and
+      <code>data/season.json</code>, with a first night written by hand.</li>
+    <li><b>People</b>: walk-ins in <code>data/cast.json</code>, and one file per regular in
+      <code>data/people/</code> with their notes, joins, arc and postcards.</li>
+    <li><b>Scenes</b> in <code>data/scenes/</code>: short lines for a dialogue box, choices that
+      say their effect, branches that rejoin.</li>
+  </ol>
+  <p><a href="writing.html#a-writers-checklist-for-a-new-module">The writers' checklist</a> has all
+    twelve steps; <a href="format.html">the format reference</a> has every field.</p>
+</section>
+
+<section>
+  <h2>A headless core, ready for other hosts</h2>
+  <p>Nothing in <code>engine/</code> touches a page, a window, storage, the network, the real
+    clock or <code>Math.random</code>: the host passes files, storage and time in. The game is a
+    seed and a log of plain-JSON commands that replays to the same state, byte for byte; several
+    listeners can each keep their own attention and notebook; the core emits keys, never
+    sentences.</p>
+  <p>That is what a virtual-tabletop host such as <b>Foundry VTT</b> needs: a game master runs an
+    evening at an inn, the players' characters are the listeners, the overheard talk becomes
+    rumours and the joins clues in each player's journal. That host is planned, not written yet;
+    <a href="engine.html#hosts">Engine, Hosts</a> lists what is ready in the engine and what the
+    host would have to do.</p>
+</section>
+
+<section>
+  <h2>Not OpenInn</h2>
+  <p><a href="https://ingmmo.com/openinn/">OpenInn</a> is the <b>management</b> engine: dig and
+    furnish by day, serve guests by night, every rule a GlassBox script. OpenIzakaya is the
+    <b>narrative</b> counter: a few seats, the people in them and their stories. They are two
+    separate engines.</p>
+</section>
+
+<section>
+  <h2>Documentation</h2>
+  <div class="cards">
+    <a class="c link" href="format.html"><h3>Format</h3><p>The module format, field by field:
+      module.json, the venue, the menu, nights and calendar, people, arcs, notes, scenes,
+      conditions, words, the web host.</p></a>
+    <a class="c link" href="engine.html"><h3>Engine</h3><p>How it is put together: the headless
+      core, a night, between nights, sessions and listeners, hosts, tests.</p></a>
+    <a class="c link" href="writing.html"><h3>Writing</h3><p>The writers' guide every module
+      shares: how a story is played, style, the respect rules, a checklist for a new module.</p></a>
+    <a class="c link" href="https://github.com/sirmmo/openizakaya"><h3>Source</h3><p>The engine,
+      the web host and the sample module on GitHub.</p></a>
+  </div>
+</section>
+
+<footer>
+  OpenIzakaya · code GPL-3.0-or-later · the sample module and the interface words CC0-1.0 ·
+  <a href="https://github.com/sirmmo/openizakaya">source on GitHub</a><br>
+  Screenshots of Izakaya di mezzanotte show its bought pixel art by GuttyKreum, which is not part
+  of OpenIzakaya · font DotGothic16 (OFL)
+</footer>
+</body>
+</html>

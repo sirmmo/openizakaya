@@ -1,0 +1,53 @@
+# Tests the engine and lints every module, then publishes the site to GitHub Pages
+# (https://ingmmo.com/openizakaya/): the documentation at the root and, in play/, the web host with
+# the sample module, Café Nachtfalter.
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/*.test.mjs
+      - name: Lint every module
+        run: for m in modules/*/; do node tools/lint.mjs "$m"; done
+
+  # Built and deployed in two jobs, as in OpenInn: in one, deploy-pages sometimes looked for the
+  # uploaded site too soon and failed with "No artifacts named github-pages".
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tools/site.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

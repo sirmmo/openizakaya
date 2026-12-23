@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · OpenIzakaya</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='12' y='2' width='8' height='4' fill='%2315121d'/%3E%3Crect x='6' y='6' width='20' height='20' rx='9' fill='%23c4432f' stroke='%2315121d' stroke-width='2'/%3E%3Cpath d='M7 12h18M6.5 16h19M7 20h18' stroke='%238e2a1f' stroke-width='1.5'/%3E%3Crect x='12' y='26' width='8' height='4' fill='%2315121d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="./">OpenIzakaya</a>
+  <nav>
+    <a href="./" data-nav="home">Overview</a>
+    <a href="format.html" data-nav="format">Format</a>
+    <a href="engine.html" data-nav="engine">Engine</a>
+    <a href="writing.html" data-nav="writing">Writing</a>
+    <a href="https://github.com/sirmmo/openizakaya">GitHub</a>
+    <a class="play" href="play/">Play</a>
+  </nav>
+</header>
+<div class="doc">
+  <aside>
+    <details class="contents" id="contents"><summary>On this page</summary><ul class="toc">{{toc}}</ul></details>
+    <script>if (matchMedia('(min-width: 861px)').matches) document.getElementById('contents').open = true;</script>
+  </aside>
+  <main>
+{{body}}
+    <p class="source">This page is rendered from <a href="{{source}}">{{path}}</a> in the repository.</p>
+  </main>
+</div>
+<footer>OpenIzakaya · code GPL-3.0-or-later · the sample module and the interface words CC0-1.0 · <a href="https://github.com/sirmmo/openizakaya">source on GitHub</a></footer>
+</body>
+</html>
