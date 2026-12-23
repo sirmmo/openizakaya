@@ -73,6 +73,7 @@ the defaults; arrays and plain values replace them.
 | `market` | `steps` (portion sizes), `peak` (price factor in season), `perStation` (board mix), `board` (dishes on the board), `stalls` and `stallDefault` (where the market's words say a dish comes from) | |
 | `ending` | `scenes` (played in order after the last night), `choiceFlag` (the flag `choice:` conditions read), `lease` (the year's verdict), `keepsakeColours` | |
 | `web` | the web host's settings: [The web host](#the-web-host-web) | |
+| `room` | for a room another engine runs (hosts/layer.js, docs/ENGINE.md): `people` (the room's kind → a regular), `walkins` (the room's kind → walk-ins it may be), `items` (a module item → the room's word), `seasons`, `cold` (the cold seasons), `events` (`{ id: [week, night of the week] }`), `week` (nights a week), `phase` (the room's night), `arrive` (`[from, to]` minutes anyone is expected), `meet` (minutes between two who meet), `shelf` (the room's unit a keepsake needs), `neighbours` (`{ within, same }`) | none |
 
 ## The venue
 
@@ -136,7 +137,9 @@ offered from `closingFrom`. A hand-written night lists its arrivals: `at` a minu
 `wants` items, or plays a `scene` that sets them, or lets the host `choose` the food, then `served` (a scene once
 served) and `eat` (minutes). `greet`, `bill`, `shime` (the closing dish's scene), `careScene` (played instead of the
 order sheet at the drink past the care limit) are scenes; `order` picks a walk-in's line from their `orders`.
-Nights the module doesn't write are built by the scheduler from the calendar.
+Nights the module doesn't write are built by the scheduler from the calendar. For a room another engine runs (the story layer), a hand-written night
+needs no arrivals: `expect` (`[{ who, at, with }]`: whom to ask the room to bring), `conversations`, `intro` (a scene read
+at a quiet moment) and `stories` (`[{ who, scenes }]`: scenes added to that person's visit).
 
 ## The calendar and the economy: season.json
 

@@ -47,6 +47,7 @@ python3 -m http.server 8797 --bind 127.0.0.1
 | Path | What |
 |---|---|
 | `engine/` | the headless core: no DOM, no window, no storage, no fetch (the host passes files, storage and time in) |
+| `hosts/` | the story layer for a room another engine runs (`layer.js`: regulars, overheard talk, the notebook, joins, visits' scenes on top of someone else's seating), and its OpenInn host (`openinn/adapter.js`): docs/ENGINE.md, Hosts |
 | `web/` | the web host: page, canvas scene, art and sound paks, market day and ending screens, default style |
 | `lang/ui.json` | the interface's own words in English and Italian, for whatever a module leaves out |
 | `modules/nachtfalter/` | the sample module |
@@ -63,7 +64,7 @@ docker run --rm --network host -v $PWD:/w -v <node_modules with playwright 1.49.
 
 ## Licence
 
-- **Code** (`engine/`, `web/`, `tests/`, `tools/`): GPL-3.0-or-later (`LICENSE`).
+- **Code** (`engine/`, `hosts/`, `web/`, `tests/`, `tools/`): GPL-3.0-or-later (`LICENSE`).
 - **The sample module** (`modules/nachtfalter/`) and **the interface words** (`lang/ui.json`): CC0-1.0, so a module
   can start from them freely (`modules/nachtfalter/LICENSE`).
 - No bought art or sound is in this repository; a module packs its own (docs/FORMAT.md, The web host).

@@ -69,11 +69,13 @@ test('a pak with the module’s own magic and key', async () => {
   await assert.rejects(unpak(pak.buffer.slice(0), (b) => zlib.inflateSync(Buffer.from(b))));
 });
 
-test('the core is headless: no DOM, no window, no storage, no fetch in engine/', () => {
-  for (const f of readdirSync(join(ROOT, 'engine'))) {
-    const code = readFileSync(join(ROOT, 'engine', f), 'utf8').replace(/\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '');
-    for (const word of ['document', 'window', 'localStorage', 'sessionStorage', 'fetch(', 'navigator', 'location', 'Date.now', 'Math.random', 'setTimeout', 'requestAnimationFrame']) {
-      assert.ok(!code.includes(word), `engine/${f} uses ${word}`);
+test('the core is headless: no DOM, no window, no storage, no fetch in engine/ (nor in the story layer and its OpenInn host)', () => {
+  for (const dir of ['engine', 'hosts', 'hosts/openinn']) {
+    for (const f of readdirSync(join(ROOT, dir)).filter((x) => x.endsWith('.js'))) {
+      const code = readFileSync(join(ROOT, dir, f), 'utf8').replace(/\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '');
+      for (const word of ['document', 'window', 'localStorage', 'sessionStorage', 'fetch(', 'navigator', 'location', 'Date.now', 'Math.random', 'setTimeout', 'requestAnimationFrame']) {
+        assert.ok(!code.includes(word), `${dir}/${f} uses ${word}`);
+      }
     }
   }
 });

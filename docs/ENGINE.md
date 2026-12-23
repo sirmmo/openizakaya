@@ -7,6 +7,7 @@ the same for all of them.
 
 ```text
 engine/   the headless core: rules, scheduler, state, saves, settings, sessions. Pure ES modules, no DOM.
+hosts/    the story layer for a room another engine runs (layer.js), and its OpenInn host (openinn/).
 web/      the web host: the page, the canvas scene, art and sound paks, the market day and ending screens.
 lang/     the interface's default words (en, it).
 docs/     FORMAT.md (the module reference), ENGINE.md (this), WRITING.md (the writers' guide).
@@ -100,10 +101,65 @@ flat language files (docs/FORMAT.md, Words).
 the art paks, and plays. It stores saves and settings in `localStorage` under the module's `storage` prefix. Its
 test hook is `window.__openizakaya` (`state()`, `wait()`, `skip(min)`, `G`).
 
+**A room another engine runs: the story layer** (`hosts/layer.js`). When something else seats the people (a
+management game, a virtual tabletop), the engine's own night (kitchen, bill, clock) is not wanted, only the stories. The
+layer reads the same module and keeps the same game state (`game.notes`, `game.beats`, `game.regulars`, the shelf, the
+outcomes), and the room tells it what happens, as plain-JSON commands kept in `L.log`:
+
+```js
+const L = createStoryLayer(content, { seed: 'pratello-4242' });
+const plan = L.dispatch({ c: 'night', n: 2, week: 1, day: 'thu', season: 'autumn' }); // plan.expect: whom the room should bring
+L.dispatch({ c: 'step', t: 12, arrive: [{ guest: 7, kind: 'midori', expected: true }] });
+L.dispatch({ c: 'step', t: 13, seat: [{ guest: 7, unit: 'stool', x: 3, y: 1, z: 0, slot: 1 }], beside: [[7, 9]] });
+L.overheard();                      // talk between neighbours who have sat together a while: [{ conv, a, b, until }]
+L.dispatch({ c: 'act', a: { type: 'listen', conv } });            // → { scene }; the host plays it, then:
+L.dispatch({ c: 'act', a: { type: 'sceneDone', scene, notes, effects } });
+L.dispatch({ c: 'close', t: 210, shelf: true });                   // the night's story ledger
+replayStory(content, L.log);                                       // the same layer
+```
+
+- `night` plans whose beat is ready (their window, their day, their needs; the soonest-closing first, `scheduler.maxBeats`
+  a night) and returns **whom to expect**, with times (`arc.at`) and pairs who must meet (a beat's `with`, or a hand-written
+  night's `expect` in `nights.json`); a missed first-nights' conversation between two regulars asks the other one along.
+- `step` gives arrivals (a room's kind is a regular or one of the walk-ins it may be, `room.people` / `room.walkins`: the
+  walk-in chosen is one tonight's talk wants), held seats, who sits beside whom, what was served, who left. Neighbours who
+  have sat together `timing.overheardAfter` minutes start a conversation the night has for them; it ends after
+  `timing.overheardFor` or when one leaves. `L.wake()` says when the host must send a step even if nothing happened.
+- A regular whose beat is a **visit** brings its scenes (`greet`, `order`, `served`, `served2`, `shime`, `bill`, and a
+  hand-written night's `stories`) as a story waiting on them (`L.stories()`): the host reads it when it chooses (`open`).
+  A conversation beat is overheard; a question beat is asked (`L.questions()`: joined, seated, its turn); a gesture beat is
+  made (`L.gestures()` → `{ treat: { guest, item, roomItem } }`: the room serves it on the house, and when its `served`
+  comes back the gesture's scene plays).
+- `close` counts the visits, puts keepsakes on the shelf (`shelf: false`: the room has none, and the ledger says who would
+  have left one), fixes stages; stories left unread can still be read until the next night.
+- `L.hint()` is the one story thing worth pointing at now; `L.notebook()` the notebook; `L.env()` what a scene's
+  conditions read. Every switch is in `STORY_RULES` (`overheard`, `attentionLimit`, `visits`, `questions`, `gestures`,
+  `expect`, `keepsakes`, `returning`); `module.room` (docs/FORMAT.md) says how the module reads the room.
+
+**The OpenInn host** (`hosts/openinn/adapter.js`): the layer on an [OpenInn](https://github.com/sirmmo/openinn) game.
+`openinnStories(content, { seed, look, rules, log, turnOf })` gives `H`; after every OpenInn apply (asked with
+`seating: true`) the page calls `H.observe(events, view, seating)` and sends the OpenInn commands it returns. It turns:
+
+| OpenInn | The layer |
+|---|---|
+| `phase` into the room's night phase (`room.phase`) | `night` (the day's week of `room.week` nights, the module's day name, the season by `room.seasons`, an event by `room.events`); the plan's expected guests come back as `{do: "expect", guest: kind, at, with}` |
+| `arrive` (`expected`) | `step.arrive` |
+| `seating` (who holds which seat of a unit that `hold`s seats) | `step.seat`, and `step.beside` from the look's seat anchors and its `story-neighbours within:0.6 same:table2,table4` line (or `room.neighbours`) |
+| `serve` (`free`) | `step.served` (`room.items` maps names) |
+| `leave` | `step.leave` |
+| `phase` out of the night | `close` (`shelf`: the unit `room.shelf` stands) |
+| a gesture | `{do: "treat", guest, service}` |
+
+The economy stays OpenInn's: an expected guest pays and reviews like anyone, a treat comes from the inn's stock and kitchen.
+The layer's log goes into the game's save beside OpenInn's commands; OpenInn's fingerprint does not change (seats are a
+query, not the snapshot). OpenInn's side is in its docs/ENGINE.md ("Expected guests, treats and seats, for a layer on top").
+Nagori (sirmmo/nagori) is the first game on it; its module is made from Izakaya di mezzanotte's people and arcs.
+
 **A virtual-tabletop host** (planned, not written): a module for a VTT where a game master runs an evening at an
 inn and the players' characters are its listeners. What it would need, and what is ready:
 
-- *Ready in the engine:* the headless core; the session log (sync it to the players over the VTT's sockets, store
+- *Ready in the engine:* the story layer (`hosts/layer.js`: the GM's scene is the room; tokens at a table give `seat`
+  and `beside`, the GM's actor list gives `arrive`); the headless core; the session log (sync it to the players over the VTT's sockets, store
   it in the world, append each evening to a party log); several listeners with their own attention and notebooks
   (`by` on actions and events); `autoNight` for evenings nobody plays; module money and time; keyed text for the
   VTT's own translations; the venue graph for any table layout.
@@ -133,3 +189,5 @@ docker run --rm --network host -v $PWD:/w -v <node_modules with playwright 1.49.
   lint refusing a module that would reward drunkenness; keys for all of the writing.
 - `session.test.mjs`: a year as commands replays to the same game; a game master's evening; two listeners.
 - `ui.test.mjs`: every interface key the host uses has default words in both languages.
+- `openinn-host.test.mjs`: the story layer on a stand-in OpenInn: neighbours from seat anchors, an expected regular, a
+  conversation overheard, a visit's story, a join, a question, a gesture as a treat, the close, the log replayed.
