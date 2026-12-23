@@ -121,7 +121,7 @@ function boardStep(c, season) {
     const f = fans(it.id);
     return `<button class="dish pick board${on ? ' sel' : ''}" data-act="sunDish" data-dish="${it.id}" ${!on && full ? 'disabled' : ''} aria-pressed="${on}">
       ${c.iconHTML(it.id, true)}<div><span class="jp">${esc(kanaOf(it.id))}</span> ${esc(tx(it.name))}${inShun(it, season) ? ` <span class="tag shun">${t('sun.shun')}</span>` : ''}</div>
-      <div class="pr"><small>${t('sun.sells')}</small> ${c.cur()}${it.price}</div>
+      <div class="pr"><small>${t('sun.sells')}</small> ${c.cur()}${money(it.price)}</div>
       <small>${esc(stName(it.station))} · ${(it.tags || []).map((x) => t('tag.' + x)).join(', ')} · ${t('sun.costPortion', { c: money(marketCost(it, season)) })}${it.fresh ? ' · ' + t('sun.fresh') : ''}</small>
       ${f.length ? `<small class="fans">♥ ${esc(f.join(', '))}</small>` : ''}</button>`;
   }).join('');

@@ -930,7 +930,7 @@ function seatOf(who) { const N = G.N; if (!N) return 0; const c = N.order.map((i
 function itemRow(id, extra = '') {
   const it = G.content.items.get(id);
   const stName = it.station === 'counter' ? tx(counterInfo().name) : tx(G.content.stations.find((s) => s.id === it.station)?.name);
-  return `<div class="dish">${iconHTML(id)}<div><span class="jp">${esc(kanaOf(id))}</span> ${esc(tx(it.name))} ${it.kind === 'drink' && !it.alcohol ? `<span class="tag">${t('sheet.noAlcohol')}</span>` : ''}${extra}</div><div class="pr">${cur()}${it.price}</div><small>${esc(tx(it.sub))} · ${esc(t('sheet.station', { station: stName, mins: it.minutes, price: it.price }))}</small></div>`;
+  return `<div class="dish">${iconHTML(id)}<div><span class="jp">${esc(kanaOf(id))}</span> ${esc(tx(it.name))} ${it.kind === 'drink' && !it.alcohol ? `<span class="tag">${t('sheet.noAlcohol')}</span>` : ''}${extra}</div><div class="pr">${cur()}${money(it.price)}</div><small>${esc(tx(it.sub))} · ${esc(t('sheet.station', { station: stName, mins: it.minutes, price: it.price }))}</small></div>`;
 }
 
 function orderSheet(o) {
@@ -963,7 +963,7 @@ function orderSheet(o) {
       const left = it.pantry ? ` <small class="left">${t('sheet.always')}</small>` : N.portions[it.id] !== undefined ? ` <small class="left">${t('sheet.left', { n: N.portions[it.id] })}</small>` : '';
       const loves = (p.likes?.items || []).includes(it.id), avoids = (p.dislikes?.items || []).includes(it.id) || (it.tags || []).some((x) => (p.dislikes?.tags || []).includes(x));
       const fromNotes = gest && gest.item === it.id;
-      return `<button class="dish pick${o.dish === it.id ? ' sel' : ''}${fromNotes ? ' notes' : ''}" data-act="sheetDish" data-dish="${it.id}" ${out ? 'disabled' : ''}>${iconHTML(it.id)}<div><span class="jp">${esc(kanaOf(it.id))}</span> ${esc(tx(it.name))}${loves ? ` <span class="tag love">♥ ${t('sheet.loves')}</span>` : ''}${avoids ? ` <span class="tag">✗ ${t('sheet.avoids')}</span>` : ''}${fromNotes ? ` <span class="tag">✎ ${t('sheet.fromNotes')}</span>` : ''}</div><div class="pr">${out ? (N.off.has(it.station) ? t('sheet.noPower') : t('sheet.soldOut')) : cur() + it.price}${left}</div><small>${esc(tx(it.sub))} · ${(it.tags || []).filter((x) => x !== 'shime').map((x) => t('tag.' + x)).join(', ')}${(it.shun || []).includes(N.night.season) ? ' · ' + t('sheet.shun') : ''}</small></button>`;
+      return `<button class="dish pick${o.dish === it.id ? ' sel' : ''}${fromNotes ? ' notes' : ''}" data-act="sheetDish" data-dish="${it.id}" ${out ? 'disabled' : ''}>${iconHTML(it.id)}<div><span class="jp">${esc(kanaOf(it.id))}</span> ${esc(tx(it.name))}${loves ? ` <span class="tag love">♥ ${t('sheet.loves')}</span>` : ''}${avoids ? ` <span class="tag">✗ ${t('sheet.avoids')}</span>` : ''}${fromNotes ? ` <span class="tag">✎ ${t('sheet.fromNotes')}</span>` : ''}</div><div class="pr">${out ? (N.off.has(it.station) ? t('sheet.noPower') : t('sheet.soldOut')) : cur() + money(it.price)}${left}</div><small>${esc(tx(it.sub))} · ${(it.tags || []).filter((x) => x !== 'shime').map((x) => t('tag.' + x)).join(', ')}${(it.shun || []).includes(N.night.season) ? ' · ' + t('sheet.shun') : ''}</small></button>`;
     }).join('')}</div>${memoryBox(c, null)}</div>`;
   }
   const care = careCheck(N, C, c);

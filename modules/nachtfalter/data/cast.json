@@ -140,6 +140,10 @@
       "it": "Finito? Allora quello che c’è di caldo."
      }
     ]
+   },
+   "ref": {
+    "en": "the tram driver",
+    "it": "il tranviere"
    }
   },
   "student": {
@@ -245,6 +249,10 @@
       "it": "Allora un’altra cosa dolce."
      }
     ]
+   },
+   "ref": {
+    "en": "the music student",
+    "it": "la studentessa di musica"
    }
   }
  }
