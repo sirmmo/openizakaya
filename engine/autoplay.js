@@ -102,7 +102,7 @@ export function playNight(content, game, rules, opts = {}) {
 }
 
 /** opts.skip: story beats this player lets pass (never listens to or asks what they hinge on). */
-// "bruno-3" lets it pass for good; "giulia-3@6" only until week 6.
+// "anna-3" lets it pass for good; "piet-3@6" only until week 6.
 function skipped(content, opts, beatId, week = 1) {
   if (!beatId || !opts.skip) return false;
   return opts.skip.some((x) => { const [id, w] = x.split('@'); return id === beatId && (!w || week < Number(w)); });

@@ -80,7 +80,7 @@ export class Art {
 
   /** A person's sprite frame: dir s/n/w/e, or walk frames we1…we8, ww1…ww8. A person with a
    *  "recolor" list ([[from, to], …] hex colours) gets the pack's sprite with those colours swapped,
-   *  so one sprite can be two people (Rosaria's coat, Taka's grey temples, a walk-in's jacket). */
+   *  so one sprite can be two people (one regular's coat, another's grey temples, a walk-in's jacket). */
   sprite(person, frame) {
     if (person.sprite) {
       const img = this.images.get(`spr/${person.sprite}/${frame}`);
