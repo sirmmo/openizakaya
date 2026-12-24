@@ -1,6 +1,6 @@
 {
  "_about": "What the Crooked Milestone serves. Prices in copper pieces (10 cp = 1 sp, 100 cp = 1 gp; data/gm.json says how the bill is written). Ale, cider, mead and the apple must come warmed, from the cask, or cool from the cellar (the service options). Alcohol-free drinks stand beside the others: the apple must takes the same three ways, the teas and the infusion are poured at the kettle. The house dish is the milestone loaf; honey oatcakes close the evening.",
- "cover": { "price": 0, "cost": 0.3, "name": { "en": "a cup of well water and a heel of bread", "it": "una tazza d’acqua di pozzo e un tozzo di pane" } },
+ "cover": { "price": 0, "cost": 0.3, "name": { "en": "well water and bread", "it": "acqua di pozzo e pane" } },
  "covers": [],
  "stations": [
   { "id": "cask", "slots": 2, "name": { "en": "The casks", "it": "Le botti" }, "sub": { "en": "two taps, and the cellar stair behind them", "it": "due spine, e dietro la scala della cantina" } },

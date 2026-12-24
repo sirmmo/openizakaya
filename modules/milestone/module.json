@@ -47,7 +47,7 @@
   "steps": [6, 10, 16],
   "peak": 0.8,
   "perStation": 3,
-  "board": 5,
+  "board": 4,
   "stalls": [ { "id": "baker", "items": ["bread", "loaf", "pie", "oatcakes"] } ],
   "stallDefault": "market"
  },
