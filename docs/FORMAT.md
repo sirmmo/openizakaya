@@ -34,6 +34,7 @@ my-venue/
     people/index.json    every regular's file, by id
     people/<id>.json     one regular: the person, their notes and joins, their arc, postcards, keepsake
   js/hooks.js            optional: the module's own code (see Hooks)
+  data/gm.json           optional: the game master's layer, for the GM runner (docs/GM.md, The GM layer)
 ```
 
 `files` in `module.json` can move any of these (`"files": { "menu": "data/drinks.json" }`). Every text field is an

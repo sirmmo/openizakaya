@@ -22,6 +22,7 @@ cp site/*.jpg _site/ 2>/dev/null || true
 python3 tools/md.py docs/FORMAT.md site/page.html format > _site/format.html
 python3 tools/md.py docs/ENGINE.md site/page.html engine > _site/engine.html
 python3 tools/md.py docs/WRITING.md site/page.html writing > _site/writing.html
+python3 tools/md.py docs/GM.md site/page.html gm > _site/gm.html
 
 touch _site/.nojekyll
 echo "site built in _site/ ($(du -sh _site | cut -f1))"

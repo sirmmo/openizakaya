@@ -7,11 +7,11 @@ the same for all of them.
 
 ```text
 engine/   the headless core: rules, scheduler, state, saves, settings, sessions. Pure ES modules, no DOM.
-hosts/    the story layer for a room another engine runs (layer.js), and its OpenInn host (openinn/).
+hosts/    the story layer for a room another engine runs (layer.js), its OpenInn host (openinn/), the GM runner (gm/).
 web/      the web host: the page, the canvas scene, art and sound paks, the market day and ending screens.
 lang/     the interface's default words (en, it).
-docs/     FORMAT.md (the module reference), ENGINE.md (this), WRITING.md (the writers' guide).
-modules/  nachtfalter: the sample module.
+docs/     FORMAT.md (the module reference), ENGINE.md (this), WRITING.md (the writers' guide), GM.md (the GM runner).
+modules/  nachtfalter: the sample module; milestone: a tavern for the GM runner.
 tests/    node --test, and play.mjs (a browser play-through in the Playwright image).
 ```
 
@@ -155,8 +155,18 @@ The layer's log goes into the game's save beside OpenInn's commands; OpenInn's f
 query, not the snapshot). OpenInn's side is in its docs/ENGINE.md ("Expected guests, treats and seats, for a layer on top").
 Nagori (sirmmo/nagori) is the first game on it; its module is made from Izakaya di mezzanotte's people and arcs.
 
+**The GM runner** (`hosts/gm/`, docs/GM.md): the story layer with a room of its own, for a tabletop. A game master
+(at a terminal, `cli.mjs`) or an AI narrator (over MCP, `mcp/server.mjs`) opens an evening, seats the party's
+characters, advances time, listens, asks, serves, plays the regulars' stories and records decisions; the runner brings
+people in and seats them, knows who can overhear whom from where (the venue's neighbours and the module's one-way
+earshot), keeps a bill in coins and one attention and one notebook per character (the layer's `listeners`), and
+suggests the next beat. Its results keep the table's words, each player's and the GM's apart; the module's GM layer
+(`data/gm.json`: rumours' truth, hooks, levers, rules hints) only ever reaches the GM. It is all one
+`{ seed, party, commands }` log.
+
 **A virtual-tabletop host** (planned, not written): a module for a VTT where a game master runs an evening at an
-inn and the players' characters are its listeners. What it would need, and what is ready:
+inn and the players' characters are its listeners. The GM runner is most of it (docs/GM.md, Fitting the table's
+tools). What it would need, and what is ready:
 
 - *Ready in the engine:* the story layer (`hosts/layer.js`: the GM's scene is the room; tokens at a table give `seat`
   and `beside`, the GM's actor list gives `arrive`); the headless core; the session log (sync it to the players over the VTT's sockets, store
@@ -189,5 +199,8 @@ docker run --rm --network host -v $PWD:/w -v <node_modules with playwright 1.49.
   lint refusing a module that would reward drunkenness; keys for all of the writing.
 - `session.test.mjs`: a year as commands replays to the same game; a game master's evening; two listeners.
 - `ui.test.mjs`: every interface key the host uses has default words in both languages.
+- `gm-runner.test.mjs`, `gm-mcp.test.mjs`, `milestone.test.mjs`: the GM runner (seats, overhearing and attention
+  per character, the bill, pacing, replay, nothing of the GM's to the players), its MCP server over stdio, and The
+  Crooked Milestone's writing and evenings.
 - `openinn-host.test.mjs`: the story layer on a stand-in OpenInn: neighbours from seat anchors, an expected regular, a
   conversation overheard, a visit's story, a join, a question, a gesture as a treat, the close, the log replayed.
