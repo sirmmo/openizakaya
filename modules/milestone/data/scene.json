@@ -1,0 +1,421 @@
+{
+ "_about": "The Crooked Milestone seen from above, for a VTT scene (hosts/gm/scene.js → ofm-scene/1, tools/scene.mjs). Stand-in geometry: one grid space is five feet; x grows east, y south. The gallery is a balcony over the long table's north side, drawn along the north wall. Seats are where each seat's sitter stands; data/gm.json names the areas they belong to.",
+ "size": [
+  18,
+  12
+ ],
+ "grid": {
+  "distance": 5,
+  "units": "ft"
+ },
+ "ground": "cobbles",
+ "rooms": [
+  {
+   "id": "hall",
+   "role": "wood",
+   "poly": [
+    [
+     1,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "color": "#8a6a46"
+  },
+  {
+   "id": "hearth",
+   "role": "stone",
+   "poly": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "color": "#6e6458"
+  },
+  {
+   "id": "gallery",
+   "role": "wood",
+   "poly": [
+    [
+     4,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2.2
+    ],
+    [
+     4,
+     2.2
+    ]
+   ],
+   "color": "#a07c52"
+  },
+  {
+   "id": "yard",
+   "role": "cobbles",
+   "poly": [
+    [
+     14,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     14,
+     10
+    ]
+   ],
+   "color": "#8d8d84"
+  }
+ ],
+ "walls": [
+  [
+   1,
+   1,
+   14,
+   1,
+   "wall"
+  ],
+  [
+   1,
+   1,
+   1,
+   10,
+   "wall"
+  ],
+  [
+   1,
+   10,
+   6,
+   10,
+   "wall"
+  ],
+  [
+   6,
+   10,
+   7,
+   10,
+   "door"
+  ],
+  [
+   7,
+   10,
+   14,
+   10,
+   "wall"
+  ],
+  [
+   14,
+   1,
+   14,
+   1.5,
+   "wall"
+  ],
+  [
+   14,
+   1.5,
+   14,
+   2.5,
+   "door"
+  ],
+  [
+   14,
+   2.5,
+   14,
+   5,
+   "wall"
+  ],
+  [
+   14,
+   5,
+   14,
+   6,
+   "window"
+  ],
+  [
+   14,
+   6,
+   14,
+   10,
+   "wall"
+  ],
+  [
+   4,
+   2.2,
+   10,
+   2.2,
+   "fence"
+  ],
+  [
+   11,
+   7,
+   14,
+   7,
+   "wall"
+  ],
+  [
+   11,
+   7,
+   11,
+   8,
+   "wall"
+  ],
+  [
+   11.5,
+   1,
+   11.5,
+   2.8,
+   "wall"
+  ],
+  [
+   3,
+   10,
+   4,
+   10,
+   "window"
+  ],
+  [
+   9,
+   10,
+   10,
+   10,
+   "window"
+  ]
+ ],
+ "seats": {
+  "1": [
+   2.5,
+   6.4
+  ],
+  "2": [
+   2.5,
+   5.2
+  ],
+  "3": [
+   3.4,
+   3.6
+  ],
+  "4": [
+   5,
+   3.6
+  ],
+  "5": [
+   6.5,
+   3.6
+  ],
+  "6": [
+   8,
+   3.6
+  ],
+  "7": [
+   5,
+   5.8
+  ],
+  "8": [
+   6.5,
+   5.8
+  ],
+  "9": [
+   8,
+   5.8
+  ],
+  "10": [
+   10.3,
+   3.6
+  ],
+  "11": [
+   10.3,
+   4.8
+  ],
+  "12": [
+   10.3,
+   6.2
+  ],
+  "13": [
+   12,
+   8.5
+  ],
+  "14": [
+   13.2,
+   8.5
+  ],
+  "15": [
+   12.3,
+   2.0
+  ],
+  "16": [
+   13.4,
+   2.0
+  ],
+  "17": [
+   5.8,
+   1.6
+  ],
+  "18": [
+   8.2,
+   1.6
+  ],
+  "19": [
+   15.5,
+   3.2
+  ],
+  "20": [
+   15.5,
+   6.5
+  ]
+ },
+ "props": [
+  {
+   "kind": "hearth",
+   "x": 1.5,
+   "y": 5,
+   "w": 1,
+   "h": 2
+  },
+  {
+   "kind": "pillar",
+   "x": 2.6,
+   "y": 8.2,
+   "w": 0.8,
+   "h": 0.8,
+   "name": "the milestone"
+  },
+  {
+   "kind": "table",
+   "x": 6.5,
+   "y": 4.7,
+   "w": 4.6,
+   "h": 1,
+   "name": "the long table"
+  },
+  {
+   "kind": "table",
+   "x": 11.4,
+   "y": 4.9,
+   "w": 0.8,
+   "h": 3.8,
+   "name": "the counter"
+  },
+  {
+   "kind": "barrel",
+   "x": 12.6,
+   "y": 4,
+   "w": 0.8,
+   "h": 0.8
+  },
+  {
+   "kind": "barrel",
+   "x": 12.6,
+   "y": 5.2,
+   "w": 0.8,
+   "h": 0.8
+  },
+  {
+   "kind": "table",
+   "x": 12.6,
+   "y": 9.3,
+   "w": 1.6,
+   "h": 0.7,
+   "name": "the Nook's table"
+  },
+  {
+   "kind": "table",
+   "x": 12.85,
+   "y": 1.3,
+   "w": 1.6,
+   "h": 0.6,
+   "name": "the Snug's table"
+  },
+  {
+   "kind": "stairs",
+   "x": 3.2,
+   "y": 1.6,
+   "w": 0.8,
+   "h": 1.2,
+   "name": "the gallery stair"
+  },
+  {
+   "kind": "well",
+   "x": 16.2,
+   "y": 6.5,
+   "w": 0.8,
+   "h": 1.4,
+   "name": "the trough"
+  },
+  {
+   "kind": "crate",
+   "x": 16.2,
+   "y": 3.2,
+   "w": 0.8,
+   "h": 0.8,
+   "name": "the mounting block"
+  }
+ ],
+ "lights": [
+  {
+   "x": 1.6,
+   "y": 5,
+   "kind": "fire"
+  },
+  {
+   "x": 6.5,
+   "y": 4.7,
+   "kind": "lantern"
+  },
+  {
+   "x": 11.4,
+   "y": 4.9,
+   "kind": "lantern"
+  },
+  {
+   "x": 12.6,
+   "y": 8.6,
+   "kind": "candle"
+  },
+  {
+   "x": 12.9,
+   "y": 1.9,
+   "kind": "candle"
+  },
+  {
+   "x": 15.6,
+   "y": 1.8,
+   "kind": "lantern"
+  }
+ ]
+}

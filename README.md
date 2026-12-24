@@ -48,6 +48,13 @@ The MCP server's tools are `open_tavern`, `seat`, `advance`, `overhear`, `listen
 notebook and the GM's view. Its prompts are *narrate the room as the party walks in*, *run the next beat* and
 *summarise the evening*. **docs/GM.md** has the details.
 
+**At a Tabula table.** A tavern can also live in a Tabula party's log. AOTM's live table has a
+Tavern panel for the master and a notebook on each player's sheet. With `--tabula`, the MCP
+server joins the same log as a device of the master's, so an AI narrator and AOTM run one
+evening together. `node tools/scene.mjs modules/milestone` exports the venue as a Foundry scene
+(`ofm-scene/1`), with every seat a named spot. See docs/GM.md and the protocol's
+`integrations/openizakaya.md`.
+
 ## Run the sample
 
 It is a static page with no build step (vanilla ES modules).

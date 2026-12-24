@@ -7,9 +7,13 @@
 //
 //   node server.mjs                      stdio (an MCP client starts it)
 //   node server.mjs --http 8931          Streamable HTTP (with SSE streams) on 127.0.0.1:8931/mcp
+//   node server.mjs --tabula             the tavern lives in a Tabula party's log (docs/GM.md)
 //
 // Environment: OPENIZAKAYA_MODULES (where modules are, default the repository's modules/),
 // OPENIZAKAYA_GM_SAVES (where save and load read and write, default ~/.openizakaya-gm/saves).
+// With --tabula: OPENIZAKAYA_TABULA_URL (a Lilienstern server), OPENIZAKAYA_TABULA_PARTY (the
+// party id), OPENIZAKAYA_TABULA_TOKEN (the master's own bearer token), OPENIZAKAYA_TABULA_KEYS
+// (this host's device key file, default ~/.openizakaya-gm/tabula-device.json).
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { homedir } from 'node:os';
@@ -23,6 +27,7 @@ import { z } from 'zod';
 import { loadTavernDir } from '../node.js';
 import { createTavern, replayTavern } from '../runner.js';
 import { resultText, roomText, overhearText, notebookText, billText, suggestionText, gmText } from '../text.js';
+import { TabulaLink } from '../tabula-link.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const MODULES = resolve(process.env.OPENIZAKAYA_MODULES || join(HERE, '../../../modules'));
@@ -42,6 +47,13 @@ Ask the human game master before anything that cannot be undone or changes the c
 
 let T = null; // the table's tavern
 let opened = null; // { module, dir }
+let link = null; // the Tabula party, with --tabula
+const TABULA = process.argv.includes('--tabula') ? {
+  url: process.env.OPENIZAKAYA_TABULA_URL, party: process.env.OPENIZAKAYA_TABULA_PARTY, token: process.env.OPENIZAKAYA_TABULA_TOKEN,
+  keysFile: process.env.OPENIZAKAYA_TABULA_KEYS || join(homedir(), '.openizakaya-gm', 'tabula-device.json'),
+} : null;
+/** With --tabula: catch up with the party's log before reading the tavern. */
+const sync = async () => { if (link && T) await link.refresh(); };
 
 const text = (s) => ({ content: [{ type: 'text', text: s }] });
 const err = (s) => ({ content: [{ type: 'text', text: s }], isError: true });
@@ -55,10 +67,17 @@ function moduleDir(id) {
   return dir;
 }
 const saveFile = (name) => { if (!/^[A-Za-z0-9_-]{1,64}$/.test(name)) throw new Error('save names: letters, digits, - and _'); mkdirSync(SAVES, { recursive: true }); return join(SAVES, `${name}.json`); };
-/** Runs a command; the result as text (and the ids a follow-up call needs). */
-function run(cmd) {
+/** Runs a command; the result as text (and the ids a follow-up call needs). With --tabula the
+ *  command goes to the party's log as an order (if the runner takes it), and its words to the
+ *  table and to each player's seat, sealed; the GM-only part stays here. */
+async function run(cmd) {
   const bad = need(); if (bad) return bad;
   try {
+    if (link) {
+      const s = await link.run(cmd);
+      const out = resultText(T, s.result);
+      return text(s.sent ? `${out}\n\n(In the party log: the table's lines to the table, each player's sealed to their seat.)` : `${out}\n\n(Not sent to the party log: the runner refused it.)`);
+    }
     const r = T.dispatch(cmd);
     const out = resultText(T, r);
     return r.ok ? text(out) : { content: [{ type: 'text', text: out }], isError: false };
@@ -87,6 +106,18 @@ export function makeServer() {
     try {
       const dir = moduleDir(a.module);
       const { content, gm } = await loadTavernDir(dir);
+      if (TABULA) {
+        // The party's tavern: the one in its log (its seed, party and language win), or a new one for its seats.
+        if (!TABULA.url || !TABULA.party || !TABULA.token) throw new Error('--tabula needs OPENIZAKAYA_TABULA_URL, OPENIZAKAYA_TABULA_PARTY and OPENIZAKAYA_TABULA_TOKEN');
+        link = link || await TabulaLink.connect(TABULA);
+        const credits = (() => { try { return readFileSync(join(dir, 'CREDITS.md'), 'utf8').replace(/^#.*$/gm, '').replace(/\s+/g, ' ').trim().slice(0, 4000); } catch { return ''; } })();
+        const t = await link.tavern({ content, gm, createTavern, seed: a.seed, lang: a.lang || content.M.languages[0], system: a.system === 'none' ? null : a.system, credits });
+        T = t.T;
+        opened = { module: a.module, dir };
+        const head = `${t.attached ? 'Tavern attached to' : 'Joined the tavern of'} Tabula party ${TABULA.party}: ${content.M.title[T.log.lang] || content.M.title.en}. The party is the table's seats: ${T.party.map((p) => `${p.name} = ${p.id}`).join(', ')}.${t.attached ? '' : ` Its seed and language are the party's (${T.log.lang}).`} Areas: ${T.gm.areas.map((x) => `${x.id} ${x.seats[0]}–${x.seats[x.seats.length - 1]}`).join(', ')}.`;
+        if (!a.evening || T.E) return text(`${head}${T.E ? `\nEvening ${T.E.n} is open.` : ''}`);
+        return text(`${head}\n\n${(await run({ c: 'open', evening: a.evening })).content[0].text}`);
+      }
       T = createTavern(content, gm, { seed: a.seed, party: party(a.party), lang: a.lang, system: a.system === 'none' ? null : a.system });
       opened = { module: a.module, dir };
       const head = `Tavern open: ${content.M.title[T.log.lang] || content.M.title.en} (${content.calendar.nights} evenings). Party: ${T.party.map((p) => `${p.name} = ${p.id}`).join(', ')}. Areas: ${T.gm.areas.map((x) => `${x.id} ${x.seats[0]}–${x.seats[x.seats.length - 1]}`).join(', ')}.`;
@@ -117,7 +148,7 @@ export function makeServer() {
     title: 'What a character can overhear',
     description: 'The conversations a character can hear now from their seat, with a teaser of each. Private to that character’s player. Changes nothing.',
     inputSchema: { pc: pcId }, annotations: RO,
-  }, async ({ pc }) => need() || text(overhearText(T, pc)));
+  }, async ({ pc }) => need() || (await sync(), null) || text(overhearText(T, pc)));
 
   server.registerTool('listen', {
     title: 'Listen',
@@ -144,13 +175,13 @@ export function makeServer() {
   }, async (a) => run({ c: 'serve', ...a }));
 
   server.registerTool('bill', { title: 'A character’s bill', description: 'What a character owes, in coins. Set settle to true to pay it.', inputSchema: { pc: pcId, settle: z.boolean().default(false) }, annotations: { ...ACT, idempotentHint: true } },
-    async ({ pc, settle }) => need() || (settle ? run({ c: 'settle', pc }) : text(billText(T, pc))));
+    async ({ pc, settle }) => need() || (settle ? run({ c: 'settle', pc }) : (await sync(), text(billText(T, pc)))));
 
   server.registerTool('next_beat', {
     title: 'Suggest the next beat',
     description: 'The GM-only suggestion of what to do next, and why: what would be lost if not done soon, the character who has had least tonight, the hooks the party took, and when to let the table breathe instead. Changes nothing.',
     inputSchema: {}, annotations: RO,
-  }, async () => need() || text(suggestionText(T.nextBeat())));
+  }, async () => need() || (await sync(), null) || text(suggestionText(T.nextBeat())));
 
   server.registerTool('scene', {
     title: 'Play a story, or choose in it',
@@ -160,6 +191,7 @@ export function makeServer() {
     const bad = need(); if (bad) return bad;
     if (a.option !== undefined) return run({ c: 'choose', option: a.option });
     if (a.story) return run({ c: 'story', story: a.story, ...(a.with ? { with: a.with } : {}) });
+    await sync();
     const sc = T.scene(), v = T.gmView();
     return text(`[GM ONLY — never read this out or tell it to the players]\n  ${sc ? `Waiting for a choice in ${sc.scene}: ${sc.options.map((o, i) => `${i + 1} ${o.id} “${o.text}” (${o.tag})`).join('; ')}` : 'No scene is waiting for a choice.'}\n  Stories waiting: ${(v.stories || []).map((s) => `${s.story}${s.beat ? ` [${s.beat}]` : ''}`).join('; ') || 'none'}`);
   });
@@ -171,12 +203,12 @@ export function makeServer() {
   }, async (a) => run({ c: 'decide', ...a }));
 
   server.registerTool('notebook', { title: 'A character’s notebook', description: 'The notes a character has, what can be joined, what was joined. Private to that player.', inputSchema: { pc: pcId }, annotations: RO },
-    async ({ pc }) => need() || text(notebookText(T, pc)));
+    async ({ pc }) => need() || (await sync(), null) || text(notebookText(T, pc)));
 
   server.registerTool('gm_view', { title: 'The GM view', description: 'GM ONLY: the undercurrent, the arcs and what is ready, the truth of every rumour the party knows, what is coming tonight, hooks, levers, the party’s state, and the suggestion.', inputSchema: {}, annotations: RO },
-    async () => need() || text(gmText(T)));
+    async () => need() || (await sync(), null) || text(gmText(T)));
 
-  server.registerTool('room', { title: 'The room', description: 'Who sits where, as the table sees it.', inputSchema: {}, annotations: RO }, async () => need() || text(roomText(T)));
+  server.registerTool('room', { title: 'The room', description: 'Who sits where, as the table sees it.', inputSchema: {}, annotations: RO }, async () => need() || (await sync(), null) || text(roomText(T)));
 
   server.registerTool('close_evening', { title: 'Close the evening', description: 'The evening ends: stories counted, keepsakes left, follow-ups for the next session. Ask the human GM first.', inputSchema: {}, annotations: ACT },
     async () => run({ c: 'close' }));
@@ -199,12 +231,37 @@ export function makeServer() {
     description: 'Rebuilds a tavern from a save: a name in the saves folder, or the JSON a save returned. Replaces the tavern that is open: ask the human GM first.',
     inputSchema: { name: z.string().optional(), log: z.string().optional(), module: z.string().default('milestone') }, annotations: ACT,
   }, async (a) => {
+    if (link) return err('At a Tabula table the party log is the save: open_tavern takes the party’s tavern from it.');
     try {
       const log = JSON.parse(a.log || readFileSync(saveFile(a.name || ''), 'utf8'));
       const { content, gm } = await loadTavernDir(moduleDir(a.module));
       T = replayTavern(content, gm, log);
       opened = { module: a.module };
       return text(`Loaded: ${T.log.commands.length} commands replayed. ${T.E ? `Evening ${T.E.n} is open.` : 'No evening open.'}\n\n${roomText(T)}`);
+    } catch (e) { return err(`Error: ${e.message}`); }
+  });
+
+  // ---- the players' requests, at a Tabula table (--tabula)
+  server.registerTool('tabula_proposals', {
+    title: 'Players’ requests',
+    description: 'At a Tabula table: what the players asked to do from their sheets (listen, ask, join, tell, order, pay, sit), waiting for the GM. Each is for that player’s own character. Changes nothing.',
+    inputSchema: {}, annotations: RO,
+  }, async () => {
+    if (!link || !T) return err('Not at a Tabula table (start the server with --tabula, then open_tavern).');
+    const ps = await link.proposals();
+    if (!ps.length) return text('[GM ONLY]\n  No requests are waiting.');
+    return text(`[GM ONLY — the players' requests; ask the human GM before deciding one that matters]\n${ps.map((p) => `  ${p.id}: ${T.party.find((x) => x.id === p.from.seat)?.name || p.from.seat} wants ${p.body.order.op} ${JSON.stringify(Object.fromEntries(Object.entries(p.body.order).filter(([k]) => k !== 'op')))}`).join('\n')}`);
+  });
+  server.registerTool('tabula_decide', {
+    title: 'Decide a player’s request',
+    description: 'At a Tabula table: accept a player’s request (the runner tries it first; one it refuses is refused, with the reason) or refuse it. An accepted request runs as that character’s action: its words reach that player privately and the table as usual.',
+    inputSchema: { id: z.string().describe('the request id, from tabula_proposals'), accept: z.boolean(), why: z.string().max(400).optional() }, annotations: ACT,
+  }, async ({ id, accept, why }) => {
+    if (!link || !T) return err('Not at a Tabula table (start the server with --tabula, then open_tavern).');
+    try {
+      const r = await link.decide(id, accept, why || '');
+      if (!r.sent) return text(`Refused${r.why ? ` (${r.why})` : ''}.`);
+      return text(resultText(T, r.result));
     } catch (e) { return err(`Error: ${e.message}`); }
   });
 

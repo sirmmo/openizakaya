@@ -340,30 +340,64 @@ A module that uses SRD terms includes the SRD's own attribution, word for word. 
 
 ## Fitting the table's tools: Tabula, ofm-npcs, Foundry
 
-Nothing here is built yet. What is ready, and what each link would take:
+**A Tabula party log** (built; the protocol's `integrations/openizakaya.md` has the whole design).
+A tavern is a Tabula holding with the engine `openizakaya/1`:
 
-**A Tabula party log** (`/srv/ofm/table-protocol`). The runner's log has the same shape as a holding
-engine's: a seed and plain-JSON commands. The OpenBastion pattern fits it:
+- `holding.attach` (to the master only: its seed would tell who comes tonight) with
+  `init: { seed, params: { module, version, party, lang, system } }`, the party being the table's
+  seats (`pc` is the seat id);
+- each command a `holding.order`, `order: { op: "<c>", …args }` (a `decide` keeps its note on the
+  master's device); players propose `seat`, `listen`, `join`, `tell`, `ask`, `serve` and `settle`
+  for their own character, and the master accepts after a trial;
+- TABLE lines as one `chat.message` to the table, each character's own lines and notebook as a
+  sealed `handout.send` to their seat; GM-ONLY text never enters the log;
+- after each evening a `holding.report` with the fingerprint, and `session.start` / `session.end`
+  around an evening the tavern started.
 
-- a holding with `engine: "openizakaya/1"`, attached by `holding.attach`, with
-  `init: { seed, params: { module, party, lang, system } }`;
-- each command as a `holding.order`, with `order: { op: "<c>", …args }`;
-- after each evening, a `holding.report` with a fingerprint, for example a hash of `JSON.stringify(T.L.game)`;
-- the evening bracketed by `session.start` and `session.end`, with the summary (`T.summary()`) in the end;
-- table-facing moments (a regular met, a hook offered) as `event.raise` entries with the order in `causes`.
+AOTM's live table runs it: the master's **Tavern** panel and each player's **notebook at the
+tavern**.
 
-Two things need care:
+**With an AI narrator at the same table** (`--tabula`): the MCP server joins the party's log on
+a Lilienstern server as one of the master's devices. AOTM's panel and the AI then run one
+tavern, in one log.
 
-- A tavern holding type would be an addition to the rules model, not to the protocol.
-- Notes, private views and the GM layer never go in a `to: "table"` entry. A character's notebook can go to
-  `seat:<id>`.
+```sh
+OPENIZAKAYA_TABULA_URL=https://lilienstern.fantasymaps.org OPENIZAKAYA_TABULA_PARTY=<party id> \
+OPENIZAKAYA_TABULA_TOKEN=<the master's bearer token> node hosts/gm/mcp/server.mjs --tabula
+```
+
+- `open_tavern` takes the party's tavern if it has one (its seed, party and language win), or
+  attaches one for the party's seats.
+- Every command goes to the log as an order. One the runner refuses is not sent.
+- The host catches up before every tool call, so it folds the AOTM panel's orders too.
+- `tabula_proposals` and `tabula_decide` show the players' requests and decide them.
+- The host's device key is kept in `OPENIZAKAYA_TABULA_KEYS` (default
+  `~/.openizakaya-gm/tabula-device.json`).
+- `load` is off: the log is the save.
+- The code is `hosts/gm/tabula-link.js`, with Tabula's reference library vendored in
+  `hosts/gm/tabula/` (`tools/vendor-tabula.sh`).
+
+**The venue as a Foundry scene** (built). A module MAY have a plan of the room seen from above,
+`data/scene.json` (or `files.scene`): the rooms, walls, doors and windows, props, lights, and a
+place for every seat. The Crooked Milestone has one, in stand-in geometry. `hosts/gm/scene.js`
+turns it into an `ofm-scene/1` description, the format OpenInn's "Export to Foundry" writes.
+
+```sh
+node tools/scene.mjs modules/milestone                 # crooked-milestone….foundry.json
+node tools/scene.mjs modules/milestone --code --lang it  # a share code, "ofm1.…"
+```
+
+ofm-map-canvas imports it in Foundry (and the scene generator draws it, source `openizakaya`).
+The areas' names become notes, and every seat a named spot (`spots`). Tabula for Foundry can read
+a token on a seat's spot as that character taking the seat. Only what the players may see goes in:
+nothing of earshot, regulars or rumours.
 
 **ofm-npcs** (`/srv/ofm/vtt/services/npcs`). A regular maps to an NPC with `data/gm.json`,
 `regulars.<who>.npc = { world, id, bbox }`. The service generates people per frame, so the bbox lets a host
 fetch them again. A host can then show the NPC's look and stats beside the regular's story. Curated NPCs
 (`<world>-<id>`) are the stable choice.
 
-**A Foundry module** (`openizakaya-foundry`, planned). It would follow the conventions of the existing OFM
+**In Foundry VTT** (designed in Tabula's `integrations/openizakaya.md`, "Foundry": the tavern in Tabula for Foundry, not a module of its own). Before it, the plan for a module of its own (`openizakaya-foundry`): It would follow the conventions of the existing OFM
 and Tabula modules: compatibility 12–13, `game.modules.get(id).api`, world settings, flags, and a recommends
 link to `tabula-foundry` and `ofm-npcs`. In it:
 
@@ -393,5 +427,12 @@ node tools/lint.mjs modules/milestone
 - no GM-only text ever in what the players get.
 
 `tests/gm-mcp.test.mjs` spawns the MCP server over stdio and runs a short evening through tool calls.
+
+`tests/gm-tabula.test.mjs` runs the `--tabula` link against a real `lilienstern-server` (set
+`LIL_BIN`): the attach, orders, sealed notes, a second master's device folding the same tavern, a
+player's request decided, no GM-layer text in the log.
+
+`tests/scene.test.mjs` checks the venue's `ofm-scene/1` description: every seat is a spot on a
+floor, no GM text, and the share code reads back.
 
 `tests/milestone.test.mjs` checks the module's writing and plays its evenings in the web host's engine.
