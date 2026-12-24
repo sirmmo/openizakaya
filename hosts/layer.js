@@ -29,6 +29,9 @@
 //   { c: 'act', a }   the player: listen {conv} · open {story} · skip {story} · ask {join} · join {join}
 //                     · gesture {join} (→ { treat: { guest, item } }: the room serves it on the house)
 //                     · sceneDone {scene, notes, effects, guest?}
+//                     With several listeners (opts.listeners: one per player character) a.by names whose
+//                     attention and notebook an action uses; sceneDone's by may be a list (everyone who
+//                     heard the scene gets its notes). Each listener can listen to a conversation once.
 //   { c: 'close', t, shelf? }  the night ends (shelf: a keepsake can go on the shelf); returns the ledger
 //
 // Everything random is seeded by the seed and the night (engine/season.js rng), so the same log
@@ -74,25 +77,28 @@ export function roomOf(content) { return { ...ROOM_DEFAULTS, ...(content.M.room 
 
 export function createStoryLayer(content, opts = {}) {
   const seed = seedNumber(opts.seed ?? 7);
-  const log = { module: content.M.id, version: content.M.version, layer: 1, seed: opts.seed ?? 7, commands: [] };
+  const party = opts.listeners && opts.listeners.length > 1 ? [...opts.listeners] : null;
+  const log = { module: content.M.id, version: content.M.version, layer: 1, seed: opts.seed ?? 7, ...(party ? { listeners: party } : {}), commands: [] };
   const L = {
     content, log, seed, N: null, feed: [], last: null,
-    game: opts.game ? clone(opts.game) : newGame(content, seed),
+    game: opts.game ? clone(opts.game) : newGame(content, seed, party ? { listeners: party } : {}),
     dispatch(cmd) { const r = apply(L, cmd); log.commands.push(clone(cmd)); return r; },
     // ---- what the host shows
     overheard: () => (L.N ? L.N.overheard.filter((o) => o.state === 'open') : []),
-    attention: () => (L.N ? L.N.attention : content.M.attention),
+    /** The listeners (one per player character), or [null] with one. */
+    listeners: () => listenersOf(L),
+    attention: (by = null) => attentionOf(L, by),
     stories: () => storiesWaiting(L),
-    questions: () => questionsNow(L),
-    gestures: () => gesturesNow(L),
-    joinable: () => joinableOf(L.game, content),
-    hint: () => hintOf(L),
-    notebook: () => notebookOf(L),
+    questions: (by = null) => questionsNow(L, by),
+    gestures: (by = null) => gesturesNow(L, by),
+    joinable: (by = null) => joinableOf(L.game, content, by),
+    hint: (by = null) => hintOf(L, by),
+    notebook: (by = null) => notebookOf(L, by),
     whoIs: (guest) => L.N?.guests[guest]?.who || null,
     /** The guest who is this person tonight (seated or not), or null. */
     guestOf: (who) => { const e = L.N && Object.entries(L.N.guests).find(([, x]) => x.who === who && here(x)); return e ? Number(e[0]) : null; },
     /** What a scene's conditions read now (engine/story.js cond): play a scene with a Runner on a copy of it. */
-    env: () => envNow(L),
+    env: (by = null) => envNow(L, {}, by),
     /** The earliest minute something is due without the room doing anything (a conversation starting
      *  between neighbours, one ending): the host sends a step by then. */
     wake: () => wakeOf(L),
@@ -102,7 +108,7 @@ export function createStoryLayer(content, opts = {}) {
 
 /** Rebuilds a layer from its log. */
 export function replayStory(content, log) {
-  const L = createStoryLayer(content, { seed: log.seed });
+  const L = createStoryLayer(content, { seed: log.seed, listeners: log.listeners || null });
   for (const cmd of log.commands) L.dispatch(cmd);
   return L;
 }
@@ -128,11 +134,32 @@ function need(L) { if (!L.N) throw new Error('no night is open'); }
 const emit = (L, e) => { L.feed.push(e); return e; };
 const person = (L, who) => L.content.people[who];
 
+// ---------------------------------------------------------------- listeners
+// One listener: the game's own notebook and N.attention, exactly as before. Several (one per player
+// character): each has an attention of their own (N.attn) and a notebook (engine/rules.js book).
+const listenersOf = (L) => (L.game.party && L.game.party.length > 1 ? L.game.party : [null]);
+const isFirst = (L, by) => !by || !L.game.party || L.game.party[0] === by;
+function attentionOf(L, by = null) {
+  if (!L.N) return L.content.M.attention;
+  return isFirst(L, by) ? L.N.attention : (L.N.attn[by] ?? L.content.M.attention);
+}
+function spend(L, by) { if (isFirst(L, by)) L.N.attention -= 1; else L.N.attn[by] = attentionOf(L, by) - 1; }
+const byList = (by) => (Array.isArray(by) ? (by.length ? by : [null]) : [by ?? null]);
+/** What all the listeners know between them (a beat's needs read it: someone at the table joined it). */
+function shared(L) {
+  if (!L.game.party) return {};
+  const books = listenersOf(L).map((by) => book(L.game, by));
+  const all = (k) => [...new Set(books.flatMap((b) => b[k]))];
+  return { notes: all('notes'), joins: all('joins'), used: all('used') };
+}
+
 // ---------------------------------------------------------------- the night opens
 
-function envNow(L, extra = {}) {
+function envNow(L, extra = {}, by) {
   const N = L.N;
-  return envOf(L.content, L.game, N ? { week: N.w, season: N.season, cold: N.cold, event: N.event, present: (who) => presentWho(L, who), ...extra } : extra);
+  // a listener's own notebook (a scene's conditions); with no one named, what the table knows
+  const B = by !== undefined && by !== null ? (({ notes, joins, used }) => ({ notes, joins, used }))(book(L.game, by)) : shared(L);
+  return envOf(L.content, L.game, N ? { week: N.w, season: N.season, cold: N.cold, event: N.event, present: (who) => presentWho(L, who), ...B, ...extra } : { ...B, ...extra });
 }
 
 function startNight(L, cmd) {
@@ -148,7 +175,7 @@ function startNight(L, cmd) {
   const N = L.N = {
     n, w, day: cmd.day || null, season: cmd.season || null, cold: cmd.cold ?? (R0.cold || []).includes(cmd.season), event: cmd.event || null,
     rules: { ...STORY_RULES, ...(cmd.rules || {}) }, t: 0,
-    guests: {}, pairs: {}, overheard: [], attention: M.attention, stories: [], treats: [],
+    guests: {}, pairs: {}, overheard: [], attention: M.attention, attn: {}, stories: [], treats: [],
     notesTonight: [], joinsTonight: [], heardTonight: [], missed: [], beatsTonight: [], present: [], expect: [], convs: [],
   };
   const plan = planNight(L);
@@ -361,10 +388,10 @@ function served(L, s) {
   if (!k) return;
   N.treats = N.treats.filter((q) => q !== k);
   const j = C.joins.find((q) => q.id === k.join);
-  const B = book(L.game, null);
+  const B = book(L.game, k.by ?? null);
   if (!B.used.includes(j.id)) B.used.push(j.id);
   if (r) r.mood = round2((r.mood || 0) + 2);
-  emit(L, { type: 'scene', scene: j.scene, guest: s.guest, who: x.who, gesture: j.id });
+  emit(L, { type: 'scene', scene: j.scene, guest: s.guest, who: x.who, gesture: j.id, ...(k.by ? { by: k.by } : {}) });
 }
 
 /** The room's word for an item back into the module's (room.items maps the module's to the room's). */
@@ -402,6 +429,8 @@ function talk(L) {
   for (const o of N.overheard) {
     if (o.state !== 'open') continue;
     if (N.t > o.until || !here(N.guests[o.a]) || !here(N.guests[o.b]) || N.pairs[pairKey(o.a, o.b)] === undefined) {
+      // several listeners: a conversation stays open for the others after one listens; it was heard if anyone did
+      if (o.by?.length) { o.state = 'heard'; emit(L, { type: 'ended', conv: o.conv }); continue; }
       o.state = 'missed'; N.missed.push(o.conv);
       emit(L, { type: 'missed', conv: o.conv });
     }
@@ -463,8 +492,8 @@ function beatTurn(L, j) {
   return a.beats.filter((x) => x.n < b.n).every((x) => L.game.beats[x.id] !== undefined || w > x.weeks[1]);
 }
 
-function questionsNow(L) {
-  const C = L.content, B = book(L.game, null), out = [];
+function questionsNow(L, by = null) {
+  const C = L.content, B = book(L.game, by), out = [];
   if (!L.N || !L.N.rules.questions) return out;
   for (const j of C.joins) {
     if (j.kind !== 'question' || !B.joins.includes(j.id) || B.used.includes(j.id) || !beatTurn(L, j)) continue;
@@ -476,15 +505,15 @@ function questionsNow(L) {
   return out;
 }
 
-function gestureReady(L, j) {
-  const B = book(L.game, null);
+function gestureReady(L, j, by = null) {
+  const B = book(L.game, by);
   return j.kind === 'gesture' && B.joins.includes(j.id) && !B.used.includes(j.id) && (!j.when || (j.when === 'cold' && L.N?.cold)) && beatTurn(L, j);
 }
-function gesturesNow(L) {
+function gesturesNow(L, by = null) {
   const C = L.content, out = [];
   if (!L.N || !L.N.rules.gestures) return out;
   for (const j of C.joins) {
-    if (!gestureReady(L, j)) continue;
+    if (!gestureReady(L, j, by)) continue;
     const guest = guestOf(L, j.who);
     if (guest === null || L.N.treats.some((k) => k.join === j.id)) continue;
     out.push({ join: j.id, guest, who: j.who, item: j.item, roomItem: roomItem(C, j.item) });
@@ -500,10 +529,13 @@ function act(L, a) {
       if (!N) return fail('noNight');
       const o = N.overheard.find((x) => x.conv === a.conv && x.state === 'open');
       if (!o) return fail('nothingToHear');
-      if (N.rules.attentionLimit && N.attention <= 0) return fail('noAttention');
-      if (N.rules.attentionLimit) N.attention -= 1;
-      o.state = 'heard';
-      N.heardTonight.push(o.conv); L.game.heard.push(o.conv);
+      const by = a.by ?? null;
+      if (L.game.party && (o.by || []).includes(by)) return fail('alreadyHeard');
+      if (N.rules.attentionLimit && attentionOf(L, by) <= 0) return fail('noAttention');
+      if (N.rules.attentionLimit) spend(L, by);
+      if (L.game.party) o.by = [...(o.by || []), by]; else o.state = 'heard';
+      if (!N.heardTonight.includes(o.conv)) N.heardTonight.push(o.conv);
+      if (!L.game.heard.includes(o.conv)) L.game.heard.push(o.conv);
       return { ok: true, scene: o.conv };
     }
     case 'open': {
@@ -519,28 +551,28 @@ function act(L, a) {
       return { ok: true };
     }
     case 'ask': {
-      const q = questionsNow(L).find((x) => x.join === a.join);
+      const q = questionsNow(L, a.by ?? null).find((x) => x.join === a.join);
       if (!q) return fail('cannotAsk');
       const j = C.joins.find((x) => x.id === a.join);
-      book(L.game, null).used.push(j.id);
+      book(L.game, a.by ?? null).used.push(j.id);
       const r = L.game.regulars[j.who];
       if (r) r.mood = round2((r.mood || 0) + 1);
       return { ok: true, scene: j.scene, guest: q.guest };
     }
     case 'join': {
-      const B = book(L.game, null);
+      const B = book(L.game, a.by ?? null);
       const j = C.joins.find((x) => x.id === a.join);
       if (!j || B.joins.includes(j.id)) return fail('cannotJoin');
       if (!j.notes.every((id) => B.notes.includes(id))) return fail('missingNotes');
       B.joins.push(j.id);
       if (N) N.joinsTonight.push(j.id);
-      emit(L, { type: 'joined', join: j.id });
+      emit(L, { type: 'joined', join: j.id, ...(a.by ? { by: a.by } : {}) });
       return { ok: true, kind: j.kind };
     }
     case 'gesture': {
-      const gs = gesturesNow(L).find((x) => x.join === a.join);
+      const gs = gesturesNow(L, a.by ?? null).find((x) => x.join === a.join);
       if (!gs) return fail('noGesture');
-      N.treats.push({ join: gs.join, guest: gs.guest, item: gs.item });
+      N.treats.push({ join: gs.join, guest: gs.guest, item: gs.item, ...(a.by ? { by: a.by } : {}) });
       return { ok: true, treat: { guest: gs.guest, item: gs.item, roomItem: gs.roomItem } };
     }
     case 'sceneDone': return sceneDone(L, a);
@@ -557,7 +589,7 @@ function sceneDone(L, a) {
     if (who && typeof e.mood === 'number' && g.regulars[who]) g.regulars[who].mood = round2((g.regulars[who].mood || 0) + e.mood);
     if (e.free && N && a.guest !== undefined) for (const it of [].concat(e.free)) N.treats.push({ join: null, guest: a.guest, item: it });
   }
-  for (const id of a.notes || []) addNote(L, id);
+  for (const by of byList(a.by)) for (const id of a.notes || []) addNote(L, id, by);
   // a story beat counts as played once its main scene has been
   const n = N ? N.n : g.night;
   for (const b of C.beats.values()) {
@@ -575,13 +607,13 @@ function sceneDone(L, a) {
   return { ok: true, treats: N ? N.treats.filter((k) => k.join === null && k.guest === a.guest).map((k) => ({ guest: k.guest, item: k.item, roomItem: roomItem(C, k.item) })) : [] };
 }
 
-function addNote(L, id) {
-  const C = L.content, B = book(L.game, null);
+function addNote(L, id, by = null) {
+  const C = L.content, B = book(L.game, by);
   if (!C.notes.has(id) || B.notes.includes(id)) return false;
   B.notes.push(id);
-  if (L.N) L.N.notesTonight.push(id);
-  emit(L, { type: 'note', note: id });
-  if (joinableOf(L.game, C).length) emit(L, { type: 'joinable' });
+  if (L.N && !L.N.notesTonight.includes(id)) L.N.notesTonight.push(id);
+  emit(L, { type: 'note', note: id, ...(by ? { by } : {}) });
+  if (joinableOf(L.game, C, by).length) emit(L, { type: 'joinable', ...(by ? { by } : {}) });
   return true;
 }
 
@@ -590,7 +622,7 @@ function addNote(L, id) {
 function closeNight(L, cmd) {
   const C = L.content, N = L.N, g = L.game;
   N.t = Math.max(N.t, cmd.t ?? N.t);
-  for (const o of N.overheard) if (o.state === 'open') { o.state = 'missed'; N.missed.push(o.conv); }
+  for (const o of N.overheard) if (o.state === 'open') { if (o.by?.length) o.state = 'heard'; else { o.state = 'missed'; N.missed.push(o.conv); } }
   const seen = [...N.present].filter((who) => person(L, who)?.kind === 'regular' && g.regulars[who]);
   const stagesBefore = Object.fromEntries(seen.map((who) => [who, stageOf(C, g, who)]));
   for (const who of seen) g.regulars[who].visits += 1;
@@ -612,6 +644,7 @@ function closeNight(L, cmd) {
   const ledger = {
     n: N.n, w: N.w, present: seen, heard: [...N.heardTonight], missed: [...N.missed], notes: [...N.notesTonight], joins: [...N.joinsTonight],
     beats: [...N.beatsTonight], bottles, shelfFull, noShelf, stages, after: g.after.map((s) => s.id), attention: N.attention,
+    ...(g.party ? { attn: Object.fromEntries(listenersOf(L).map((by) => [by, attentionOf(L, by)])) } : {}),
   };
   g.history.push({ n: N.n, heard: ledger.heard.length, notes: ledger.notes.length, beats: ledger.beats.length });
   g.night = N.n + 1;
@@ -624,14 +657,14 @@ function closeNight(L, cmd) {
 // ---------------------------------------------------------------- what to suggest, the notebook
 
 /** The one story thing worth the player's attention now: { key, … } or null. */
-function hintOf(L) {
+function hintOf(L, by = null) {
   const N = L.N;
   if (N) {
-    const o = N.overheard.find((x) => x.state === 'open');
-    if (o && (!N.rules.attentionLimit || N.attention > 0)) return { key: 'listen', conv: o.conv, a: o.a, b: o.b, whoA: N.guests[o.a]?.who, whoB: N.guests[o.b]?.who, left: N.attention };
-    const q = questionsNow(L)[0];
+    const o = N.overheard.find((x) => x.state === 'open' && !(x.by || []).includes(by));
+    if (o && (!N.rules.attentionLimit || attentionOf(L, by) > 0)) return { key: 'listen', conv: o.conv, a: o.a, b: o.b, whoA: N.guests[o.a]?.who, whoB: N.guests[o.b]?.who, left: attentionOf(L, by) };
+    const q = questionsNow(L, by)[0];
     if (q) return { key: 'ask', ...q };
-    const gs = gesturesNow(L)[0];
+    const gs = gesturesNow(L, by)[0];
     if (gs) return { key: 'gesture', ...gs };
     const s = storiesWaiting(L).find((x) => x.who && guestOf(L, x.who) !== null);
     if (s) return { key: 'story', story: s.id, who: s.who, guest: guestOf(L, s.who) };
@@ -639,18 +672,18 @@ function hintOf(L) {
     const s = storiesWaiting(L)[0];
     if (s) return { key: 'after', story: s.id, who: s.who };
   }
-  const j = joinableOf(L.game, L.content)[0];
+  const j = joinableOf(L.game, L.content, by)[0];
   if (j) return { key: 'join', join: j.id, subject: L.content.notes.get(j.notes[0])?.subject || null };
   return null;
 }
 
-function notebookOf(L) {
-  const C = L.content, g = L.game, B = book(g, null);
+function notebookOf(L, by = null) {
+  const C = L.content, g = L.game, B = book(g, by);
   const regulars = Object.keys(C.arcs).map((who) => ({
     who, stage: stageOf(C, g, who), visits: g.regulars[who]?.visits || 0, outcome: g.outcomes?.[who] || null,
     beats: beatsDone(C, g, who).map((b) => b.id), kept: (g.shelf || []).some((b) => b.who === who),
   }));
-  return { notes: [...B.notes], joins: [...B.joins], used: [...B.used], joinable: joinableOf(g, C).map((j) => j.id), regulars, heard: [...g.heard] };
+  return { notes: [...B.notes], joins: [...B.joins], used: [...B.used], joinable: joinableOf(g, C, by).map((j) => j.id), regulars, heard: [...g.heard] };
 }
 
 const round2 = (x) => Math.round(x * 100) / 100;
