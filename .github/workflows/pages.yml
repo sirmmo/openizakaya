@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: The GM runner's MCP server's dependencies (its test spawns it)
+        run: npm ci --prefix hosts/gm/mcp
       - run: node --test tests/*.test.mjs
       - name: Lint every module
         run: for m in modules/*/; do node tools/lint.mjs "$m"; done

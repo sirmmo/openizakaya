@@ -1,0 +1,15 @@
+{
+  "name": "openizakaya-gm-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The OpenIzakaya GM runner as an MCP server: a game master, or an AI narrator, runs a tavern evening through tool calls.",
+  "bin": { "openizakaya-gm-mcp": "server.mjs" },
+  "scripts": { "start": "node server.mjs", "http": "node server.mjs --http 8931" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "3.25.76"
+  },
+  "license": "GPL-3.0-or-later"
+}
