@@ -1,0 +1,40 @@
+{
+ "id": "sefa-4-waiting",
+ "cast": [
+  "sefa"
+ ],
+ "beat": "sefa-4",
+ "budget": 6,
+ "lines": [
+  {
+   "id": "cm-s4-01",
+   "who": "narr",
+   "en": "Sefa doesn’t ask for the Nook tonight. She stands at the counter in boots, a pack at her feet, one cup.",
+   "it": "Stasera Sefa non chiede il Nido. Sta al banco con gli stivali, uno zaino ai piedi, una tazza sola."
+  },
+  {
+   "id": "cm-s4-02",
+   "who": "sefa",
+   "en": "I’m done waiting at this end. I go down the Low Road at dawn, to the ninth arch, to the reed-cutters.",
+   "it": "Ho finito di aspettare da questa parte. All’alba scendo per la Strada Bassa, fino al nono arco, dai tagliatori di canne."
+  },
+  {
+   "id": "cm-s4-03",
+   "who": "sefa",
+   "en": "I know about the beast. I know the toll-house rides that road. I make glass; I know what breaks.",
+   "it": "Lo so della bestia. Lo so che il casello cavalca su quella strada. Faccio il vetro; so cosa si rompe."
+  },
+  {
+   "id": "cm-s4-04",
+   "who": "sefa",
+   "en": "If anyone here walks that way, I can pay in coast silver, and in being very grateful for a very long time.",
+   "it": "Se qualcuno qui va da quella parte, posso pagare in argento della costa, e in gratitudine per molto, molto tempo."
+  },
+  {
+   "id": "cm-s4-05",
+   "who": "narr",
+   "en": "She leaves the Nook’s second cup on the shelf behind the counter, upside down. “For when we’re both back.”",
+   "it": "Lascia la seconda tazza del Nido sullo scaffale dietro al banco, capovolta. «Per quando torniamo tutti e due.»"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "keeper-3",
+ "cast": [
+  "wenna",
+  "kit"
+ ],
+ "budget": 5,
+ "lines": [
+  {
+   "id": "cm-k3-01",
+   "who": "narr",
+   "en": "The Lantern Fair: paper lanterns strung from the yard gate to the milestone, and the whole town out in the square.",
+   "it": "La Fiera delle Lanterne: lanterne di carta appese dal cancello del cortile fino al miliario, e tutta la città in piazza."
+  },
+  {
+   "id": "cm-k3-02",
+   "who": "kit",
+   "en": "Found this in the attic, behind Aunt Bet’s trunk. A stick with notches and words burnt in.",
+   "it": "Ho trovato questo in soffitta, dietro al baule della zia Bet. Un bastone con delle tacche e delle parole bruciate sopra."
+  },
+  {
+   "id": "cm-k3-03",
+   "who": "wenna",
+   "en": "Her tally of the roads. North, twelve. Salt, nine. Mill, five. Toll, eight. And “Low Road, seven, to the coast”.",
+   "it": "La sua tacca delle strade. Nord, dodici. Sale, nove. Mulino, cinque. Pedaggio, otto. E «Strada Bassa, sette, fino alla costa».",
+   "note": "k_tally"
+  },
+  {
+   "id": "cm-k3-04",
+   "who": "wenna",
+   "en": "Seven leagues. One day’s ride, near enough. Hang it behind the counter, Kit. Where people can read it.",
+   "it": "Sette leghe. Un giorno di cavallo, più o meno. Appendilo dietro al banco, Kit. Dove la gente può leggerlo."
+  }
+ ]
+}

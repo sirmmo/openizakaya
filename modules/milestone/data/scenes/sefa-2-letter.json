@@ -1,0 +1,43 @@
+{
+ "id": "sefa-2-letter",
+ "cast": [
+  "sefa"
+ ],
+ "beat": "sefa-2",
+ "budget": 6,
+ "lines": [
+  {
+   "id": "cm-s2-01",
+   "who": "narr",
+   "en": "The storm puts a draught under every door. Sefa reads a letter by the Nook’s candle, for the third time tonight.",
+   "it": "Il temporale fa passare spifferi sotto ogni porta. Sefa legge una lettera alla candela del Nido, per la terza volta stasera."
+  },
+  {
+   "id": "cm-s2-02",
+   "who": "sefa",
+   "en": "“Sefa — I’ve found something on the river road that will make the coast towns rich and one family very poor.”",
+   "it": "«Sefa — ho trovato qualcosa sulla strada del fiume che renderà ricchi i paesi della costa e molto povera una famiglia.»",
+   "style": "letter",
+   "note": "s_letter"
+  },
+  {
+   "id": "cm-s2-03",
+   "who": "sefa",
+   "en": "“Don’t tell the toll-house you’re my sister. Meet me at the inn with the crooked stone. Love, T.”",
+   "it": "«Non dire al casello che sei mia sorella. Vediamoci alla locanda con la pietra storta. Con affetto, T.»",
+   "style": "letter"
+  },
+  {
+   "id": "cm-s2-04",
+   "who": "sefa",
+   "en": "I make glass, on the coast. He measures things. Neither of us is any good at being afraid.",
+   "it": "Io faccio il vetro, sulla costa. Lui misura le cose. Nessuno dei due è bravo ad avere paura."
+  },
+  {
+   "id": "cm-s2-05",
+   "who": "sefa",
+   "en": "I’m learning, though. Every evening a little more.",
+   "it": "Ma sto imparando. Ogni sera un po’ di più."
+  }
+ ]
+}

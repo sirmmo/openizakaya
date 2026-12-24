@@ -1,0 +1,84 @@
+{
+ "id": "sefa-1-door",
+ "cast": [
+  "sefa",
+  "wenna"
+ ],
+ "beat": "sefa-1",
+ "budget": 8,
+ "lines": [
+  {
+   "id": "cm-s1d-01",
+   "who": "narr",
+   "en": "A young woman in a coast-cut coat asks for the Nook, and two cups of hearth tea. She sets one across from her, untouched.",
+   "it": "Una giovane con un cappotto di taglio costiero chiede il Nido, e due tazze di tè del focolare. Ne mette una davanti a sé, intatta.",
+   "note": "s_twocups"
+  },
+  {
+   "id": "cm-s1d-02",
+   "who": "sefa",
+   "en": "He’s late. He was always late, but he always came.",
+   "it": "È in ritardo. Era sempre in ritardo, ma veniva sempre."
+  },
+  {
+   "id": "cm-s1d-03",
+   "who": "wenna",
+   "en": "I’ll keep the second cup hot, if you like.",
+   "it": "Se vuoi, ti tengo calda la seconda tazza."
+  },
+  {
+   "id": "cm-s1d-04",
+   "choice": [
+    {
+     "id": "cm-s1d-c1",
+     "en": "“Who are you waiting for?”",
+     "it": "«Chi aspetti?»",
+     "tag": {
+      "en": "she says a little",
+      "it": "dice un poco"
+     },
+     "set": {
+      "flag": {
+       "sefa_asked": true
+      }
+     },
+     "goto": "who"
+    },
+    {
+     "id": "cm-s1d-c2",
+     "en": "“Take your time. The Nook is yours.”",
+     "it": "«Fai con calma. Il Nido è tuo.»",
+     "tag": {
+      "en": "she stays till closing",
+      "it": "resta fino alla chiusura"
+     },
+     "set": {
+      "mood": 1
+     },
+     "goto": "time"
+    }
+   ]
+  },
+  {
+   "label": "who"
+  },
+  {
+   "id": "cm-s1d-05",
+   "who": "sefa",
+   "en": "Someone who wrote “the inn with the crooked stone, the first market eve”. This is the stone. This is the eve.",
+   "it": "Qualcuno che ha scritto «la locanda con la pietra storta, la prima vigilia di mercato». Questa è la pietra. Questa è la vigilia."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "time"
+  },
+  {
+   "id": "cm-s1d-06",
+   "who": "sefa",
+   "en": "Thank you. I’ll be here till you put the chairs up.",
+   "it": "Grazie. Resto finché non tiri su le sedie."
+  }
+ ]
+}

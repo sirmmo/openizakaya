@@ -1,0 +1,69 @@
+{
+ "id": "conv-ama-brannoc",
+ "cast": [
+  "ama",
+  "brannoc"
+ ],
+ "overheard": true,
+ "pair": [
+  "ama",
+  "brannoc"
+ ],
+ "teaser": {
+  "en": "“…a witness who can write…”",
+  "it": "«…un testimone che sappia scrivere…»"
+ },
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-ab-01",
+   "who": "ama",
+   "en": "She asked for you today, Brannoc. The widow. Between coughs.",
+   "it": "Oggi ha chiesto di te, Brannoc. La vedova. Tra un colpo di tosse e l’altro."
+  },
+  {
+   "id": "cm-ab-02",
+   "who": "brannoc",
+   "en": "For me? I bring her grandson his ledgers. She’s never said ten words to me.",
+   "it": "Di me? Porto i registri a suo nipote. Non mi ha mai detto dieci parole."
+  },
+  {
+   "id": "cm-ab-03",
+   "who": "ama",
+   "en": "She wants a witness before Charter Night. Someone who can write down what she says, and isn’t family.",
+   "it": "Vuole un testimone prima della Notte della Carta. Qualcuno che sappia scrivere quel che dice, e che non sia di famiglia.",
+   "note": "a_widow"
+  },
+  {
+   "id": "cm-ab-04",
+   "who": "brannoc",
+   "en": "I can write numbers. I’m not sure I want to write whatever she has to say.",
+   "it": "So scrivere i numeri. Non so se voglio scrivere quello che ha da dire."
+  },
+  {
+   "id": "cm-ab-05",
+   "who": "ama",
+   "en": "You’re softer than your coat. I know you paid the Tallow family’s toll yourself. The cart people.",
+   "it": "Sei più morbido del tuo cappotto. So che hai pagato tu il pedaggio dei Tallow. Quelli del carro.",
+   "note": "b_pays"
+  },
+  {
+   "id": "cm-ab-06",
+   "who": "brannoc",
+   "en": "Don’t say that in here. If the house hears it, I’m done, and the next collector won’t pay anybody’s.",
+   "it": "Non dirlo qui dentro. Se lo sa il casello, sono finito, e il prossimo esattore non pagherà per nessuno."
+  },
+  {
+   "id": "cm-ab-07",
+   "who": "ama",
+   "en": "Then come up the hill with me one morning. She hasn’t many left.",
+   "it": "Allora vieni su per la collina con me una mattina. Non gliene restano molte."
+  },
+  {
+   "id": "cm-ab-08",
+   "who": "brannoc",
+   "en": "One morning. Not this one.",
+   "it": "Una mattina. Non questa."
+  }
+ ]
+}

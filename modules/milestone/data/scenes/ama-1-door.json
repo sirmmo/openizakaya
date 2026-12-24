@@ -1,0 +1,29 @@
+{
+ "id": "ama-1-door",
+ "cast": [
+  "ama"
+ ],
+ "beat": "ama-1",
+ "budget": 4,
+ "lines": [
+  {
+   "id": "cm-a1d-01",
+   "who": "narr",
+   "en": "The door lets in the smell of camphor before it lets in the woman: broad, grey-braided, a basket on each arm.",
+   "it": "La porta fa entrare l’odore di canfora prima della donna: robusta, treccia grigia, un cesto per braccio."
+  },
+  {
+   "id": "cm-a1d-02",
+   "who": "ama",
+   "en": "The long table, Wenna, and the kettle as soon as it sings. I’ve been up the hill since noon.",
+   "it": "Il tavolo lungo, Wenna, e il bollitore appena canta. Sono sulla collina da mezzogiorno."
+  },
+  {
+   "id": "cm-a1d-03",
+   "who": "ama",
+   "en": "My patron at the toll-house coughs all night. Her grandson pays well and listens badly.",
+   "it": "La mia paziente al casello tossisce tutta la notte. Suo nipote paga bene e ascolta male.",
+   "note": "a_patron"
+  }
+ ]
+}

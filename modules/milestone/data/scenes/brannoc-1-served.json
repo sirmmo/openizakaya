@@ -1,0 +1,75 @@
+{
+ "id": "brannoc-1-served",
+ "cast": [
+  "brannoc",
+  "wenna"
+ ],
+ "beat": "brannoc-1",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-b1s-01",
+   "who": "narr",
+   "en": "He drinks with both hands around the cup, then counts coins onto the counter in a neat stack.",
+   "it": "Beve con tutte e due le mani attorno alla tazza, poi conta delle monete sul banco in una pila ordinata."
+  },
+  {
+   "id": "cm-b1s-02",
+   "who": "brannoc",
+   "en": "That’s for the Tallows’ slate. The cart family. Don’t tell them whose.",
+   "it": "Quelle sono per il conto dei Tallow. Quelli del carro. Non dite loro di chi sono."
+  },
+  {
+   "id": "cm-b1s-03",
+   "choice": [
+    {
+     "id": "cm-b1s-c1",
+     "en": "“Your secret’s safe with the stone.”",
+     "it": "«Il tuo segreto è al sicuro con la pietra.»",
+     "tag": {
+      "en": "a kept secret",
+      "it": "un segreto tenuto"
+     },
+     "set": {
+      "flag": {
+       "brannoc_secret": true
+      },
+      "mood": 1
+     },
+     "goto": "kept"
+    },
+    {
+     "id": "cm-b1s-c2",
+     "en": "“Why collect, if you pay it back?”",
+     "it": "«Perché riscuoti, se poi ripaghi?»",
+     "tag": {
+      "en": "he answers",
+      "it": "risponde"
+     },
+     "goto": "why"
+    }
+   ]
+  },
+  {
+   "label": "kept"
+  },
+  {
+   "id": "cm-b1s-04",
+   "who": "brannoc",
+   "en": "The stone keeps plenty. One more won’t tip it.",
+   "it": "La pietra ne tiene tanti. Uno in più non la farà cadere."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "why"
+  },
+  {
+   "id": "cm-b1s-05",
+   "who": "brannoc",
+   "en": "Because if I stop, they send Corin’s other men. They don’t pay anybody’s slate.",
+   "it": "Perché se smetto, mandano gli altri uomini di Corin. Quelli non pagano il conto di nessuno."
+  }
+ ]
+}

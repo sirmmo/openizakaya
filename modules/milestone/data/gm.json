@@ -1,0 +1,969 @@
+{
+ "_about": "The game master’s layer of the Crooked Milestone, read by the GM runner (hosts/gm/): where the seats are and who can overhear whom from where, how the bill is written, what players see of a newcomer, what is true behind every rumour, the hooks the regulars offer, the levers the tavern gives a GM, what each evening holds, and the optional rules hints (in rules, by system; the module works without any). Everything here is for the GM only: the runner never puts it in what it gives the players.",
+ "format": "openizakaya-gm/1",
+ "areas": [
+  {
+   "id": "hearth",
+   "seats": [
+    1,
+    2,
+    3
+   ],
+   "name": {
+    "en": "the hearth bench",
+    "it": "la panca del focolare"
+   },
+   "about": {
+    "en": "warm, by the milestone; seat 3 is at the long table’s end",
+    "it": "calda, accanto al miliario; il posto 3 è in fondo al tavolo lungo"
+   }
+  },
+  {
+   "id": "table",
+   "seats": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "name": {
+    "en": "the long table",
+    "it": "il tavolo lungo"
+   },
+   "about": {
+    "en": "six places, three facing three; the gallery looks down on it",
+    "it": "sei posti, tre di fronte a tre; la galleria ci guarda sopra"
+   }
+  },
+  {
+   "id": "counter",
+   "seats": [
+    10,
+    11,
+    12
+   ],
+   "name": {
+    "en": "the counter",
+    "it": "il banco"
+   },
+   "about": {
+    "en": "three stools; the end stool (12) backs onto the Nook’s thin wall",
+    "it": "tre sgabelli; l’ultimo (12) ha le spalle contro la parete sottile del Nido"
+   }
+  },
+  {
+   "id": "nook",
+   "seats": [
+    13,
+    14
+   ],
+   "name": {
+    "en": "the Nook",
+    "it": "il Nido"
+   },
+   "about": {
+    "en": "a booth for two, quiet; heard only from inside, or from the counter’s end stool",
+    "it": "una nicchia per due, tranquilla; si sente solo da dentro, o dall’ultimo sgabello del banco"
+   },
+   "quiet": true
+  },
+  {
+   "id": "snug",
+   "seats": [
+    15,
+    16
+   ],
+   "name": {
+    "en": "the Snug",
+    "it": "il Cantuccio"
+   },
+   "about": {
+    "en": "a booth by the yard door, quiet and draughty",
+    "it": "una nicchia vicino alla porta del cortile, tranquilla e piena di spifferi"
+   },
+   "quiet": true
+  },
+  {
+   "id": "gallery",
+   "seats": [
+    17,
+    18
+   ],
+   "name": {
+    "en": "the gallery",
+    "it": "la galleria"
+   },
+   "about": {
+    "en": "a balcony over the long table: you hear the table below without being part of it",
+    "it": "un ballatoio sopra il tavolo lungo: senti il tavolo di sotto senza farne parte"
+   }
+  },
+  {
+   "id": "yard",
+   "seats": [
+    19,
+    20
+   ],
+   "name": {
+    "en": "the yard",
+    "it": "il cortile"
+   },
+   "about": {
+    "en": "outside, by the stable door: the mounting block and the trough; where pipes are smoked",
+    "it": "fuori, vicino alla stalla: il montatoio e l’abbeveratoio; dove si fuma la pipa"
+   },
+   "outside": true
+  }
+ ],
+ "_earshot": "Who can overhear whom, beyond the neighbours in module.json: a listener’s seat → the seats they can hear from it (one way).",
+ "earshot": {
+  "12": [
+   13,
+   14
+  ],
+  "17": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "18": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "16": [
+   19
+  ],
+  "19": [
+   15,
+   16
+  ]
+ },
+ "groups": [
+  [
+   "pilgrim-elder",
+   "pilgrim-young"
+  ],
+  [
+   "warden-sergeant",
+   "warden-recruit"
+  ]
+ ],
+ "stay": {
+  "walkin": [
+   50,
+   110
+  ],
+  "regular": [
+   150,
+   240
+  ]
+ },
+ "coins": [
+  {
+   "id": "gp",
+   "cp": 100,
+   "name": {
+    "en": "gp",
+    "it": "mo"
+   }
+  },
+  {
+   "id": "sp",
+   "cp": 10,
+   "name": {
+    "en": "sp",
+    "it": "ma"
+   }
+  },
+  {
+   "id": "cp",
+   "cp": 1,
+   "name": {
+    "en": "cp",
+    "it": "mr"
+   }
+  }
+ ],
+ "staff": {
+  "keeper": "wenna",
+  "servers": [
+   "kit",
+   "joss"
+  ]
+ },
+ "looks": {
+  "oduya": {
+   "en": "a tall woman in a salt-white scarf, sixty or so, who counts her steps",
+   "it": "una donna alta con una sciarpa bianca di sale, sui sessanta, che conta i passi"
+  },
+  "pell": {
+   "en": "a thin man with ink to the knuckles, hugging a leather map tube",
+   "it": "un uomo magro con l’inchiostro fino alle nocche, che stringe un tubo da mappe di cuoio"
+  },
+  "ama": {
+   "en": "a broad grey-braided woman with two baskets, smelling of camphor",
+   "it": "una donna robusta con la treccia grigia e due cesti, che sa di canfora"
+  },
+  "brannoc": {
+   "en": "a very big man in a grey coat who apologises to the door frame",
+   "it": "un omone col cappotto grigio che chiede scusa allo stipite"
+  },
+  "sefa": {
+   "en": "a young woman in a coast-cut coat who orders two cups",
+   "it": "una giovane con un cappotto di taglio costiero che ordina due tazze"
+  },
+  "factor": {
+   "en": "a loud merchant with an abacus on a cord",
+   "it": "un mercante rumoroso con un abaco appeso a un cordino"
+  },
+  "courier": {
+   "en": "a rider soaked to the skin, a satchel held under her cloak",
+   "it": "una corriera fradicia fino alle ossa, una borsa sotto il mantello"
+  },
+  "minstrel": {
+   "en": "a minstrel with a cittern in oilcloth and a notebook full of verses",
+   "it": "un menestrello con una cetra avvolta nella tela cerata e un quaderno pieno di versi"
+  },
+  "pilgrim-elder": {
+   "en": "an old pilgrim with a staff worn shiny at the grip",
+   "it": "un vecchio pellegrino con un bastone lucido dove lo impugna"
+  },
+  "pilgrim-young": {
+   "en": "a young pilgrim limping on blistered feet",
+   "it": "una pellegrina giovane che zoppica per le vesciche"
+  },
+  "warden-sergeant": {
+   "en": "a road warden with a sergeant’s knot on her shoulder",
+   "it": "una guardia della strada col nodo da sergente sulla spalla"
+  },
+  "warden-recruit": {
+   "en": "a very young road warden, uniform too big",
+   "it": "una guardia giovanissima, la divisa troppo grande"
+  },
+  "drover": {
+   "en": "a drover with a crook and a dog that waits at the door",
+   "it": "una mandriana col bastone e un cane che aspetta alla porta"
+  },
+  "tinker": {
+   "en": "a tinker hung with pans who greets the keeper by name",
+   "it": "uno stagnino carico di pentole che saluta la locandiera per nome"
+  }
+ },
+ "undercurrent": {
+  "en": "Thirty years ago the Ninefold Bridge carried the Low Road down the river to the coast in two days. Aldous Varrow paid men to undermine its ninth pier; the spring flood did the rest. He built the toll bridge, won a charter that holds “while no other road crosses the river within a day’s ride”, and had the milestone’s fourth face chiselled off. His widow Edda is dying and wants to confess; his grandson Corin keeps the toll, the reeve dines with him, and the road wardens turn people back “for the beast”, a story the toll-house spread. Four weeks ago Teodor Ilun, a surveyor sent by the coast towns, found the ford by the ninth arch passable; Varrow riders hurt him on the road, and he lies with a broken leg among reed-cutters by the drowned bridge, who dare not move him past the patrols. If the party proves the Low Road passable before the charter is renewed, or brings Edda’s confession or the old ledger to daylight, the toll falls. How far that goes is the GM’s: a quiet town matter, or a road adventure.",
+  "it": "Trent’anni fa il Ponte dei Nove Archi portava la Strada Bassa lungo il fiume fino alla costa in due giorni. Aldous Varrow pagò degli uomini per scalzarne il nono pilone; la piena di primavera fece il resto. Costruì il ponte del pedaggio, ottenne una carta valida «finché nessun’altra strada attraversa il fiume entro un giorno di cavallo», e fece scalpellare via la quarta faccia del miliario. La vedova Edda sta morendo e vuole confessare; il nipote Corin tiene il pedaggio, il podestà cena con lui, e le guardie rimandano indietro la gente «per la bestia», una storia messa in giro dal casello. Quattro settimane fa Teodor Ilun, rilevatore mandato dai paesi della costa, trovò percorribile il guado al nono arco; i cavalieri dei Varrow lo ferirono sulla strada, e ora giace con una gamba rotta tra i tagliatori di canne presso il ponte annegato, che non osano spostarlo oltre le pattuglie. Se il gruppo dimostra che la Strada Bassa è percorribile prima che la carta sia rinnovata, o porta alla luce la confessione di Edda o il vecchio registro, il pedaggio cade. Fin dove arrivare lo decide il master: una faccenda di paese, o un’avventura di strada."
+ },
+ "offstage": {
+  "corin": {
+   "en": "Corin Varrow, the toll-master, thirty: charming in public, frightened in private; he did not undermine anything, but he will do a great deal to keep what his grandfather won.",
+   "it": "Corin Varrow, il gabelliere, trent’anni: affascinante in pubblico, spaventato in privato; non ha scalzato niente, ma farà molto per tenere ciò che il nonno ha vinto."
+  },
+  "edda": {
+   "en": "Edda Varrow, the widow, eighty-two, coughing at the toll-house; she knew, and has said nothing for thirty years.",
+   "it": "Edda Varrow, la vedova, ottantadue anni, tossisce al casello; sapeva, e per trent’anni non ha detto niente."
+  },
+  "reeve": {
+   "en": "Reeve Haskett, the town’s official: lazy rather than wicked, and fed every week at the toll-house.",
+   "it": "Il podestà Haskett, il funzionario della città: pigro più che malvagio, e nutrito ogni settimana al casello."
+  },
+  "teodor": {
+   "en": "Teodor Ilun, the surveyor, thirty-one, Sefa’s brother: alive, leg broken, sheltered by reed-cutters at the ninth arch.",
+   "it": "Teodor Ilun, il rilevatore, trentun anni, fratello di Sefa: vivo, gamba rotta, nascosto dai tagliatori di canne al nono arco."
+  }
+ },
+ "regulars": {
+  "oduya": {
+   "npc": null,
+   "secret": {
+    "en": "She saw the sabotage at nineteen and has told herself for thirty years that she misremembered.",
+    "it": "Ha visto il sabotaggio a diciannove anni e per trent’anni si è detta che ricordava male."
+   },
+   "wants": {
+    "en": "To see the ninth pier in daylight, and be sure.",
+    "it": "Vedere il nono pilone alla luce del giorno, ed esserne sicura."
+   }
+  },
+  "pell": {
+   "npc": null,
+   "secret": {
+    "en": "He is being paid to falsify the copy, and is too honest to do it well.",
+    "it": "Lo pagano per falsificare la copia, ed è troppo onesto per farlo bene."
+   },
+   "wants": {
+    "en": "A true map on a wall, and nobody hurt for it.",
+    "it": "Una mappa vera su un muro, e nessuno che si faccia male per questo."
+   }
+  },
+  "ama": {
+   "npc": null,
+   "secret": {
+    "en": "She has guessed what the widow wants to confess, and is afraid of what Corin will do.",
+    "it": "Ha capito cosa vuole confessare la vedova, e ha paura di cosa farà Corin."
+   },
+   "wants": {
+    "en": "Greyroot for her patron, and a witness at her bedside.",
+    "it": "Radice grigia per la sua paziente, e un testimone al suo capezzale."
+   }
+  },
+  "brannoc": {
+   "npc": null,
+   "secret": {
+    "en": "He has the old ledger page in his coat and could open the strongbox with a borrowed key.",
+    "it": "Ha la vecchia pagina del registro nel cappotto e potrebbe aprire la cassaforte con una chiave presa in prestito."
+   },
+   "wants": {
+    "en": "To stop collecting without anyone being hurt for it.",
+    "it": "Smettere di riscuotere senza che nessuno si faccia male."
+   }
+  },
+  "sefa": {
+   "npc": null,
+   "secret": {
+    "en": "Her brother’s letter warned her off the toll-house; she has told no one in town who she is.",
+    "it": "La lettera del fratello la metteva in guardia dal casello; in città non ha detto a nessuno chi è."
+   },
+   "wants": {
+    "en": "Her brother, alive.",
+    "it": "Suo fratello, vivo."
+   }
+  }
+ },
+ "rumours": {
+  "o_lastcaravan": {
+   "truth": "true",
+   "behind": {
+    "en": "She did drive the last wagons over; it was the morning before the ninth arch went.",
+    "it": "Ha davvero guidato gli ultimi carri; era la mattina prima che cadesse il nono arco."
+   }
+  },
+  "o_ninth_pier": {
+   "truth": "true",
+   "behind": {
+    "en": "Varrow’s hired men, undermining the pier. One of them still lives, as a ferryman’s widower on the coast.",
+    "it": "Uomini pagati dai Varrow, che scalzavano il pilone. Uno di loro è ancora vivo, vedovo di una traghettatrice sulla costa."
+   }
+  },
+  "p_survey": {
+   "truth": "true",
+   "behind": {
+    "en": "Teodor sent his sheets ahead by the relay before going down the river road.",
+    "it": "Teodor ha mandato avanti i fogli con la staffetta prima di scendere per la strada del fiume."
+   }
+  },
+  "p_clerk": {
+   "truth": "true",
+   "behind": {
+    "en": "The clerk is paid by Corin Varrow; the reeve knows and prefers not to.",
+    "it": "Il cancelliere è pagato da Corin Varrow; il podestà lo sa e preferisce non saperlo."
+   }
+  },
+  "p_fourth_road": {
+   "truth": "true",
+   "behind": {
+    "en": "The Low Road is passable on foot and by light cart at summer’s end, by the ford at the ninth arch.",
+    "it": "La Strada Bassa a fine estate si percorre a piedi e con carri leggeri, dal guado del nono arco."
+   }
+  },
+  "p_margin": {
+   "truth": "true",
+   "behind": {
+    "en": "Teodor guessed the toll-house would not want the ford found; he was right.",
+    "it": "Teodor aveva capito che il casello non voleva che si trovasse il guado; aveva ragione."
+   }
+  },
+  "a_patron": {
+   "truth": "true",
+   "behind": {
+    "en": "The patron is Edda Varrow.",
+    "it": "La paziente è Edda Varrow."
+   }
+  },
+  "a_greyroot": {
+   "truth": "true",
+   "behind": {
+    "en": "Greyroot eases her cough; it does not cure her. It grows thick on the drowned arches.",
+    "it": "La radice grigia calma la tosse; non la guarisce. Cresce fitta sugli archi annegati."
+   }
+  },
+  "a_widow": {
+   "truth": "true",
+   "behind": {
+    "en": "Edda wants to confess before her grandson renews the charter in her husband’s name.",
+    "it": "Edda vuole confessare prima che il nipote rinnovi la carta a nome del marito."
+   }
+  },
+  "a_confess": {
+   "truth": "true",
+   "behind": {
+    "en": "She is reliving the night she learned what Aldous had paid for.",
+    "it": "Rivive la notte in cui seppe cosa aveva pagato Aldous."
+   }
+  },
+  "b_collector": {
+   "truth": "true",
+   "behind": {
+    "en": "He has collected for eleven years and hates it.",
+    "it": "Riscuote da undici anni e lo detesta."
+   }
+  },
+  "b_pays": {
+   "truth": "true",
+   "behind": {
+    "en": "If Corin learns it, Brannoc is dismissed and the Tallows lose their cart.",
+    "it": "Se Corin lo scopre, Brannoc è licenziato e i Tallow perdono il carro."
+   }
+  },
+  "b_oldpage": {
+   "truth": "true",
+   "behind": {
+    "en": "The page is the payment to the men who undermined the ninth pier.",
+    "it": "La pagina è il pagamento agli uomini che scalzarono il nono pilone."
+   }
+  },
+  "b_strongbox": {
+   "truth": "true",
+   "behind": {
+    "en": "The ledger names the men, the sum and the date. Corin has never read it.",
+    "it": "Il registro dice i nomi degli uomini, la somma e la data. Corin non l’ha mai letto."
+   }
+  },
+  "s_twocups": {
+   "truth": "true",
+   "behind": {
+    "en": "The second cup is for Teodor.",
+    "it": "La seconda tazza è per Teodor."
+   }
+  },
+  "s_brother": {
+   "truth": "true",
+   "behind": {
+    "en": "Teodor is alive: see the undercurrent.",
+    "it": "Teodor è vivo: vedi il sottofondo."
+   }
+  },
+  "s_letter": {
+   "truth": "true",
+   "behind": {
+    "en": "The “one family” is the Varrows.",
+    "it": "La «famiglia» sono i Varrow."
+   }
+  },
+  "s_hut": {
+   "truth": "true",
+   "behind": {
+    "en": "He is there, in the reed-cutters’ hut, with a broken leg.",
+    "it": "È lì, nella capanna dei tagliatori di canne, con una gamba rotta."
+   }
+  },
+  "f_toll_up": {
+   "truth": "true",
+   "behind": {
+    "en": "Corin needs the money: the toll bridge itself needs repairs he cannot pay for.",
+    "it": "Corin ha bisogno di soldi: lo stesso ponte del pedaggio ha bisogno di riparazioni che non può pagare."
+   }
+  },
+  "f_arches": {
+   "truth": "true",
+   "behind": {
+    "en": "Seven of nine arches stand; the ninth is the broken one, by the ford.",
+    "it": "Sette archi su nove sono in piedi; il nono è quello rotto, accanto al guado."
+   }
+  },
+  "c_ford_station": {
+   "truth": "true",
+   "behind": {
+    "en": "The station-keeper is honest and frightened; she saw the Varrow riders follow him down.",
+    "it": "La guardiana della stazione è onesta e spaventata; ha visto i cavalieri dei Varrow seguirlo giù."
+   }
+  },
+  "c_beast": {
+   "truth": "false",
+   "behind": {
+    "en": "There is no beast. The toll-house started the story; the pedlar moved to the coast.",
+    "it": "Non c’è nessuna bestia. La storia l’ha messa in giro il casello; l’ambulante si è trasferito sulla costa."
+   }
+  },
+  "w_orders": {
+   "truth": "half",
+   "behind": {
+    "en": "The orders are real; the beast is not. The sergeant suspects as much.",
+    "it": "Gli ordini sono veri; la bestia no. La sergente lo sospetta."
+   }
+  },
+  "w_reeve_dines": {
+   "truth": "true",
+   "behind": {
+    "en": "Every week, and he never pays.",
+    "it": "Ogni settimana, e non paga mai."
+   }
+  },
+  "g_lights": {
+   "truth": "true",
+   "behind": {
+    "en": "The reed-cutters’ lanterns, and on some nights Varrow riders watching the ford.",
+    "it": "Le lanterne dei tagliatori di canne, e certe notti i cavalieri dei Varrow che sorvegliano il guado."
+   }
+  },
+  "g_curse": {
+   "truth": "false",
+   "behind": {
+    "en": "No curse: a sick old woman with a guilty memory.",
+    "it": "Nessuna maledizione: una vecchia malata con un ricordo colpevole."
+   }
+  },
+  "r_song": {
+   "truth": "half",
+   "behind": {
+    "en": "The ferrymen guessed right about the hand that was paid; nobody drowned.",
+    "it": "I traghettatori avevano indovinato la mano pagata; nessuno è annegato."
+   }
+  },
+  "k_lease": {
+   "truth": "true",
+   "behind": {
+    "en": "If the charter falls, the toll-house’s claim to the inn’s ground is open to question too.",
+    "it": "Se la carta cade, anche il diritto del casello sul terreno della locanda si può mettere in dubbio."
+   }
+  },
+  "k_worn": {
+   "truth": "false",
+   "behind": {
+    "en": "Chiselled, thirty years ago, on Aldous Varrow’s orders.",
+    "it": "Scalpellata, trent’anni fa, per ordine di Aldous Varrow."
+   }
+  },
+  "k_song": {
+   "truth": "half",
+   "behind": {
+    "en": "A fragment of the ferrymen’s song; see r_song.",
+    "it": "Un frammento della canzone dei traghettatori; vedi r_song."
+   }
+  },
+  "k_tally": {
+   "truth": "true",
+   "behind": {
+    "en": "Seven leagues: within a day’s ride, which is what the charter says.",
+    "it": "Sette leghe: entro un giorno di cavallo, proprio come dice la carta."
+   }
+  }
+ },
+ "hooks": [
+  {
+   "id": "guide",
+   "who": "oduya",
+   "beat": "oduya-4",
+   "title": {
+    "en": "Down the Low Road",
+    "it": "Giù per la Strada Bassa"
+   },
+   "pitch": {
+    "en": "Oduya will guide anyone who comes down the Low Road to the ninth arch, two days, from first light.",
+    "it": "Oduya guiderà chi viene giù per la Strada Bassa fino al nono arco, due giorni, dalla prima luce."
+   },
+   "gm": {
+    "en": "A road adventure: the ford, Varrow riders, the reed-cutters, Teodor. Walking it proves the road passable.",
+    "it": "Un’avventura di strada: il guado, i cavalieri dei Varrow, i tagliatori di canne, Teodor. Percorrerla dimostra che la strada è percorribile."
+   }
+  },
+  {
+   "id": "map",
+   "who": "pell",
+   "beat": "pell-4",
+   "title": {
+    "en": "A true copy",
+    "it": "Una copia fedele"
+   },
+   "pitch": {
+    "en": "Pell has a true copy of the survey, with the ford, and wants it carried somewhere it will be believed.",
+    "it": "Pell ha una copia fedele del rilievo, col guado, e vuole che arrivi dove sarà creduta."
+   },
+   "gm": {
+    "en": "The coast towns’ guild, or the square at midnight when the charter is read. Corin will want the copy back.",
+    "it": "La gilda dei paesi della costa, o la piazza a mezzanotte quando si legge la carta. Corin vorrà riavere la copia."
+   }
+  },
+  {
+   "id": "greyroot",
+   "who": "ama",
+   "beat": "ama-4",
+   "title": {
+    "en": "Greyroot and a witness",
+    "it": "Radice grigia e un testimone"
+   },
+   "pitch": {
+    "en": "Ama asks for greyroot from the drowned arches, and someone to witness and write down what Widow Varrow says.",
+    "it": "Ama chiede radice grigia dagli archi annegati, e qualcuno che faccia da testimone e scriva quel che dice la vedova Varrow."
+   },
+   "gm": {
+    "en": "Through the toll-house kitchen with Ama’s key; Edda confesses if the party is gentle and honest with her.",
+    "it": "Dalla cucina del casello con la chiave di Ama; Edda confessa se il gruppo è gentile e onesto con lei."
+   }
+  },
+  {
+   "id": "ledger",
+   "who": "brannoc",
+   "beat": "brannoc-3",
+   "title": {
+    "en": "The strongbox",
+    "it": "La cassaforte"
+   },
+   "pitch": {
+    "en": "The rest of the old ledger lies in the toll-house strongbox, under the counting-room floor.",
+    "it": "Il resto del vecchio registro è nella cassaforte del casello, sotto il pavimento della sala dei conti."
+   },
+   "gm": {
+    "en": "A heist or a negotiation: Brannoc can get the party into the counting room; Corin has the key on a chain.",
+    "it": "Un furto o una trattativa: Brannoc può far entrare il gruppo nella sala dei conti; Corin ha la chiave a una catenella."
+   }
+  },
+  {
+   "id": "bailiffs",
+   "who": "brannoc",
+   "beat": "brannoc-4",
+   "title": {
+    "en": "Not in here",
+    "it": "Non qui dentro"
+   },
+   "pitch": {
+    "en": "Two toll-house men mean to take Brannoc into the yard on Charter Night.",
+    "it": "Due uomini del casello vogliono portare Brannoc in cortile la Notte della Carta."
+   },
+   "gm": {
+    "en": "The fight that may happen. It can be talked down, faced down by the wardens, or fought in the yard (never inside: Wenna will not have it).",
+    "it": "La rissa che può succedere. Si può calmare a parole, fermare con le guardie, o combattere in cortile (mai dentro: Wenna non lo permette)."
+   }
+  },
+  {
+   "id": "teodor",
+   "who": "sefa",
+   "beat": "sefa-4",
+   "title": {
+    "en": "Find Teodor",
+    "it": "Trovare Teodor"
+   },
+   "pitch": {
+    "en": "Sefa is going down the Low Road at dawn to find her brother, and will pay in coast silver for company.",
+    "it": "Sefa scende per la Strada Bassa all’alba a cercare il fratello, e pagherà in argento della costa chi l’accompagna."
+   },
+   "gm": {
+    "en": "He is alive at the reed-cutters’ hut by the ninth arch; Varrow riders watch the ford on some nights.",
+    "it": "È vivo nella capanna dei tagliatori di canne al nono arco; certe notti i cavalieri dei Varrow sorvegliano il guado."
+   }
+  },
+  {
+   "id": "lease",
+   "who": "wenna",
+   "beat": null,
+   "title": {
+    "en": "Whose ground?",
+    "it": "Di chi è il terreno?"
+   },
+   "pitch": {
+    "en": "Wenna would like to know whose ground the inn stands on before she signs anything.",
+    "it": "Wenna vorrebbe sapere di chi è il terreno della locanda prima di firmare qualcosa."
+   },
+   "gm": {
+    "en": "If the charter falls, so does the lease. Aunt Bet’s deed in the attic says the stone’s ground was never sold.",
+    "it": "Se cade la carta, cade anche l’affitto. L’atto della zia Bet in soffitta dice che il terreno della pietra non è mai stato venduto."
+   }
+  }
+ ],
+ "levers": [
+  {
+   "id": "room",
+   "kind": "room",
+   "price": 50,
+   "title": {
+    "en": "A room for the night",
+    "it": "Una stanza per la notte"
+   },
+   "text": {
+    "en": "The back room over the kitchen, warm, two beds: 5 sp a night; the common loft, 1 sp.",
+    "it": "La stanza sul retro sopra la cucina, calda, due letti: 5 ma a notte; il fienile comune, 1 ma."
+   }
+  },
+  {
+   "id": "stable",
+   "kind": "room",
+   "price": 10,
+   "title": {
+    "en": "Stabling",
+    "it": "Stalla"
+   },
+   "text": {
+    "en": "A dry stall and oats: 1 sp a night a horse. Kit will brush it for a copper.",
+    "it": "Un box asciutto e avena: 1 ma a notte per cavallo. Kit lo striglia per un rame."
+   }
+  },
+  {
+   "id": "carry",
+   "kind": "job",
+   "title": {
+    "en": "Carry a letter",
+    "it": "Portare una lettera"
+   },
+   "text": {
+    "en": "Wenna needs a letter carried to the coast towns’ guild, quietly: 3 sp and a meal.",
+    "it": "Wenna ha bisogno di far arrivare una lettera alla gilda dei paesi della costa, senza clamore: 3 ma e un pasto."
+   },
+   "if": "flag:wenna_chisel"
+  },
+  {
+   "id": "cellar",
+   "kind": "job",
+   "title": {
+    "en": "The cellar door",
+    "it": "La porta della cantina"
+   },
+   "text": {
+    "en": "Joss says something gnaws at the cellar’s old drain, and offers supper for a look.",
+    "it": "Joss dice che qualcosa rosicchia il vecchio scolo della cantina, e offre la cena in cambio di un’occhiata."
+   }
+  },
+  {
+   "id": "tinker",
+   "kind": "contact",
+   "title": {
+    "en": "The tinker knows every inn",
+    "it": "Lo stagnino conosce ogni locanda"
+   },
+   "text": {
+    "en": "For a cider, the tinker names an inn on any road and who keeps it.",
+    "it": "Per un sidro, lo stagnino ti dice una locanda su qualunque strada e chi la tiene."
+   }
+  },
+  {
+   "id": "sergeant",
+   "kind": "contact",
+   "title": {
+    "en": "A sergeant with doubts",
+    "it": "Una sergente con dei dubbi"
+   },
+   "text": {
+    "en": "The road warden doesn’t believe in the beast; treated straight, she looks the other way at the Low Road gate once.",
+    "it": "La guardia non crede alla bestia; trattata con franchezza, una volta guarda dall’altra parte alla porta della Strada Bassa."
+   },
+   "if": "heard:conv-wardens"
+  },
+  {
+   "id": "tally",
+   "kind": "favour",
+   "title": {
+    "en": "Aunt Bet’s tally",
+    "it": "La tacca della zia Bet"
+   },
+   "text": {
+    "en": "Wenna lends the old tally of the roads: proof in wood that the Low Road was counted, seven leagues.",
+    "it": "Wenna presta la vecchia tacca delle strade: la prova, nel legno, che la Strada Bassa veniva contata, sette leghe."
+   },
+   "if": "night:>=3"
+  },
+  {
+   "id": "yard",
+   "kind": "favour",
+   "title": {
+    "en": "Take it to the yard",
+    "it": "Fuori, in cortile"
+   },
+   "text": {
+    "en": "Trouble inside goes out to the yard: Wenna will bar the door behind it and send Kit for the wardens.",
+    "it": "I guai dentro vanno fuori in cortile: Wenna sbarra la porta dietro di loro e manda Kit a chiamare le guardie."
+   }
+  }
+ ],
+ "evenings": [
+  {
+   "n": 1,
+   "title": {
+    "en": "The eve of the market",
+    "it": "La vigilia del mercato"
+   },
+   "coming": {
+    "en": "Every regular comes for the first time. Seed the names; let the players pick their seats. The factor’s talk with Brannoc gives the arches and the toll.",
+    "it": "Tutti i clienti fissi vengono per la prima volta. Semina i nomi; lascia che i giocatori scelgano i posti. Il discorso dell’agente con Brannoc dà gli archi e il pedaggio."
+   }
+  },
+  {
+   "n": 2,
+   "title": {
+    "en": "The storm",
+    "it": "Il temporale"
+   },
+   "coming": {
+    "en": "Three conversations at once (Oduya and Pell; Pell and Sefa; Ama and Brannoc), the wardens and the courier. Nobody hears everything: let the players split up.",
+    "it": "Tre conversazioni insieme (Oduya e Pell; Pell e Sefa; Ama e Brannoc), le guardie e il corriere. Nessuno sente tutto: lascia che i giocatori si dividano."
+   }
+  },
+  {
+   "n": 3,
+   "title": {
+    "en": "The Lantern Fair",
+    "it": "La Fiera delle Lanterne"
+   },
+   "coming": {
+    "en": "The joins pay off: questions for Oduya, Pell, Ama and Brannoc, a cup for Sefa. A beat not asked tonight is missed.",
+    "it": "Gli appunti si uniscono: domande per Oduya, Pell, Ama e Brannoc, una tazza per Sefa. Una storia non chiesta stasera è persa."
+   }
+  },
+  {
+   "n": 4,
+   "title": {
+    "en": "Charter Night",
+    "it": "La Notte della Carta"
+   },
+   "coming": {
+    "en": "Every regular offers a hook; Brannoc brings the lease and two toll-house men (the fight may happen); Wenna must decide about the lease. End on the party’s choice of road.",
+    "it": "Ogni cliente fisso offre un aggancio; Brannoc porta l’affitto e due uomini del casello (la rissa può succedere); Wenna deve decidere dell’affitto. Chiudi sulla strada che sceglie il gruppo."
+   }
+  }
+ ],
+ "placement": {
+  "en": "Any river with a crossroads town on it will do: rename the town (Wendle Cross), the river (the Wendle) and the coast towns to fit. In an OpenFantasyMap world, put the inn on a road junction in a market town beside a river, pick a ruined bridge downstream (or draw one), and let the Low Road follow the river to the next coastal settlement; the distances on the milestone are the map’s.",
+  "it": "Va bene qualunque fiume con una città di crocevia: rinomina la città (Wendle Cross), il fiume (il Wendle) e i paesi della costa come serve. In un mondo di OpenFantasyMap, metti la locanda a un incrocio di strade in una città di mercato accanto a un fiume, scegli un ponte in rovina a valle (o disegnalo), e fai seguire alla Strada Bassa il fiume fino al prossimo insediamento costiero; le distanze sul miliario sono quelle della mappa."
+ },
+ "rules": {
+  "srd-5.2.1": {
+   "name": "SRD 5.2.1",
+   "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+   "about": {
+    "en": "Optional hints for a fifth-edition table. Every check is a suggestion; the story works without rolling anything.",
+    "it": "Suggerimenti facoltativi per un tavolo di quinta edizione. Ogni prova è un suggerimento; la storia funziona senza tirare niente."
+   },
+   "checks": [
+    {
+     "id": "odu-insight",
+     "at": {
+      "line": "cm-o1s-04"
+     },
+     "check": "Wisdom (Insight)",
+     "dc": 12,
+     "reveals": {
+      "en": "She is not misremembering anything; she is afraid of that road, not of its distance.",
+      "it": "Non ricorda male niente; ha paura di quella strada, non della distanza."
+     }
+    },
+    {
+     "id": "stone-investigation",
+     "at": {
+      "line": "cm-k2-02"
+     },
+     "check": "Intelligence (Investigation)",
+     "dc": 13,
+     "reveals": {
+      "en": "The smooth face shows a chisel’s straight strokes under the soot: cut, not worn.",
+      "it": "Sotto la fuliggine la faccia liscia mostra i colpi dritti di uno scalpello: tagliata, non consumata."
+     }
+    },
+    {
+     "id": "wardens-insight",
+     "at": {
+      "line": "cm-wa-04"
+     },
+     "check": "Wisdom (Insight)",
+     "dc": 12,
+     "reveals": {
+      "en": "The sergeant doesn’t believe in the beast, and is ashamed of the orders.",
+      "it": "La sergente non crede alla bestia, e si vergogna degli ordini."
+     }
+    },
+    {
+     "id": "page-history",
+     "at": {
+      "line": "cm-b2-03"
+     },
+     "check": "Intelligence (History)",
+     "dc": 14,
+     "reveals": {
+      "en": "The year on the page is the spring the bridge fell; the hand matches Aldous Varrow’s on the toll charter.",
+      "it": "L’anno sulla pagina è la primavera in cui cadde il ponte; la mano è quella di Aldous Varrow sulla carta del pedaggio."
+     }
+    },
+    {
+     "id": "sefa-insight",
+     "at": {
+      "line": "cm-s1d-02"
+     },
+     "check": "Wisdom (Insight)",
+     "dc": 10,
+     "reveals": {
+      "en": "She is waiting for family, and is afraid for him, not for herself.",
+      "it": "Aspetta qualcuno di famiglia, e ha paura per lui, non per sé."
+     }
+    },
+    {
+     "id": "ama-medicine",
+     "at": {
+      "line": "cm-a1s-04"
+     },
+     "check": "Wisdom (Medicine)",
+     "dc": 12,
+     "reveals": {
+      "en": "A wasting cough: greyroot would ease it, not cure it. The patient has weeks.",
+      "it": "Una tosse che consuma: la radice grigia darebbe sollievo, non la cura. La paziente ha settimane."
+     }
+    },
+    {
+     "id": "margin-investigation",
+     "at": {
+      "line": "cm-p3-03"
+     },
+     "check": "Intelligence (Investigation)",
+     "dc": 12,
+     "reveals": {
+      "en": "Faint pencil on Pell’s copy, in another hand: the river road ruled through, “omit”.",
+      "it": "Matita leggera sulla copia di Pell, di un’altra mano: la strada del fiume barrata, «omettere»."
+     }
+    },
+    {
+     "id": "courier-perception",
+     "at": {
+      "line": "cm-cs-04"
+     },
+     "check": "Wisdom (Perception)",
+     "dc": 13,
+     "reveals": {
+      "en": "Mud on the courier’s boots: the grey clay of the river bank, fresh. She came by the Low Road gate, not the toll.",
+      "it": "Fango sugli stivali della corriera: l’argilla grigia della riva, fresca. È passata dalla porta della Strada Bassa, non dal pedaggio."
+     }
+    },
+    {
+     "id": "bailiffs-persuasion",
+     "at": {
+      "line": "cm-b4-05"
+     },
+     "check": "Charisma (Persuasion)",
+     "dc": 13,
+     "reveals": {
+      "en": "Talked to plainly, one of the grey men lets go of the chair: he owes Brannoc a slate.",
+      "it": "Se gli si parla chiaro, uno degli uomini in grigio molla la sedia: deve un conto a Brannoc."
+     }
+    },
+    {
+     "id": "bailiffs-intimidation",
+     "at": {
+      "line": "cm-b4-05"
+     },
+     "check": "Charisma (Intimidation)",
+     "dc": 15,
+     "reveals": {
+      "en": "Faced down in front of the room, both men step back to the door, and wait for the yard.",
+      "it": "Affrontati davanti a tutta la sala, i due uomini arretrano verso la porta, e aspettano il cortile."
+     }
+    }
+   ],
+   "creatures": {
+    "en": "If the bailiffs come to blows in the yard, use the SRD’s Tough for each grey man (or Guard for the road wardens, if they step in). Nobody draws steel unless a player does.",
+    "it": "Se gli ufficiali vengono alle mani in cortile, usa il Tough dell’SRD per ognuno degli uomini in grigio (o la Guard per le guardie, se intervengono). Nessuno sguaina una lama se non lo fa un giocatore."
+   },
+   "levers": {
+    "en": "Lodging and food are in the module’s coins (cp, sp, gp). A night of good talk at the inn may be worth Heroic Inspiration for a player who listened well; never for drinking.",
+    "it": "Alloggio e cibo sono nelle monete del modulo (mr, ma, mo). Una serata di buone conversazioni può valere l’Ispirazione Eroica per chi ha ascoltato bene; mai per aver bevuto."
+   }
+  }
+ }
+}

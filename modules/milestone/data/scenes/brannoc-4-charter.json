@@ -1,0 +1,49 @@
+{
+ "id": "brannoc-4-charter",
+ "cast": [
+  "brannoc",
+  "wenna"
+ ],
+ "beat": "brannoc-4",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-b4-01",
+   "who": "narr",
+   "en": "Brannoc comes in wet through, the lease under his arm, and two men in toll-house grey behind him.",
+   "it": "Brannoc entra fradicio, l’affitto sotto il braccio, e dietro di lui due uomini col grigio del casello."
+  },
+  {
+   "id": "cm-b4-02",
+   "who": "brannoc",
+   "en": "Wenna. The house says you sign tonight, at the new rent, or the house takes the ground at midsummer.",
+   "it": "Wenna. Il casello dice che firmi stasera, al nuovo affitto, o a mezza estate si riprende il terreno."
+  },
+  {
+   "id": "cm-b4-03",
+   "who": "brannoc",
+   "en": "And I say I’m not carrying it any more. Here. Read it if you like. I’m sitting down.",
+   "it": "E io dico che non la porto più. Ecco. Leggila se vuoi. Io mi siedo.",
+   "if": "flag:brannoc_stop"
+  },
+  {
+   "id": "cm-b4-04",
+   "who": "brannoc",
+   "en": "I’m only the hand that carries it. I’m sorry. I’m always sorry.",
+   "it": "Io sono solo la mano che la porta. Mi dispiace. Mi dispiace sempre.",
+   "if": "!flag:brannoc_stop"
+  },
+  {
+   "id": "cm-b4-05",
+   "who": "narr",
+   "en": "One of the grey men puts a hand on the back of Brannoc’s chair. The room goes quiet, one table at a time.",
+   "it": "Uno degli uomini in grigio posa una mano sullo schienale della sedia di Brannoc. La sala si zittisce, un tavolo alla volta."
+  },
+  {
+   "id": "cm-b4-06",
+   "who": "brannoc",
+   "en": "Not in here, lads. Not at Wenna’s. Whatever you have for me, it can wait for the yard.",
+   "it": "Non qui dentro, ragazzi. Non da Wenna. Qualunque cosa abbiate per me, può aspettare il cortile."
+  }
+ ]
+}

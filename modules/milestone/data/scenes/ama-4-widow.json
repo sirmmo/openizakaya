@@ -1,0 +1,48 @@
+{
+ "id": "ama-4-widow",
+ "cast": [
+  "ama"
+ ],
+ "beat": "ama-4",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-a4-01",
+   "who": "narr",
+   "en": "Ama’s baskets are empty tonight. She sits without taking off her shawl.",
+   "it": "Stasera i cesti di Ama sono vuoti. Si siede senza togliersi lo scialle."
+  },
+  {
+   "id": "cm-a4-02",
+   "who": "ama",
+   "en": "Her grandson has barred the door to me till the charter is read. “She needs rest,” he says.",
+   "it": "Suo nipote mi ha sbarrato la porta finché non si legge la carta. «Ha bisogno di riposo», dice."
+  },
+  {
+   "id": "cm-a4-03",
+   "who": "ama",
+   "en": "She needs greyroot and a witness. Not rest. Rest she’ll have soon enough.",
+   "it": "Ha bisogno di radice grigia e di un testimone. Non di riposo. Di riposo ne avrà presto abbastanza."
+  },
+  {
+   "id": "cm-a4-04",
+   "who": "ama",
+   "en": "Bring me greyroot from the drowned arches, and I’ll get you through the kitchen door to her. That’s my offer.",
+   "it": "Portami la radice grigia dagli archi annegati, e io ti faccio entrare da lei per la porta della cucina. È la mia offerta.",
+   "if": "flag:ama_offer"
+  },
+  {
+   "id": "cm-a4-05",
+   "who": "ama",
+   "en": "If anyone here knows a way to the old bridge, I would pay in more than coin. I have the kitchen key.",
+   "it": "Se qualcuno qui sa la strada per il vecchio ponte, pagherei con più che monete. Ho la chiave della cucina.",
+   "if": "!flag:ama_offer"
+  },
+  {
+   "id": "cm-a4-06",
+   "who": "ama",
+   "en": "Whatever she says, she should say it to someone who will write it down true.",
+   "it": "Qualunque cosa dica, dovrebbe dirla a qualcuno che la scriverà fedele."
+  }
+ ]
+}

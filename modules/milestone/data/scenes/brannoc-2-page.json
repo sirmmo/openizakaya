@@ -1,0 +1,99 @@
+{
+ "id": "brannoc-2-page",
+ "cast": [
+  "brannoc",
+  "wenna"
+ ],
+ "beat": "brannoc-2",
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-b2-01",
+   "who": "narr",
+   "en": "The storm shakes the shutters. Brannoc takes a folded page from inside his coat and smooths it on the table.",
+   "it": "Il temporale scuote le imposte. Brannoc tira fuori dal cappotto una pagina piegata e la liscia sul tavolo."
+  },
+  {
+   "id": "cm-b2-02",
+   "who": "brannoc",
+   "en": "Found it behind the binding of an old ledger, rebinding the toll-house books. Thirty years old.",
+   "it": "L’ho trovata dietro la legatura di un vecchio registro, mentre rilegavo i libri del casello. Trent’anni fa."
+  },
+  {
+   "id": "cm-b2-03",
+   "who": "brannoc",
+   "en": "“Spring of the flood. To the pier men, for the ninth: paid in full.” In old Aldous Varrow’s hand.",
+   "it": "«Primavera della piena. Agli uomini del pilone, per il nono: pagato per intero.» Con la mano del vecchio Aldous Varrow.",
+   "note": "b_oldpage"
+  },
+  {
+   "id": "cm-b2-04",
+   "who": "wenna",
+   "en": "Repairs, maybe. Bridges need mending.",
+   "it": "Riparazioni, forse. I ponti vanno aggiustati."
+  },
+  {
+   "id": "cm-b2-05",
+   "who": "brannoc",
+   "en": "Aldous never paid for anything to stand up that wasn’t his. I’ve kept his books eleven years.",
+   "it": "Aldous non ha mai pagato perché stesse in piedi qualcosa che non fosse suo. Tengo i suoi libri da undici anni."
+  },
+  {
+   "id": "cm-b2-06",
+   "choice": [
+    {
+     "id": "cm-b2-c1",
+     "en": "“Put it back where you found it.”",
+     "it": "«Rimettila dove l’hai trovata.»",
+     "tag": {
+      "en": "he keeps it anyway",
+      "it": "la tiene comunque"
+     },
+     "set": {
+      "flag": {
+       "brannoc_warned": true
+      }
+     },
+     "goto": "back"
+    },
+    {
+     "id": "cm-b2-c2",
+     "en": "“Keep it. Somewhere dry.”",
+     "it": "«Tienila. In un posto asciutto.»",
+     "tag": {
+      "en": "he keeps it close",
+      "it": "la tiene vicina"
+     },
+     "set": {
+      "flag": {
+       "brannoc_keeps": true
+      },
+      "mood": 1
+     },
+     "goto": "keep"
+    }
+   ]
+  },
+  {
+   "label": "back"
+  },
+  {
+   "id": "cm-b2-07",
+   "who": "brannoc",
+   "en": "I can’t. I’ve tried. It keeps coming back out of my coat.",
+   "it": "Non ci riesco. Ci ho provato. Continua a uscirmi dal cappotto."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "keep"
+  },
+  {
+   "id": "cm-b2-08",
+   "who": "brannoc",
+   "en": "Dry. Yes. Somewhere they don’t look. They don’t look at me much.",
+   "it": "Asciutto. Sì. Da qualche parte dove non guardano. Me non mi guardano molto."
+  }
+ ]
+}

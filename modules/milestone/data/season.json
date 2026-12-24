@@ -1,0 +1,27 @@
+{
+ "_about": "Four evenings in early autumn, one a week: the eve of the market, a storm, the Lantern Fair, and Charter Night. Each played week is one evening ('eve'); the economy is only for the web host, where the keeper is the player. At a tabletop the GM runner opens the evenings in order (or any one of them).",
+ "seasons": { "autumn": { "en": "autumn", "it": "autunno" } },
+ "days": ["eve"],
+ "coldBelow": 4,
+ "weeks": [
+  { "w": 1, "season": "autumn", "span": 1, "label": { "en": "the eve of the market", "it": "la vigilia del mercato" }, "nights": [ { "day": "eve", "weather": "clear", "deg": 12, "event": "market" } ] },
+  { "w": 2, "season": "autumn", "span": 1, "label": { "en": "the storm", "it": "il temporale" }, "nights": [ { "day": "eve", "weather": "storm", "deg": 9, "event": "storm" } ] },
+  { "w": 3, "season": "autumn", "span": 1, "label": { "en": "the Lantern Fair", "it": "la Fiera delle Lanterne" }, "nights": [ { "day": "eve", "weather": "clear", "deg": 10, "event": "fair" } ] },
+  { "w": 4, "season": "autumn", "span": 1, "label": { "en": "Charter Night", "it": "la Notte della Carta" }, "nights": [ { "day": "eve", "weather": "rain", "deg": 8, "event": "charter" } ] }
+ ],
+ "eventRules": {
+  "market": { "walkins": 2, "extra": ["factor"] },
+  "storm": { "walkins": -2, "extra": ["courier", "warden-sergeant", "warden-recruit"], "stay": 1.5 },
+  "fair": { "walkins": 1, "extra": ["minstrel", "pilgrim-elder", "pilgrim-young"] },
+  "charter": { "walkins": -1, "extra": ["warden-sergeant", "warden-recruit"], "allRegulars": true }
+ },
+ "economy": {
+  "_about": "Copper pieces, by the week (the web host only).",
+  "weekly": { "rent": 700, "bills": 200 },
+  "offNightFactor": 0.7,
+  "ingredientShare": 0.3,
+  "overdraft": -1500,
+  "offNightFloor": 100
+ },
+ "walkins": { "eve": 3, "storm": -1 }
+}

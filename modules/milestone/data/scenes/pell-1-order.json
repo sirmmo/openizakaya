@@ -1,0 +1,74 @@
+{
+ "id": "pell-1-order",
+ "cast": [
+  "pell",
+  "wenna"
+ ],
+ "beat": "pell-1",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-p1o-01",
+   "who": "pell",
+   "en": "Cider. From the cellar, cool. Warm cider makes my letters lean.",
+   "it": "Sidro. Dalla cantina, fresco. Il sidro caldo mi fa pendere le lettere."
+  },
+  {
+   "id": "cm-p1o-02",
+   "who": "wenna",
+   "en": "Busy week at the reeve’s?",
+   "it": "Settimana piena dal podestà?"
+  },
+  {
+   "id": "cm-p1o-03",
+   "who": "pell",
+   "en": "Strange week. The clerk wants one road left off the copy. “The sheet is too crowded,” he says.",
+   "it": "Settimana strana. Il cancelliere vuole che lasci fuori una strada dalla copia. «Il foglio è troppo affollato», dice.",
+   "note": "p_clerk"
+  },
+  {
+   "id": "cm-p1o-04",
+   "who": "pell",
+   "en": "A map is never too crowded. It is either true or it is a drawing.",
+   "it": "Una mappa non è mai troppo affollata. O è vera, o è un disegno."
+  },
+  {
+   "id": "cm-p1o-05",
+   "choice": [
+    {
+     "id": "cm-p1o-c1",
+     "en": "“Cool cider, then.”",
+     "it": "«Sidro fresco, allora.»",
+     "tag": {
+      "en": "as he likes it",
+      "it": "come gli piace"
+     },
+     "set": {
+      "wants": [
+       "cider"
+      ],
+      "option": "cellar"
+     }
+    },
+    {
+     "id": "cm-p1o-c2",
+     "en": "“Try the apple must tonight. Clear head.”",
+     "it": "«Stasera prova il mosto di mele. Testa chiara.»",
+     "tag": {
+      "en": "a suggestion",
+      "it": "un suggerimento"
+     },
+     "set": {
+      "wants": [
+       "must"
+      ],
+      "option": "cellar",
+      "flag": {
+       "pell_must": true
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

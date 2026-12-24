@@ -1,0 +1,282 @@
+{
+ "_about": "Sefa Ilun, a glassmaker from the coast, waiting every evening in the Nook for her brother Teodor, the surveyor, who never comes. Four beats: two cups; his last letter, on the storm night; a cup of smoked tea set for the empty seat (a gesture), and where he meant to stop; on Charter Night she goes to find him and asks who comes.",
+ "id": "sefa",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#b07a50",
+   "hair": "#1c1410",
+   "coat": "#2c5a6a",
+   "band": "#7fb0c0"
+  },
+  "name": {
+   "en": "Sefa",
+   "it": "Sefa"
+  },
+  "full": {
+   "en": "Sefa Ilun",
+   "it": "Sefa Ilun"
+  },
+  "role": {
+   "en": "glassmaker from the coast towns, twenty-eight, waiting for someone",
+   "it": "vetraia dei paesi della costa, ventotto anni, aspetta qualcuno"
+  },
+  "ref": {
+   "en": "Sefa",
+   "it": "Sefa"
+  },
+  "topics": [
+   "family",
+   "roads",
+   "maps"
+  ],
+  "traits": [
+   "quiet"
+  ],
+  "seat": 13,
+  "patience": 6,
+  "drink": "hearthtea",
+  "likes": {
+   "items": [
+    "oatcakes"
+   ],
+   "tags": [
+    "warming"
+   ]
+  },
+  "dislikes": {
+   "tags": [
+    "hearty"
+   ]
+  },
+  "likesText": {
+   "en": "two cups of hearth tea",
+   "it": "due tazze di tè del focolare"
+  },
+  "dislikesText": {
+   "en": "a crowded table",
+   "it": "un tavolo affollato"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "cm-se-hello1",
+     "en": "The Nook, if it’s free. Two cups.",
+     "it": "Il Nido, se è libero. Due tazze."
+    }
+   ],
+   "good": [
+    {
+     "id": "cm-se-good1",
+     "en": "He’d like that.",
+     "it": "A lui piacerebbe."
+    }
+   ],
+   "ok": [
+    {
+     "id": "cm-se-ok1",
+     "en": "Thank you.",
+     "it": "Grazie."
+    }
+   ],
+   "wait": [
+    {
+     "id": "cm-se-wait1",
+     "en": "I’m good at waiting. I’ve had practice.",
+     "it": "Sono brava ad aspettare. Ho fatto pratica."
+    }
+   ],
+   "leave": [
+    {
+     "id": "cm-se-leave1",
+     "en": "Tomorrow, then. Same cups.",
+     "it": "A domani, allora. Stesse tazze."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "teodor": {
+   "en": "the surveyor",
+   "it": "il rilevatore"
+  }
+ },
+ "notes": [
+  {
+   "id": "s_twocups",
+   "about": "sefa",
+   "subject": "teodor",
+   "en": "Every evening Sefa orders two cups of hearth tea in the Nook and leaves one for someone who doesn’t come.",
+   "it": "Ogni sera Sefa ordina due tazze di tè del focolare nel Nido e ne lascia una per qualcuno che non arriva."
+  },
+  {
+   "id": "s_brother",
+   "about": "sefa",
+   "subject": "survey",
+   "en": "Sefa’s brother Teodor Ilun drew the survey Pell is copying; he went down the river road to finish it and hasn’t come back.",
+   "it": "Il fratello di Sefa, Teodor Ilun, ha disegnato il rilievo che Pell copia; è sceso per la strada del fiume a finirlo e non è tornato."
+  },
+  {
+   "id": "s_letter",
+   "about": "sefa",
+   "subject": "teodor",
+   "en": "Teodor’s letter: something on the river road will make the coast towns rich and one family very poor; avoid the toll-house.",
+   "it": "La lettera di Teodor: qualcosa sulla strada del fiume renderà ricchi i paesi della costa e molto povera una famiglia; stare lontani dal casello."
+  },
+  {
+   "id": "s_hut",
+   "about": "sefa",
+   "subject": "teodor",
+   "en": "Teodor’s last page: “reed-cutters by the ninth arch, good people, smoked tea.”",
+   "it": "L’ultima pagina di Teodor: «tagliatori di canne vicino al nono arco, brava gente, tè affumicato.»"
+  }
+ ],
+ "joins": [
+  {
+   "id": "teodor",
+   "kind": "gesture",
+   "who": "sefa",
+   "item": "hearthtea",
+   "notes": [
+    "s_twocups",
+    "c_ford_station"
+   ],
+   "scene": "sefa-3-cups",
+   "en": "Set a cup of smoked hearth tea for Sefa’s empty seat, as they made it at the ford station.",
+   "it": "Metti una tazza di tè affumicato per il posto vuoto di Sefa, come lo facevano alla stazione del guado.",
+   "short": {
+    "en": "Smoked tea for the empty seat",
+    "it": "Tè affumicato per il posto vuoto"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "eve"
+  ],
+  "from": 1,
+  "at": [
+   20,
+   50
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "sefa-1",
+    "weeks": [
+     1,
+     2
+    ],
+    "visit": {
+     "greet": "sefa-1-door"
+    },
+    "main": "sefa-1-door",
+    "title": {
+     "en": "Two cups",
+     "it": "Due tazze"
+    },
+    "summary": {
+     "en": "She waits in the Nook for someone who is late.",
+     "it": "Aspetta nel Nido qualcuno che è in ritardo."
+    }
+   },
+   {
+    "n": 2,
+    "id": "sefa-2",
+    "weeks": [
+     2,
+     3
+    ],
+    "visit": {
+     "served": "sefa-2-letter"
+    },
+    "main": "sefa-2-letter",
+    "title": {
+     "en": "The letter",
+     "it": "La lettera"
+    },
+    "summary": {
+     "en": "Her brother’s last letter: the river road, and one family very poor.",
+     "it": "L’ultima lettera del fratello: la strada del fiume, e una famiglia molto povera."
+    }
+   },
+   {
+    "n": 3,
+    "id": "sefa-3",
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:teodor"
+    ],
+    "visit": {
+     "gesture": "teodor"
+    },
+    "main": "sefa-3-cups",
+    "title": {
+     "en": "Smoked tea",
+     "it": "Tè affumicato"
+    },
+    "summary": {
+     "en": "A cup for the empty seat, and where he meant to stop.",
+     "it": "Una tazza per il posto vuoto, e dove voleva fermarsi."
+    }
+   },
+   {
+    "n": 4,
+    "id": "sefa-4",
+    "weeks": [
+     4,
+     4
+    ],
+    "visit": {
+     "greet": "sefa-4-waiting"
+    },
+    "main": "sefa-4-waiting",
+    "title": {
+     "en": "This end",
+     "it": "Da questa parte"
+    },
+    "summary": {
+     "en": "She is done waiting, and goes down the Low Road at dawn.",
+     "it": "Ha finito di aspettare, e all’alba scende per la Strada Bassa."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:sefa-4"
+  ]
+ },
+ "conversations": [
+  {
+   "id": "conv-courier-sefa",
+   "weeks": [
+    2,
+    3
+   ],
+   "needs": []
+  }
+ ],
+ "postcards": {
+  "resolved": {
+   "en": "Wenna, two cups on the coast now, and both of them drunk. He limps and complains and measures my kiln. Turn my cup the right way up. Sefa",
+   "it": "Wenna, ora sulla costa ci sono due tazze, e tutte e due bevute. Lui zoppica, si lamenta e misura la mia fornace. Gira la mia tazza dal verso giusto. Sefa"
+  },
+  "open": {
+   "en": "Wenna, I am still looking. The reed-cutters say a tall man was with them, then wasn’t. Keep the cup upside down. Sefa",
+   "it": "Wenna, sto ancora cercando. I tagliatori di canne dicono che un uomo alto era con loro, e poi non c’era più. Tieni la tazza capovolta. Sefa"
+  },
+  "drifted": {
+   "en": "Wenna, I went home. I wait on the coast now, where the waiting is quieter. Sefa",
+   "it": "Wenna, sono tornata a casa. Ora aspetto sulla costa, dove l’attesa fa meno rumore. Sefa"
+  }
+ },
+ "bottle": {
+  "item": "hearthtea",
+  "label": {
+   "en": "Sefa — a coast-glass cup, upside down, “for when we’re both back”. The Nook.",
+   "it": "Sefa — una tazza di vetro della costa, capovolta, «per quando torniamo tutti e due». Il Nido."
+  }
+ }
+}

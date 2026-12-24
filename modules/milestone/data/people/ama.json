@@ -1,0 +1,289 @@
+{
+ "_about": "Ama Sorrel, a herbalist nursing old Widow Varrow at the toll-house. Four beats: greyroot, which grows only on old wet stone; she tells Brannoc the widow wants a witness; asked where greyroot grows, she hears of the drowned arches and tells what the widow says in her fever; on Charter Night she asks for greyroot and a witness, and offers the kitchen key.",
+ "id": "ama",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#8a5a3a",
+   "hair": "#a8a49a",
+   "coat": "#5a6a3a",
+   "band": "#d9b44a"
+  },
+  "name": {
+   "en": "Ama",
+   "it": "Ama"
+  },
+  "full": {
+   "en": "Ama Sorrel",
+   "it": "Ama Sorrel"
+  },
+  "role": {
+   "en": "herbalist, fifty-five, smells of camphor",
+   "it": "erborista, cinquantacinque anni, sa di canfora"
+  },
+  "ref": {
+   "en": "Ama",
+   "it": "Ama"
+  },
+  "topics": [
+   "herbs",
+   "family",
+   "faith"
+  ],
+  "traits": [],
+  "seat": 6,
+  "patience": 4,
+  "drink": "infusion",
+  "likes": {
+   "items": [
+    "bread"
+   ],
+   "tags": [
+    "light",
+    "warming"
+   ]
+  },
+  "dislikes": {
+   "tags": []
+  },
+  "likesText": {
+   "en": "the infusion, bread and cheese",
+   "it": "l’infuso, pane e formaggio"
+  },
+  "dislikesText": {
+   "en": "nothing, if it’s honest",
+   "it": "niente, se è onesto"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "cm-am-hello1",
+     "en": "Kettle, Wenna, kettle.",
+     "it": "Bollitore, Wenna, bollitore."
+    }
+   ],
+   "good": [
+    {
+     "id": "cm-am-good1",
+     "en": "That’s medicine, that is.",
+     "it": "Questa è medicina, questa."
+    }
+   ],
+   "ok": [
+    {
+     "id": "cm-am-ok1",
+     "en": "Hot and wet. Thank you.",
+     "it": "Caldo e bagnato. Grazie."
+    }
+   ],
+   "bad": [
+    {
+     "id": "cm-am-bad1",
+     "en": "Who stewed this, and what did it do to them?",
+     "it": "Chi l’ha cotto, e cosa gli aveva fatto?"
+    }
+   ],
+   "wait": [
+    {
+     "id": "cm-am-wait1",
+     "en": "I’ll sort my seeds while I wait.",
+     "it": "Intanto sistemo i miei semi."
+    }
+   ],
+   "cold": [
+    {
+     "id": "cm-am-cold1",
+     "en": "Cold infusion is just wet leaves.",
+     "it": "L’infuso freddo è solo foglie bagnate."
+    }
+   ],
+   "leave": [
+    {
+     "id": "cm-am-leave1",
+     "en": "Up the hill again at dawn. Sleep, all of you.",
+     "it": "Di nuovo su per la collina all’alba. Dormite, tutti."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "arches": {
+   "en": "the drowned arches",
+   "it": "gli archi annegati"
+  },
+  "widow": {
+   "en": "the old woman at the toll-house",
+   "it": "la vecchia del casello"
+  }
+ },
+ "notes": [
+  {
+   "id": "a_patron",
+   "about": "ama",
+   "subject": "widow",
+   "en": "Ama nurses an old woman at the toll-house who coughs all night; her grandson pays well and listens badly.",
+   "it": "Ama cura una vecchia al casello che tossisce tutta la notte; il nipote paga bene e ascolta male."
+  },
+  {
+   "id": "a_greyroot",
+   "about": "ama",
+   "subject": "arches",
+   "en": "Greyroot would ease Ama’s patron; it grows only on old wet stone, where water runs over it all year.",
+   "it": "La radice grigia darebbe sollievo alla paziente di Ama; cresce solo su pietra vecchia e bagnata, dove l’acqua scorre tutto l’anno."
+  },
+  {
+   "id": "a_widow",
+   "about": "ama",
+   "subject": "widow",
+   "en": "Widow Varrow wants a witness before Charter Night: someone who can write down what she says, and isn’t family.",
+   "it": "La vedova Varrow vuole un testimone prima della Notte della Carta: qualcuno che sappia scrivere quel che dice, e che non sia di famiglia."
+  },
+  {
+   "id": "a_confess",
+   "about": "ama",
+   "subject": "ninth",
+   "en": "In her fever the widow keeps saying: “the ninth pier, Aldous, the ninth.” Aldous was her husband, who built the toll.",
+   "it": "Nella febbre la vedova ripete: «il nono pilone, Aldous, il nono.» Aldous era il marito, che fondò il pedaggio."
+  }
+ ],
+ "joins": [
+  {
+   "id": "arches",
+   "kind": "question",
+   "who": "ama",
+   "notes": [
+    "a_greyroot",
+    "f_arches"
+   ],
+   "scene": "ama-3-greyroot",
+   "en": "Tell Ama that the arches of the old bridge still stand in running water: greyroot?",
+   "it": "Di’ ad Ama che gli archi del vecchio ponte sono ancora in piedi nell’acqua corrente: radice grigia?",
+   "short": {
+    "en": "Tell Ama about the arches",
+    "it": "Parla ad Ama degli archi"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "eve"
+  ],
+  "from": 1,
+  "at": [
+   40,
+   90
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "ama-1",
+    "weeks": [
+     1,
+     2
+    ],
+    "visit": {
+     "greet": "ama-1-door",
+     "served": "ama-1-served"
+    },
+    "main": "ama-1-served",
+    "title": {
+     "en": "Old wet stone",
+     "it": "Pietra vecchia e bagnata"
+    },
+    "summary": {
+     "en": "Her patron needs greyroot, and there is none in town.",
+     "it": "Alla sua paziente serve radice grigia, e in città non ce n’è."
+    }
+   },
+   {
+    "n": 2,
+    "id": "ama-2",
+    "weeks": [
+     2,
+     3
+    ],
+    "with": "brannoc",
+    "visit": {
+     "conversation": "conv-ama-brannoc"
+    },
+    "main": "conv-ama-brannoc",
+    "title": {
+     "en": "A witness",
+     "it": "Un testimone"
+    },
+    "summary": {
+     "en": "The widow wants someone to write down what she has to say.",
+     "it": "La vedova vuole qualcuno che scriva quello che ha da dire."
+    }
+   },
+   {
+    "n": 3,
+    "id": "ama-3",
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:arches"
+    ],
+    "visit": {
+     "question": "arches"
+    },
+    "main": "ama-3-greyroot",
+    "title": {
+     "en": "The ninth, Aldous",
+     "it": "Il nono, Aldous"
+    },
+    "summary": {
+     "en": "Greyroot on the drowned arches, and the words of the widow’s fever.",
+     "it": "Radice grigia sugli archi annegati, e le parole della febbre della vedova."
+    }
+   },
+   {
+    "n": 4,
+    "id": "ama-4",
+    "weeks": [
+     4,
+     4
+    ],
+    "visit": {
+     "greet": "ama-4-widow"
+    },
+    "main": "ama-4-widow",
+    "title": {
+     "en": "The kitchen key",
+     "it": "La chiave della cucina"
+    },
+    "summary": {
+     "en": "Greyroot and a witness, before the charter is read.",
+     "it": "Radice grigia e un testimone, prima che si legga la carta."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:ama-4"
+  ]
+ },
+ "conversations": [],
+ "postcards": {
+  "resolved": {
+   "en": "Wenna, she said it all, plainly, and it was written down. Then she slept a whole night. The greyroot helped; the saying helped more. Ama",
+   "it": "Wenna, ha detto tutto, chiaro, ed è stato scritto. Poi ha dormito una notte intera. La radice ha aiutato; il dire ha aiutato di più. Ama"
+  },
+  "open": {
+   "en": "Wenna, I still go up the hill every morning. She still says “the ninth”. Nobody writes it down. Ama",
+   "it": "Wenna, salgo ancora la collina ogni mattina. Lei dice ancora «il nono». Nessuno lo scrive. Ama"
+  },
+  "drifted": {
+   "en": "Wenna, the grandson found another herbalist, a quieter one. I have patients enough in the valley. Ama",
+   "it": "Wenna, il nipote ha trovato un’altra erborista, più silenziosa. Di pazienti ne ho abbastanza in valle. Ama"
+  }
+ },
+ "bottle": {
+  "item": "infusion",
+  "label": {
+   "en": "Ama — a twist of greyroot in waxed cloth, “for whoever needs it next”. The long table, by the kettle.",
+   "it": "Ama — un ciuffo di radice grigia in tela cerata, «per chi ne avrà bisogno». Il tavolo lungo, vicino al bollitore."
+  }
+ }
+}

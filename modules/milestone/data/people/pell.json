@@ -1,0 +1,309 @@
+{
+ "_about": "Pell Quillan, a scribe copying the surveyor’s roads survey for the reeve’s office. Four beats: the copy and the clerk’s odd wish; Sefa reads her brother’s hand on his sheet; asked about the reeve, he shows the margin note; on Charter Night he brings a true copy of the Low Road and asks who will walk it.",
+ "id": "pell",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#f0c8a4",
+   "hair": "#2b2230",
+   "coat": "#2c3d5a",
+   "band": "#e8e0d0"
+  },
+  "name": {
+   "en": "Pell",
+   "it": "Pell"
+  },
+  "full": {
+   "en": "Pell Quillan",
+   "it": "Pell Quillan"
+  },
+  "role": {
+   "en": "scribe, thirty-four, ink to the knuckles",
+   "it": "scrivano, trentaquattro anni, inchiostro fino alle nocche"
+  },
+  "ref": {
+   "en": "Pell",
+   "it": "Pell"
+  },
+  "topics": [
+   "maps",
+   "law",
+   "music"
+  ],
+  "traits": [
+   "quiet"
+  ],
+  "seat": 12,
+  "patience": 4,
+  "drink": "cider",
+  "likes": {
+   "items": [
+    "bread"
+   ],
+   "tags": [
+    "light"
+   ],
+   "option": "cellar"
+  },
+  "dislikes": {
+   "tags": [
+    "hearty"
+   ]
+  },
+  "likesText": {
+   "en": "cider from the cellar, bread and cheese",
+   "it": "sidro dalla cantina, pane e formaggio"
+  },
+  "dislikesText": {
+   "en": "heavy food over his sheets",
+   "it": "cibo pesante sopra i suoi fogli"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "cm-pe-hello1",
+     "en": "The lamp seat? Bless you.",
+     "it": "Il posto sotto la lanterna? Benedetta."
+    }
+   ],
+   "good": [
+    {
+     "id": "cm-pe-good1",
+     "en": "Clear and cool. Like a good margin.",
+     "it": "Chiaro e fresco. Come un buon margine."
+    }
+   ],
+   "ok": [
+    {
+     "id": "cm-pe-ok1",
+     "en": "Legible.",
+     "it": "Leggibile."
+    }
+   ],
+   "bad": [
+    {
+     "id": "cm-pe-bad1",
+     "en": "This has a blot in it somewhere.",
+     "it": "Qui c’è una macchia da qualche parte."
+    }
+   ],
+   "temp": [
+    {
+     "id": "cm-pe-temp1",
+     "en": "From the cellar. You remembered.",
+     "it": "Dalla cantina. Te ne sei ricordata."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "cm-pe-tempoff1",
+     "en": "Warm? My letters will lean.",
+     "it": "Caldo? Mi pendono le lettere."
+    }
+   ],
+   "wait": [
+    {
+     "id": "cm-pe-wait1",
+     "en": "I’ll rule some lines while I wait.",
+     "it": "Intanto traccio qualche riga."
+    }
+   ],
+   "leave": [
+    {
+     "id": "cm-pe-leave1",
+     "en": "Good night. Mind the wet ink.",
+     "it": "Buonanotte. Attenti all’inchiostro fresco."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "survey": {
+   "en": "the survey",
+   "it": "il rilievo"
+  },
+  "reeve": {
+   "en": "the reeve and the clerk",
+   "it": "il podestà e il cancelliere"
+  }
+ },
+ "notes": [
+  {
+   "id": "p_survey",
+   "about": "pell",
+   "subject": "survey",
+   "en": "Pell is copying the roads survey for the reeve’s office, from the surveyor’s own sheets.",
+   "it": "Pell copia il rilievo delle strade per l’ufficio del podestà, dai fogli del rilevatore."
+  },
+  {
+   "id": "p_clerk",
+   "about": "pell",
+   "subject": "reeve",
+   "en": "The reeve’s clerk wants one road left off Pell’s copy of the survey: “the sheet is too crowded”.",
+   "it": "Il cancelliere del podestà vuole che Pell lasci fuori una strada dalla copia del rilievo: «il foglio è troppo affollato»."
+  },
+  {
+   "id": "p_fourth_road",
+   "about": "pell",
+   "subject": "lowroad",
+   "en": "Pell’s survey sheet, four weeks old, marks the old Low Road along the river as passable, with a ford.",
+   "it": "Il foglio del rilievo di Pell, vecchio di quattro settimane, segna la vecchia Strada Bassa lungo il fiume come percorribile, con un guado."
+  },
+  {
+   "id": "p_margin",
+   "about": "pell",
+   "subject": "survey",
+   "en": "In the survey’s margin: “Ford by the ninth arch, knee-deep at summer’s end. Tell no one at the toll-house.”",
+   "it": "Sul margine del rilievo: «Guado al nono arco, al ginocchio a fine estate. Non ditelo a nessuno del casello.»"
+  }
+ ],
+ "joins": [
+  {
+   "id": "reeve",
+   "kind": "question",
+   "who": "pell",
+   "notes": [
+    "p_clerk",
+    "w_reeve_dines"
+   ],
+   "scene": "pell-3-margin",
+   "en": "Ask Pell why the reeve’s clerk wants a road off the map, when the reeve dines at the toll-house.",
+   "it": "Chiedi a Pell perché il cancelliere vuole togliere una strada dalla mappa, se il podestà cena al casello.",
+   "short": {
+    "en": "Ask about the clerk",
+    "it": "Chiedi del cancelliere"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "eve"
+  ],
+  "from": 1,
+  "at": [
+   30,
+   70
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "pell-1",
+    "weeks": [
+     1,
+     2
+    ],
+    "visit": {
+     "greet": "pell-1-door",
+     "order": "pell-1-order"
+    },
+    "main": "pell-1-order",
+    "title": {
+     "en": "A crowded sheet",
+     "it": "Un foglio affollato"
+    },
+    "summary": {
+     "en": "He copies a survey, and the clerk wants a road left off.",
+     "it": "Copia un rilievo, e il cancelliere vuole togliere una strada."
+    }
+   },
+   {
+    "n": 2,
+    "id": "pell-2",
+    "weeks": [
+     2,
+     3
+    ],
+    "with": "sefa",
+    "visit": {
+     "conversation": "conv-pell-sefa"
+    },
+    "main": "conv-pell-sefa",
+    "title": {
+     "en": "A hook on every r",
+     "it": "Un gancetto su ogni r"
+    },
+    "summary": {
+     "en": "Sefa reads her brother’s hand on Pell’s sheet.",
+     "it": "Sefa riconosce la scrittura del fratello sul foglio di Pell."
+    }
+   },
+   {
+    "n": 3,
+    "id": "pell-3",
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:reeve"
+    ],
+    "visit": {
+     "question": "reeve"
+    },
+    "main": "pell-3-margin",
+    "title": {
+     "en": "The margin",
+     "it": "Il margine"
+    },
+    "summary": {
+     "en": "The surveyor’s note: a ford, and a warning about the toll-house.",
+     "it": "La nota del rilevatore: un guado, e un avvertimento sul casello."
+    }
+   },
+   {
+    "n": 4,
+    "id": "pell-4",
+    "weeks": [
+     4,
+     4
+    ],
+    "visit": {
+     "greet": "pell-4-copy"
+    },
+    "main": "pell-4-copy",
+    "title": {
+     "en": "A true copy",
+     "it": "Una copia fedele"
+    },
+    "summary": {
+     "en": "He brings the Low Road on paper, and asks who will walk it.",
+     "it": "Porta la Strada Bassa su carta, e chiede chi la percorrerà."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:pell-4"
+  ]
+ },
+ "conversations": [
+  {
+   "id": "conv-minstrel-pell",
+   "weeks": [
+    3,
+    4
+   ],
+   "needs": []
+  }
+ ],
+ "postcards": {
+  "resolved": {
+   "en": "Wenna, the reeve’s office has a new map on its wall, with a river road on it. Nobody remembers who hung it. I do. Pell",
+   "it": "Wenna, l’ufficio del podestà ha una mappa nuova al muro, con una strada lungo il fiume. Nessuno ricorda chi l’ha appesa. Io sì. Pell"
+  },
+  "open": {
+   "en": "Wenna, I still have the true copy in its tube. Some nights I take it out and read the margin. Pell",
+   "it": "Wenna, ho ancora la copia fedele nel suo tubo. Certe sere la tiro fuori e leggo il margine. Pell"
+  },
+  "drifted": {
+   "en": "Wenna, I have taken work in another town, copying deeds. Deeds don’t have margins. Pell",
+   "it": "Wenna, ho preso lavoro in un’altra città, a copiare atti. Gli atti non hanno margini. Pell"
+  }
+ },
+ "bottle": {
+  "item": "cider",
+  "label": {
+   "en": "Pell — a goose quill with a split nib, “for true copies only”. The counter, under the lamp.",
+   "it": "Pell — una penna d’oca col pennino spaccato, «solo per copie fedeli». Il banco, sotto la lanterna."
+  }
+ }
+}

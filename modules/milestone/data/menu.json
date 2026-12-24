@@ -1,0 +1,43 @@
+{
+ "_about": "What the Crooked Milestone serves. Prices in copper pieces (10 cp = 1 sp, 100 cp = 1 gp; data/gm.json says how the bill is written). Ale, cider, mead and the apple must come warmed, from the cask, or cool from the cellar (the service options). Alcohol-free drinks stand beside the others: the apple must takes the same three ways, the teas and the infusion are poured at the kettle. The house dish is the milestone loaf; honey oatcakes close the evening.",
+ "cover": { "price": 0, "cost": 0.3, "name": { "en": "a cup of well water and a heel of bread", "it": "una tazza d’acqua di pozzo e un tozzo di pane" } },
+ "covers": [],
+ "stations": [
+  { "id": "cask", "slots": 2, "name": { "en": "The casks", "it": "Le botti" }, "sub": { "en": "two taps, and the cellar stair behind them", "it": "due spine, e dietro la scala della cantina" } },
+  { "id": "kitchen", "slots": 2, "name": { "en": "The kitchen", "it": "La cucina" }, "sub": { "en": "the stew pot and the bread oven", "it": "la pentola dello stufato e il forno del pane" } },
+  { "id": "kettle", "slots": 2, "name": { "en": "The kettle", "it": "Il bollitore" }, "sub": { "en": "on its hook over the hearth", "it": "appeso al gancio sopra il focolare" } }
+ ],
+ "counter": { "name": { "en": "Counter", "it": "Banco" }, "sub": { "en": "bread, cheese and small beer at once", "it": "pane, formaggio e birra leggera subito" } },
+ "options": [
+  { "id": "warmed", "station": "kettle", "minutes": 4, "hot": true, "deg": 60, "name": { "en": "warmed", "it": "scaldato" }, "sub": { "en": "mulled with a spoon of honey", "it": "scaldato con un cucchiaio di miele" } },
+  { "id": "cask", "station": "cask", "minutes": 1, "deg": 14, "name": { "en": "from the cask", "it": "dalla botte" }, "sub": { "en": "as it comes, from the tap", "it": "come viene, dalla spina" } },
+  { "id": "cellar", "station": "cask", "minutes": 3, "deg": 9, "name": { "en": "from the cellar", "it": "dalla cantina" }, "sub": { "en": "cool, fetched up the stair", "it": "fresco, portato su dalla scala" } }
+ ],
+ "items": [
+  { "id": "smallbeer", "kind": "drink", "station": "counter", "minutes": 1, "price": 2, "cost": 0.6, "alcohol": true, "tags": ["light"],
+    "name": { "en": "Small beer", "it": "Birra leggera" }, "sub": { "en": "thin and weak, for thirst", "it": "leggera e debole, per la sete" } },
+  { "id": "ale", "kind": "drink", "station": "cask", "minutes": 1, "price": 4, "cost": 1.2, "alcohol": true, "options": true, "tags": ["hearty"],
+    "name": { "en": "Ale", "it": "Birra" }, "sub": { "en": "brown, brewed in the yard", "it": "scura, fatta nel cortile" } },
+  { "id": "cider", "kind": "drink", "station": "cask", "minutes": 1, "price": 4, "cost": 1.2, "alcohol": true, "options": true, "tags": ["sweet"],
+    "name": { "en": "Cider", "it": "Sidro" }, "sub": { "en": "from the orchards on the Mill Road", "it": "dai frutteti della Strada del Mulino" } },
+  { "id": "mead", "kind": "drink", "station": "cask", "minutes": 2, "price": 10, "cost": 3, "alcohol": true, "options": true, "tags": ["sweet", "warming"],
+    "name": { "en": "Mead", "it": "Idromele" }, "sub": { "en": "heather honey, a small cup", "it": "miele d’erica, una coppa piccola" } },
+  { "id": "must", "kind": "drink", "station": "cask", "minutes": 1, "price": 3, "cost": 0.8, "options": true, "tags": ["sweet"],
+    "name": { "en": "Apple must", "it": "Mosto di mele" }, "sub": { "en": "pressed apples, no alcohol", "it": "mele spremute, senza alcol" } },
+  { "id": "hearthtea", "kind": "drink", "station": "kettle", "minutes": 2, "price": 2, "cost": 0.4, "hot": true, "tags": ["warming"],
+    "name": { "en": "Hearth tea", "it": "Tè del focolare" }, "sub": { "en": "black and smoky, no alcohol", "it": "nero e affumicato, senza alcol" } },
+  { "id": "infusion", "kind": "drink", "station": "kettle", "minutes": 2, "price": 2, "cost": 0.3, "hot": true, "tags": ["warming", "light"],
+    "name": { "en": "Mint and nettle infusion", "it": "Infuso di menta e ortica" }, "sub": { "en": "green, a little bitter, no alcohol", "it": "verde, un po’ amaro, senza alcol" } },
+  { "id": "stew", "kind": "dish", "station": "kitchen", "minutes": 3, "price": 8, "cost": 2.4, "hot": true, "tags": ["hearty", "warming"], "seasons": ["autumn"], "board": true,
+    "name": { "en": "Stew of the day", "it": "Stufato del giorno" }, "sub": { "en": "whatever the market sent, in the big pot", "it": "quel che ha mandato il mercato, nella pentola grande" } },
+  { "id": "bread", "kind": "dish", "station": "counter", "minutes": 1, "price": 5, "cost": 1.4, "tags": ["light"], "seasons": ["autumn"], "board": true, "pantry": true,
+    "name": { "en": "Bread and cheese", "it": "Pane e formaggio" }, "sub": { "en": "always in the house", "it": "c’è sempre" } },
+  { "id": "pie", "kind": "dish", "station": "kitchen", "minutes": 4, "price": 12, "cost": 3.6, "hot": true, "tags": ["hearty", "savoury"], "seasons": ["autumn"], "board": true,
+    "name": { "en": "Mutton and barley pie", "it": "Torta di montone e orzo" }, "sub": { "en": "a hand-sized pie, hot from the oven", "it": "una torta piccola, calda di forno" } },
+  { "id": "loaf", "kind": "dish", "station": "kitchen", "minutes": 5, "price": 15, "cost": 4, "hot": true, "tags": ["savoury", "warming"], "seasons": ["autumn"], "board": true,
+    "name": { "en": "Milestone loaf", "it": "Pagnotta del Miliario" }, "sub": { "en": "the house dish: a round loaf baked around onions and cheese", "it": "il piatto della casa: una pagnotta tonda cotta attorno a cipolle e formaggio" } },
+  { "id": "oatcakes", "kind": "dish", "station": "kitchen", "minutes": 3, "price": 4, "cost": 0.8, "hot": true, "tags": ["sweet", "warming"], "seasons": ["autumn"], "board": false, "pantry": true,
+    "name": { "en": "Honey oatcakes", "it": "Focaccine d’avena al miele" }, "sub": { "en": "the last thing out of the oven", "it": "l’ultima cosa che esce dal forno" } }
+ ],
+ "glossary": {}
+}

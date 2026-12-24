@@ -1,0 +1,36 @@
+{
+ "id": "brannoc-1-door",
+ "cast": [
+  "brannoc",
+  "wenna"
+ ],
+ "beat": "brannoc-1",
+ "budget": 5,
+ "lines": [
+  {
+   "id": "cm-b1d-01",
+   "who": "narr",
+   "en": "A big man stoops through the door and says “sorry” to the frame he didn’t quite touch.",
+   "it": "Un omone si china per passare la porta e chiede «scusa» allo stipite che non ha nemmeno sfiorato."
+  },
+  {
+   "id": "cm-b1d-02",
+   "who": "brannoc",
+   "en": "Evening, Wenna. The house sent me with your lease letter. I’m sorry about the number in it.",
+   "it": "Buonasera, Wenna. Il casello mi manda con la lettera dell’affitto. Mi dispiace per la cifra che c’è scritta."
+  },
+  {
+   "id": "cm-b1d-03",
+   "who": "wenna",
+   "en": "You always are, Brannoc. Sit in the Snug before someone sees you being sorry.",
+   "it": "Ti dispiace sempre, Brannoc. Siediti nel Cantuccio prima che qualcuno ti veda dispiaciuto."
+  },
+  {
+   "id": "cm-b1d-04",
+   "who": "brannoc",
+   "en": "Apple must, warm. I don’t drink on the house’s time, and it’s always the house’s time.",
+   "it": "Mosto di mele, caldo. Non bevo nel tempo del casello, ed è sempre il tempo del casello.",
+   "note": "b_collector"
+  }
+ ]
+}

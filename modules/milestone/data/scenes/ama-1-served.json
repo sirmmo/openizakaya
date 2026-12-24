@@ -1,0 +1,99 @@
+{
+ "id": "ama-1-served",
+ "cast": [
+  "ama",
+  "wenna"
+ ],
+ "beat": "ama-1",
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-a1s-01",
+   "who": "narr",
+   "en": "Ama breathes the infusion’s steam before she drinks it, like a cook tasting.",
+   "it": "Ama respira il vapore dell’infuso prima di berlo, come una cuoca che assaggia."
+  },
+  {
+   "id": "cm-a1s-02",
+   "who": "ama",
+   "en": "Mint, nettle, a whisper of sage. You’ve been listening to me, Wenna.",
+   "it": "Menta, ortica, un soffio di salvia. Mi hai dato retta, Wenna."
+  },
+  {
+   "id": "cm-a1s-03",
+   "who": "wenna",
+   "en": "How is the old lady?",
+   "it": "Come sta la vecchia signora?"
+  },
+  {
+   "id": "cm-a1s-04",
+   "who": "ama",
+   "en": "Greyroot would ease her. It grows only on old wet stone, where water runs over it all year.",
+   "it": "La radice grigia le darebbe sollievo. Cresce solo su pietra vecchia e bagnata, dove l’acqua scorre tutto l’anno.",
+   "note": "a_greyroot"
+  },
+  {
+   "id": "cm-a1s-05",
+   "who": "ama",
+   "en": "There’s no such stone in this town. The mill race is new, and the wells are too clean.",
+   "it": "In questa città non c’è una pietra così. La gora del mulino è nuova, e i pozzi sono troppo puliti."
+  },
+  {
+   "id": "cm-a1s-06",
+   "choice": [
+    {
+     "id": "cm-a1s-c1",
+     "en": "“I’ll ask the carters if they’ve seen any.”",
+     "it": "«Chiederò ai carrettieri se ne hanno vista.»",
+     "tag": {
+      "en": "a promise",
+      "it": "una promessa"
+     },
+     "set": {
+      "flag": {
+       "ama_ask": true
+      },
+      "mood": 1
+     },
+     "goto": "ask"
+    },
+    {
+     "id": "cm-a1s-c2",
+     "en": "“Another cup, on the house.”",
+     "it": "«Un’altra tazza, offre la casa.»",
+     "tag": {
+      "en": "a second cup",
+      "it": "una seconda tazza"
+     },
+     "set": {
+      "free": [
+       "infusion"
+      ]
+     },
+     "goto": "cup"
+    }
+   ]
+  },
+  {
+   "label": "ask"
+  },
+  {
+   "id": "cm-a1s-07",
+   "who": "ama",
+   "en": "Do. Carters see more stone than anybody, and notice less.",
+   "it": "Fallo. I carrettieri vedono più pietre di chiunque, e ci fanno meno caso."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "cup"
+  },
+  {
+   "id": "cm-a1s-08",
+   "who": "ama",
+   "en": "You’ll ruin me with kindness. Pour it.",
+   "it": "Mi rovinerai con la gentilezza. Versa."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "keeper-1",
+ "cast": [
+  "wenna",
+  "kit"
+ ],
+ "budget": 5,
+ "lines": [
+  {
+   "id": "cm-k1-01",
+   "who": "narr",
+   "en": "Half past five, the eve of the market. Carts in the square, the smell of wet wool, the milestone leaning into the hearth.",
+   "it": "Le cinque e mezza, vigilia del mercato. Carri in piazza, odore di lana bagnata, il miliario che pende verso il focolare."
+  },
+  {
+   "id": "cm-k1-02",
+   "who": "wenna",
+   "en": "A letter from the toll-house, Kit. They own the ground we stand on. After Charter Night, the rent doubles.",
+   "it": "Una lettera dal casello, Kit. Il terreno su cui stiamo è loro. Dopo la Notte della Carta, l’affitto raddoppia.",
+   "note": "k_lease"
+  },
+  {
+   "id": "cm-k1-03",
+   "who": "kit",
+   "en": "Aunt Bet always said the stone was here before the Varrows. Before the inn, even.",
+   "it": "La zia Bet diceva sempre che la pietra c’era prima dei Varrow. Prima ancora della locanda."
+  },
+  {
+   "id": "cm-k1-04",
+   "who": "wenna",
+   "en": "Aunt Bet said a lot of things. Light the lamps. We’ll be full by six.",
+   "it": "La zia Bet ne diceva tante. Accendi le lanterne. Alle sei saremo pieni."
+  }
+ ]
+}

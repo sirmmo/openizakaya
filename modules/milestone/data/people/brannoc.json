@@ -1,0 +1,296 @@
+{
+ "_about": "Brannoc Hale, the toll-house’s debt collector, who quietly pays some of the debts himself. Four beats: the lease letter, and a slate he pays; on the storm night, a page he found in the old ledgers; asked about the ninth, he hears the ferry song and says where the rest of that ledger is; on Charter Night he brings the lease with two of the house’s men behind him, and the room may see a fight.",
+ "id": "brannoc",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#e3b48f",
+   "hair": "#7a4a28",
+   "coat": "#4a4a4a",
+   "band": "#9a9a9a"
+  },
+  "name": {
+   "en": "Brannoc",
+   "it": "Brannoc"
+  },
+  "full": {
+   "en": "Brannoc Hale",
+   "it": "Brannoc Hale"
+  },
+  "role": {
+   "en": "collects debts for the toll-house, forty-six, apologises to doors",
+   "it": "riscuote i debiti per il casello, quarantasei anni, chiede scusa alle porte"
+  },
+  "ref": {
+   "en": "Brannoc",
+   "it": "Brannoc"
+  },
+  "topics": [
+   "law",
+   "trade",
+   "family"
+  ],
+  "traits": [
+   "quiet"
+  ],
+  "seat": 15,
+  "patience": 5,
+  "drink": "must",
+  "likes": {
+   "items": [
+    "pie"
+   ],
+   "tags": [
+    "hearty"
+   ],
+   "option": "warmed"
+  },
+  "dislikes": {
+   "tags": []
+  },
+  "likesText": {
+   "en": "apple must, warmed; the mutton pie",
+   "it": "mosto di mele, scaldato; la torta di montone"
+  },
+  "dislikesText": {
+   "en": "being looked at",
+   "it": "essere guardato"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "cm-br-hello1",
+     "en": "Sorry. Evening. Sorry.",
+     "it": "Scusate. Buonasera. Scusate."
+    }
+   ],
+   "good": [
+    {
+     "id": "cm-br-good1",
+     "en": "That’s kind. That’s very kind.",
+     "it": "Gentile. Molto gentile."
+    }
+   ],
+   "ok": [
+    {
+     "id": "cm-br-ok1",
+     "en": "Thank you, Wenna.",
+     "it": "Grazie, Wenna."
+    }
+   ],
+   "bad": [
+    {
+     "id": "cm-br-bad1",
+     "en": "No, no, it’s fine. It’s fine.",
+     "it": "No, no, va bene. Va bene."
+    }
+   ],
+   "temp": [
+    {
+     "id": "cm-br-temp1",
+     "en": "Warm. You remember everything.",
+     "it": "Caldo. Ti ricordi tutto."
+    }
+   ],
+   "wait": [
+    {
+     "id": "cm-br-wait1",
+     "en": "I’m used to waiting outside doors.",
+     "it": "Sono abituato ad aspettare fuori dalle porte."
+    }
+   ],
+   "leave": [
+    {
+     "id": "cm-br-leave1",
+     "en": "Good night. Sorry for the floor.",
+     "it": "Buonanotte. Scusate per il pavimento."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "toll": {
+   "en": "the toll",
+   "it": "il pedaggio"
+  }
+ },
+ "notes": [
+  {
+   "id": "b_collector",
+   "about": "brannoc",
+   "subject": "toll",
+   "en": "Brannoc Hale collects debts for the Varrow toll-house, and doesn’t drink on the house’s time.",
+   "it": "Brannoc Hale riscuote i debiti per il casello dei Varrow, e non beve nel tempo del casello."
+  },
+  {
+   "id": "b_pays",
+   "about": "brannoc",
+   "subject": "toll",
+   "en": "Brannoc pays some carters’ debts to the toll-house out of his own purse, and the house mustn’t know.",
+   "it": "Brannoc paga di tasca sua i debiti di alcuni carrettieri col casello, e il casello non deve saperlo."
+  },
+  {
+   "id": "b_oldpage",
+   "about": "brannoc",
+   "subject": "ninth",
+   "en": "Brannoc found an old toll-house page: “Spring of the flood. To the pier men, for the ninth: paid in full.”",
+   "it": "Brannoc ha trovato una vecchia pagina del casello: «Primavera della piena. Agli uomini del pilone, per il nono: pagato per intero.»"
+  },
+  {
+   "id": "b_strongbox",
+   "about": "brannoc",
+   "subject": "toll",
+   "en": "The rest of that year’s toll-house ledger is in a strongbox under the counting-room floor; Corin Varrow has the key.",
+   "it": "Il resto del registro del casello di quell’anno è in una cassaforte sotto il pavimento della sala dei conti; la chiave ce l’ha Corin Varrow."
+  }
+ ],
+ "joins": [
+  {
+   "id": "ninth",
+   "kind": "question",
+   "who": "brannoc",
+   "notes": [
+    "b_oldpage",
+    "k_song"
+   ],
+   "scene": "brannoc-3-ledger",
+   "en": "Ask Brannoc about his page, “for the ninth: paid in full”, and the old ferry song’s “hand that was paid”.",
+   "it": "Chiedi a Brannoc della sua pagina, «per il nono: pagato per intero», e della «mano che fu pagata» della canzone del traghetto.",
+   "short": {
+    "en": "Ask about the ninth",
+    "it": "Chiedi del nono"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "eve"
+  ],
+  "from": 1,
+  "at": [
+   60,
+   120
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "brannoc-1",
+    "weeks": [
+     1,
+     2
+    ],
+    "visit": {
+     "greet": "brannoc-1-door",
+     "served": "brannoc-1-served"
+    },
+    "main": "brannoc-1-served",
+    "title": {
+     "en": "Someone’s slate",
+     "it": "Il conto di qualcuno"
+    },
+    "summary": {
+     "en": "He brings the lease letter, and pays a family’s debt himself.",
+     "it": "Porta la lettera dell’affitto, e paga di tasca sua il debito di una famiglia."
+    }
+   },
+   {
+    "n": 2,
+    "id": "brannoc-2",
+    "weeks": [
+     2,
+     3
+    ],
+    "visit": {
+     "served": "brannoc-2-page"
+    },
+    "main": "brannoc-2-page",
+    "title": {
+     "en": "Behind the binding",
+     "it": "Dietro la legatura"
+    },
+    "summary": {
+     "en": "A page thirty years old: paid in full, for the ninth.",
+     "it": "Una pagina di trent’anni fa: pagato per intero, per il nono."
+    }
+   },
+   {
+    "n": 3,
+    "id": "brannoc-3",
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:ninth"
+    ],
+    "visit": {
+     "question": "ninth"
+    },
+    "main": "brannoc-3-ledger",
+    "title": {
+     "en": "The hand that was paid",
+     "it": "La mano che fu pagata"
+    },
+    "summary": {
+     "en": "He knows where the rest of the ledger is.",
+     "it": "Sa dov’è il resto del registro."
+    }
+   },
+   {
+    "n": 4,
+    "id": "brannoc-4",
+    "weeks": [
+     4,
+     4
+    ],
+    "visit": {
+     "greet": "brannoc-4-charter"
+    },
+    "main": "brannoc-4-charter",
+    "title": {
+     "en": "Not in here",
+     "it": "Non qui dentro"
+    },
+    "summary": {
+     "en": "He brings the lease on Charter Night, and the house’s men come with him.",
+     "it": "Porta l’affitto la Notte della Carta, e con lui vengono gli uomini del casello."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:brannoc-4",
+   "flag:brannoc_stop"
+  ]
+ },
+ "conversations": [
+  {
+   "id": "conv-factor-brannoc",
+   "weeks": [
+    1,
+    2
+   ],
+   "needs": []
+  }
+ ],
+ "postcards": {
+  "resolved": {
+   "en": "Wenna, I don’t collect any more. I mend carts with the Tallows, and nobody says sorry to me, and I don’t say it to them. Brannoc",
+   "it": "Wenna, non riscuoto più. Aggiusto carri coi Tallow, e nessuno mi chiede scusa, e io non la chiedo a loro. Brannoc"
+  },
+  "open": {
+   "en": "Wenna, I still carry the house’s letters. I still pay the slates I can. The page is somewhere dry. Brannoc",
+   "it": "Wenna, porto ancora le lettere del casello. Pago ancora i conti che posso. La pagina è in un posto asciutto. Brannoc"
+  },
+  "drifted": {
+   "en": "Wenna, the house moved me to the far gate. Sorry I didn’t say goodbye. Brannoc",
+   "it": "Wenna, il casello mi ha spostato alla porta lontana. Scusa se non ti ho salutata. Brannoc"
+  }
+ },
+ "bottle": {
+  "item": "must",
+  "label": {
+   "en": "Brannoc — a toll-house token, its stamp filed off. The Snug, by the yard door.",
+   "it": "Brannoc — un gettone del casello, col timbro limato via. Il Cantuccio, vicino alla porta del cortile."
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "_about": "What walk-ins and the house say, as notes. Each regular’s own notes are in their file. Two notes on one subject may join into a question or a gesture. Whether a note is true, half-true or false is the game master’s to know: data/gm.json, rumours.",
+ "subjects": {
+  "toll": {
+   "en": "the toll",
+   "it": "il pedaggio"
+  },
+  "beast": {
+   "en": "the beast in the river",
+   "it": "la bestia nel fiume"
+  },
+  "lease": {
+   "en": "the inn’s lease",
+   "it": "l’affitto della locanda"
+  },
+  "stone": {
+   "en": "the milestone",
+   "it": "il miliario"
+  }
+ },
+ "notes": [
+  {
+   "id": "f_toll_up",
+   "about": "factor",
+   "subject": "toll",
+   "en": "After Charter Night the toll goes up by a third on every wagon: it’s in the new schedule.",
+   "it": "Dopo la Notte della Carta il pedaggio aumenta di un terzo su ogni carro: è nella nuova tariffa."
+  },
+  {
+   "id": "f_arches",
+   "about": "factor",
+   "subject": "arches",
+   "en": "From the hill road you can see the old Ninefold Bridge: most of its arches still stand in the river.",
+   "it": "Dalla strada delle colline si vede il vecchio Ponte dei Nove Archi: quasi tutti gli archi sono ancora in piedi nel fiume."
+  },
+  {
+   "id": "c_ford_station",
+   "about": "courier",
+   "subject": "teodor",
+   "en": "At the old ford station on the Low Road, the surveyor drank smoked tea, went down the river, and never came back up.",
+   "it": "Alla vecchia stazione del guado sulla Strada Bassa, il rilevatore ha bevuto tè affumicato, è sceso lungo il fiume e non è più risalito."
+  },
+  {
+   "id": "c_beast",
+   "about": "courier",
+   "subject": "beast",
+   "en": "There is talk of a beast in the drowned bridge that took a pedlar last spring.",
+   "it": "Si parla di una bestia nel ponte annegato che si è presa un ambulante la primavera scorsa."
+  },
+  {
+   "id": "w_orders",
+   "about": "warden-sergeant",
+   "subject": "beast",
+   "en": "The road wardens turn travellers back at the Low Road gate, “for the beast”, on orders sealed at the toll-house.",
+   "it": "Le guardie rimandano indietro i viaggiatori alla porta della Strada Bassa, «per la bestia», con ordini sigillati al casello."
+  },
+  {
+   "id": "w_reeve_dines",
+   "about": "warden-sergeant",
+   "subject": "reeve",
+   "en": "The reeve dines at the toll-house every week.",
+   "it": "Il podestà cena al casello ogni settimana."
+  },
+  {
+   "id": "g_lights",
+   "about": "pilgrim-young",
+   "subject": "arches",
+   "en": "A pilgrim saw lanterns moving at night on the river, down where the old bridge is.",
+   "it": "Una pellegrina ha visto di notte delle lanterne muoversi sul fiume, laggiù dov’è il vecchio ponte."
+  },
+  {
+   "id": "g_curse",
+   "about": "pilgrim-young",
+   "subject": "widow",
+   "en": "They say at the well that the toll-house widow is cursed, and screams about the river at night.",
+   "it": "Al pozzo dicono che la vedova del casello è maledetta, e di notte urla del fiume."
+  },
+  {
+   "id": "r_song",
+   "about": "minstrel",
+   "subject": "ninth",
+   "en": "The ferrymen’s song: “Count nine for the drowned, and one for the stone, and one for the hand that was paid”; its last verse came after the bridge fell.",
+   "it": "La canzone dei traghettatori: «Contane nove per gli annegati, e una per la pietra, e una per la mano che fu pagata»; l’ultima strofa è venuta dopo la caduta del ponte."
+  },
+  {
+   "id": "k_lease",
+   "about": "wenna",
+   "subject": "lease",
+   "en": "The toll-house owns the ground the inn stands on; after Charter Night the rent doubles.",
+   "it": "Il casello possiede il terreno della locanda; dopo la Notte della Carta l’affitto raddoppia."
+  },
+  {
+   "id": "k_worn",
+   "about": "kit",
+   "subject": "stone",
+   "en": "Joss says a hundred years of rain wore the milestone’s fourth face smooth.",
+   "it": "Joss dice che cent’anni di pioggia hanno consumato la quarta faccia del miliario."
+  },
+  {
+   "id": "k_song",
+   "about": "kit",
+   "subject": "ninth",
+   "en": "Kit hums an old ferry song: “…nine for the drowned, and one for the stone, and one for the hand that was paid…”",
+   "it": "Kit canticchia una vecchia canzone del traghetto: «…nove per gli annegati, e una per la pietra, e una per la mano che fu pagata…»"
+  },
+  {
+   "id": "k_tally",
+   "about": "wenna",
+   "subject": "stone",
+   "en": "Aunt Bet’s old tally of the roads counts five: the fifth is “Low Road, seven leagues, to the coast”.",
+   "it": "La vecchia tacca delle strade della zia Bet ne conta cinque: la quinta è «Strada Bassa, sette leghe, fino alla costa»."
+  }
+ ],
+ "joins": []
+}

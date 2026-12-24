@@ -1,0 +1,74 @@
+{
+ "id": "conv-oduya-pell",
+ "cast": [
+  "pell",
+  "oduya"
+ ],
+ "overheard": true,
+ "pair": [
+  "pell",
+  "oduya"
+ ],
+ "teaser": {
+  "en": "“…a road that isn’t on the stone…”",
+  "it": "«…una strada che sulla pietra non c’è…»"
+ },
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-op-01",
+   "who": "pell",
+   "en": "You’ve walked every road on this sheet, they tell me. Then what is this line? It isn’t on the stone.",
+   "it": "Mi dicono che hai percorso ogni strada di questo foglio. Allora cos’è questa linea? Sulla pietra non c’è."
+  },
+  {
+   "id": "cm-op-02",
+   "who": "oduya",
+   "en": "Let me see. Hm. That’s the Low Road, along the Wendle. Past the Ninefold Bridge, to the coast.",
+   "it": "Fammi vedere. Mh. È la Strada Bassa, lungo il Wendle. Oltre il Ponte dei Nove Archi, fino alla costa."
+  },
+  {
+   "id": "cm-op-03",
+   "who": "pell",
+   "en": "The survey marks it passable. Fresh ink: four weeks old, no more.",
+   "it": "Il rilievo la segna percorribile. Inchiostro fresco: quattro settimane, non di più.",
+   "note": "p_fourth_road"
+  },
+  {
+   "id": "cm-op-04",
+   "who": "oduya",
+   "en": "Passable. Nobody has gone that way since the bridge fell.",
+   "it": "Percorribile. Nessuno ci è passato da quando è caduto il ponte."
+  },
+  {
+   "id": "cm-op-05",
+   "who": "pell",
+   "en": "The man who drew it did. He wrote “ford” here, by an arch, and underlined it twice.",
+   "it": "Chi l’ha disegnata sì. Ha scritto «guado» qui, vicino a un arco, e l’ha sottolineato due volte."
+  },
+  {
+   "id": "cm-op-06",
+   "who": "oduya",
+   "en": "By the ninth arch? Then he stood where I stood. I hope he didn’t look down.",
+   "it": "Vicino al nono arco? Allora è stato dove sono stata io. Spero che non abbia guardato giù."
+  },
+  {
+   "id": "cm-op-07",
+   "who": "pell",
+   "en": "Why? What’s down there?",
+   "it": "Perché? Cosa c’è laggiù?"
+  },
+  {
+   "id": "cm-op-08",
+   "who": "oduya",
+   "en": "Water. Stones. An old habit of mine, nothing more. Drink your cider before it warms.",
+   "it": "Acqua. Pietre. Una mia vecchia abitudine, niente di più. Bevi il sidro prima che si scaldi."
+  },
+  {
+   "id": "cm-op-09",
+   "who": "narr",
+   "en": "She folds the sheet for him along its creases, exactly, and hands it back without looking at it again.",
+   "it": "Gli ripiega il foglio lungo le pieghe, con esattezza, e glielo rende senza guardarlo più."
+  }
+ ]
+}

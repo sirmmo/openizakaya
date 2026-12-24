@@ -1,0 +1,87 @@
+{
+ "id": "ama-3-greyroot",
+ "cast": [
+  "ama"
+ ],
+ "beat": "ama-3",
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-a3-01",
+   "who": "narr",
+   "en": "At the word “arches” Ama puts down her cup so carefully it doesn’t make a sound.",
+   "it": "Alla parola «archi» Ama posa la tazza con tanta cura che non fa rumore."
+  },
+  {
+   "id": "cm-a3-02",
+   "who": "ama",
+   "en": "The old bridge stands? Arches in running water for thirty years. That’s greyroot, as much as I could carry.",
+   "it": "Il vecchio ponte è in piedi? Archi nell’acqua corrente da trent’anni. Quella è radice grigia, quanta ne potrei portare."
+  },
+  {
+   "id": "cm-a3-03",
+   "who": "ama",
+   "en": "She says things in her fever. Always the same: “the ninth pier, Aldous, the ninth.”",
+   "it": "Nella febbre dice delle cose. Sempre le stesse: «il nono pilone, Aldous, il nono.»",
+   "note": "a_confess"
+  },
+  {
+   "id": "cm-a3-04",
+   "who": "ama",
+   "en": "She wants to say it plainly before she goes, and before the charter is read again. I think it weighs on her.",
+   "it": "Vuole dirlo chiaro prima di andarsene, e prima che si legga di nuovo la carta. Credo che le pesi."
+  },
+  {
+   "id": "cm-a3-05",
+   "choice": [
+    {
+     "id": "cm-a3-c1",
+     "en": "“Someone could fetch the greyroot.”",
+     "it": "«Qualcuno potrebbe andare a prendere la radice.»",
+     "tag": {
+      "en": "an offer",
+      "it": "un’offerta"
+     },
+     "set": {
+      "flag": {
+       "ama_offer": true
+      },
+      "mood": 1
+     },
+     "goto": "offer"
+    },
+    {
+     "id": "cm-a3-c2",
+     "en": "“Who was Aldous?”",
+     "it": "«Chi era Aldous?»",
+     "tag": {
+      "en": "she says",
+      "it": "lo dice"
+     },
+     "goto": "who"
+    }
+   ]
+  },
+  {
+   "label": "offer"
+  },
+  {
+   "id": "cm-a3-06",
+   "who": "ama",
+   "en": "Someone could. Someone with good boots and no love for the toll-house. I’ll think who.",
+   "it": "Qualcuno potrebbe. Qualcuno con buoni stivali e nessun amore per il casello. Ci penserò."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "who"
+  },
+  {
+   "id": "cm-a3-07",
+   "who": "ama",
+   "en": "Her husband. Twenty years dead. He built the toll bridge the year the old one fell, and the toll with it.",
+   "it": "Suo marito. Morto da vent’anni. Costruì il ponte del pedaggio l’anno che cadde quello vecchio, e il pedaggio con lui."
+  }
+ ]
+}

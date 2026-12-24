@@ -1,0 +1,95 @@
+{
+ "id": "oduya-3-ninth",
+ "cast": [
+  "oduya"
+ ],
+ "beat": "oduya-3",
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-o3-01",
+   "who": "narr",
+   "en": "Oduya turns her cup a quarter, then another quarter, as if winding something.",
+   "it": "Oduya gira la tazza di un quarto, poi di un altro quarto, come se caricasse qualcosa."
+  },
+  {
+   "id": "cm-o3-02",
+   "who": "oduya",
+   "en": "The Low Road. The night before the bridge fell, we camped on the near bank. I had the second watch.",
+   "it": "La Strada Bassa. La notte prima che cadesse il ponte, eravamo accampati sulla riva di qua. Io avevo il secondo turno."
+  },
+  {
+   "id": "cm-o3-03",
+   "who": "oduya",
+   "en": "Men at the ninth pier, with picks and a shuttered lantern. I thought they were mending it. I was nineteen.",
+   "it": "Uomini al nono pilone, con i picconi e una lanterna schermata. Pensavo che lo riparassero. Avevo diciannove anni.",
+   "note": "o_ninth_pier"
+  },
+  {
+   "id": "cm-o3-04",
+   "who": "oduya",
+   "en": "In the morning we crossed. At noon the river took the ninth arch, and the rest followed by the spring rains.",
+   "it": "Al mattino passammo. A mezzogiorno il fiume si prese il nono arco, e il resto venne giù con le piogge di primavera."
+  },
+  {
+   "id": "cm-o3-05",
+   "choice": [
+    {
+     "id": "cm-o3-c1",
+     "en": "“Would you know them again?”",
+     "it": "«Li riconosceresti?»",
+     "tag": {
+      "en": "she names a name",
+      "it": "fa un nome"
+     },
+     "set": {
+      "flag": {
+       "oduya_named": true
+      }
+     },
+     "goto": "named"
+    },
+    {
+     "id": "cm-o3-c2",
+     "en": "“Why tell it now?”",
+     "it": "«Perché raccontarlo adesso?»",
+     "tag": {
+      "en": "she says why",
+      "it": "dice perché"
+     },
+     "goto": "why"
+    }
+   ]
+  },
+  {
+   "label": "named"
+  },
+  {
+   "id": "cm-o3-06",
+   "who": "oduya",
+   "en": "One. He paid the toll-house’s wages that summer, at this very counter. Varrow money, Varrow’s man.",
+   "it": "Uno. Pagava le paghe del casello quell’estate, proprio a questo banco. Soldi dei Varrow, uomo dei Varrow."
+  },
+  {
+   "goto": "after"
+  },
+  {
+   "label": "why"
+  },
+  {
+   "id": "cm-o3-07",
+   "who": "oduya",
+   "en": "Because a road on a map is a road someone will walk. Better they know what is under it.",
+   "it": "Perché una strada su una mappa è una strada che qualcuno percorrerà. Meglio che sappia cosa c’è sotto."
+  },
+  {
+   "label": "after"
+  },
+  {
+   "id": "cm-o3-08",
+   "who": "oduya",
+   "en": "Thirty years I told myself I misremembered. I count everything. I don’t misremember.",
+   "it": "Trent’anni mi sono detta che ricordavo male. Io conto tutto. Non ricordo male."
+  }
+ ]
+}

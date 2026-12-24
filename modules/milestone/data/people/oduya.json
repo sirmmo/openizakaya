@@ -1,0 +1,276 @@
+{
+ "_about": "Oduya Fenn, a retired caravan guard who drove the last wagons over the Ninefold Bridge thirty years ago. Four beats: she reads the milestone; she tells Pell what the line on his map is; asked about the Low Road, she tells what she saw at the ninth pier; on Charter Night she offers to guide whoever will go.",
+ "id": "oduya",
+ "person": {
+  "kind": "regular",
+  "standin": {
+   "skin": "#5a3a2a",
+   "hair": "#d9d0c0",
+   "coat": "#e8e0d0",
+   "band": "#c4432f"
+  },
+  "name": {
+   "en": "Oduya",
+   "it": "Oduya"
+  },
+  "full": {
+   "en": "Oduya Fenn",
+   "it": "Oduya Fenn"
+  },
+  "role": {
+   "en": "retired caravan guard, sixty-one, counts everything",
+   "it": "guardia di carovana in pensione, sessantun anni, conta tutto"
+  },
+  "ref": {
+   "en": "Oduya",
+   "it": "Oduya"
+  },
+  "topics": [
+   "roads",
+   "weather",
+   "trade"
+  ],
+  "traits": [],
+  "seat": 1,
+  "patience": 5,
+  "drink": "hearthtea",
+  "likes": {
+   "items": [
+    "stew"
+   ],
+   "tags": [
+    "warming"
+   ]
+  },
+  "dislikes": {
+   "tags": [
+    "sweet"
+   ]
+  },
+  "likesText": {
+   "en": "hearth tea, the stew",
+   "it": "il tè del focolare, lo stufato"
+  },
+  "dislikesText": {
+   "en": "anything sweet",
+   "it": "le cose dolci"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "cm-od-hello1",
+     "en": "Seven steps. Evening, Wenna.",
+     "it": "Sette passi. Buonasera, Wenna."
+    }
+   ],
+   "good": [
+    {
+     "id": "cm-od-good1",
+     "en": "Just so.",
+     "it": "Proprio così."
+    }
+   ],
+   "ok": [
+    {
+     "id": "cm-od-ok1",
+     "en": "It will carry me home.",
+     "it": "Mi porterà a casa."
+    }
+   ],
+   "bad": [
+    {
+     "id": "cm-od-bad1",
+     "en": "I’ve eaten worse on the Salt Road. Not much worse.",
+     "it": "Ho mangiato di peggio sulla Strada del Sale. Non molto peggio."
+    }
+   ],
+   "wait": [
+    {
+     "id": "cm-od-wait1",
+     "en": "I have waited out sandstorms. I can wait out a kettle.",
+     "it": "Ho aspettato la fine di tempeste di sabbia. Posso aspettare un bollitore."
+    }
+   ],
+   "cold": [
+    {
+     "id": "cm-od-cold1",
+     "en": "Cold tea is a caravan’s breakfast. Not my supper.",
+     "it": "Il tè freddo è la colazione di una carovana. Non la mia cena."
+    }
+   ],
+   "leave": [
+    {
+     "id": "cm-od-leave1",
+     "en": "Seven steps back. Good night.",
+     "it": "Sette passi indietro. Buonanotte."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "lowroad": {
+   "en": "the Low Road",
+   "it": "la Strada Bassa"
+  },
+  "ninth": {
+   "en": "the ninth pier",
+   "it": "il nono pilone"
+  }
+ },
+ "notes": [
+  {
+   "id": "o_lastcaravan",
+   "about": "oduya",
+   "subject": "lowroad",
+   "en": "Oduya drove the last wagons over the Ninefold Bridge on the Low Road, the spring it fell.",
+   "it": "Oduya ha guidato gli ultimi carri sul Ponte dei Nove Archi, sulla Strada Bassa, la primavera che cadde."
+  },
+  {
+   "id": "o_ninth_pier",
+   "about": "oduya",
+   "subject": "ninth",
+   "en": "The night before the bridge fell, Oduya saw men with picks and a shuttered lantern at its ninth pier.",
+   "it": "La notte prima che il ponte cadesse, Oduya vide uomini con picconi e una lanterna schermata al nono pilone."
+  }
+ ],
+ "joins": [
+  {
+   "id": "lowroad",
+   "kind": "question",
+   "who": "oduya",
+   "notes": [
+    "o_lastcaravan",
+    "p_fourth_road"
+   ],
+   "scene": "oduya-3-ninth",
+   "en": "Ask Oduya about the Low Road on Pell’s map, the one she last crossed thirty years ago.",
+   "it": "Chiedi a Oduya della Strada Bassa sulla mappa di Pell, quella che ha attraversato l’ultima volta trent’anni fa.",
+   "short": {
+    "en": "Ask about the Low Road",
+    "it": "Chiedi della Strada Bassa"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "eve"
+  ],
+  "from": 1,
+  "at": [
+   15,
+   40
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "oduya-1",
+    "weeks": [
+     1,
+     2
+    ],
+    "visit": {
+     "greet": "oduya-1-door",
+     "served": "oduya-1-served"
+    },
+    "main": "oduya-1-served",
+    "title": {
+     "en": "The smooth face",
+     "it": "La faccia liscia"
+    },
+    "summary": {
+     "en": "She reads the milestone’s distances, and the face that says nothing.",
+     "it": "Legge le distanze del miliario, e la faccia che non dice niente."
+    }
+   },
+   {
+    "n": 2,
+    "id": "oduya-2",
+    "weeks": [
+     2,
+     3
+    ],
+    "with": "pell",
+    "visit": {
+     "conversation": "conv-oduya-pell"
+    },
+    "main": "conv-oduya-pell",
+    "title": {
+     "en": "A line on a map",
+     "it": "Una linea su una mappa"
+    },
+    "summary": {
+     "en": "Pell asks her about a road the stone doesn’t count.",
+     "it": "Pell le chiede di una strada che la pietra non conta."
+    }
+   },
+   {
+    "n": 3,
+    "id": "oduya-3",
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:lowroad"
+    ],
+    "visit": {
+     "question": "lowroad"
+    },
+    "main": "oduya-3-ninth",
+    "title": {
+     "en": "The second watch",
+     "it": "Il secondo turno"
+    },
+    "summary": {
+     "en": "What she saw at the ninth pier, the night before the bridge fell.",
+     "it": "Cosa vide al nono pilone, la notte prima che cadesse il ponte."
+    }
+   },
+   {
+    "n": 4,
+    "id": "oduya-4",
+    "weeks": [
+     4,
+     4
+    ],
+    "visit": {
+     "greet": "oduya-4-road"
+    },
+    "main": "oduya-4-road",
+    "title": {
+     "en": "First light",
+     "it": "Prima luce"
+    },
+    "summary": {
+     "en": "She will walk the Low Road again, and asks who comes.",
+     "it": "Percorrerà di nuovo la Strada Bassa, e chiede chi viene."
+    }
+   }
+  ],
+  "resolved": [
+   "beat:oduya-4"
+  ]
+ },
+ "conversations": [],
+ "postcards": {
+  "resolved": {
+   "en": "Wenna, the ninth pier stands in daylight like a broken tooth. I counted its stones. Keep my tally warm; I am coming back the short way. Oduya",
+   "it": "Wenna, il nono pilone sta alla luce del giorno come un dente rotto. Ho contato le sue pietre. Tienimi calda la tacca; torno per la strada corta. Oduya"
+  },
+  "open": {
+   "en": "Wenna, I sit at the hearth and count the steps. Some evenings I nearly tell someone. Oduya",
+   "it": "Wenna, siedo al focolare e conto i passi. Certe sere quasi lo racconto a qualcuno. Oduya"
+  },
+  "drifted": {
+   "en": "Wenna, I have gone back to the salt flats. The roads there say what they mean. Oduya",
+   "it": "Wenna, sono tornata alle saline. Lì le strade dicono quel che vogliono dire. Oduya"
+  }
+ },
+ "bottle": {
+  "item": "hearthtea",
+  "label": {
+   "en": "Oduya — a caravan tally of horn, forty notches. The hearth seat, back to the wall.",
+   "it": "Oduya — una tacca di carovana in corno, quaranta tacche. Il posto al focolare, spalle al muro."
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "pell-3-margin",
+ "cast": [
+  "pell"
+ ],
+ "beat": "pell-3",
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-p3-01",
+   "who": "narr",
+   "en": "Pell unrolls his copy and the surveyor’s sheet side by side, and lays a cup on each corner.",
+   "it": "Pell srotola la sua copia e il foglio del rilevatore uno accanto all’altro, e mette una tazza su ogni angolo."
+  },
+  {
+   "id": "cm-p3-02",
+   "who": "pell",
+   "en": "The reeve dines at the toll-house. Every week. And his clerk wants the river road gone from my copy.",
+   "it": "Il podestà cena al casello. Ogni settimana. E il suo cancelliere vuole sparita la strada del fiume dalla mia copia."
+  },
+  {
+   "id": "cm-p3-03",
+   "who": "pell",
+   "en": "Look at the margin. In the surveyor’s hand, very small: “Ford by the ninth arch, knee-deep at summer’s end.”",
+   "it": "Guarda il margine. Con la scrittura del rilevatore, piccolissimo: «Guado al nono arco, al ginocchio a fine estate.»",
+   "note": "p_margin"
+  },
+  {
+   "id": "cm-p3-04",
+   "who": "pell",
+   "en": "And under it: “Tell no one at the toll-house.” He knew. Whatever there is to know, he knew it.",
+   "it": "E sotto: «Non ditelo a nessuno del casello.» Lui sapeva. Qualunque cosa ci sia da sapere, lui la sapeva."
+  },
+  {
+   "id": "cm-p3-05",
+   "choice": [
+    {
+     "id": "cm-p3-c1",
+     "en": "“Copy it true, Pell.”",
+     "it": "«Copiala fedele, Pell.»",
+     "tag": {
+      "en": "he keeps the road",
+      "it": "tiene la strada"
+     },
+     "set": {
+      "flag": {
+       "pell_true": true
+      },
+      "mood": 1
+     },
+     "goto": "true"
+    },
+    {
+     "id": "cm-p3-c2",
+     "en": "“Make the copy they ask for. Keep a true one too.”",
+     "it": "«Fai la copia che vogliono. E tienine una fedele.»",
+     "tag": {
+      "en": "two copies",
+      "it": "due copie"
+     },
+     "set": {
+      "flag": {
+       "pell_two": true
+      }
+     },
+     "goto": "two"
+    }
+   ]
+  },
+  {
+   "label": "true"
+  },
+  {
+   "id": "cm-p3-06",
+   "who": "pell",
+   "en": "True, then. If they want a drawing, they can hire a painter.",
+   "it": "Fedele, allora. Se vogliono un disegno, si prendano un pittore."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "two"
+  },
+  {
+   "id": "cm-p3-07",
+   "who": "pell",
+   "en": "Two copies. One for the reeve’s drawer and one for daylight. I hate it. I’ll do it.",
+   "it": "Due copie. Una per il cassetto del podestà e una per la luce del giorno. Lo detesto. Lo faccio."
+  }
+ ]
+}

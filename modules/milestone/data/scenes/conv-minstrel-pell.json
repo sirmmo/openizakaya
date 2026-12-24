@@ -1,0 +1,62 @@
+{
+ "id": "conv-minstrel-pell",
+ "cast": [
+  "minstrel",
+  "pell"
+ ],
+ "overheard": true,
+ "pair": [
+  "minstrel",
+  "pell"
+ ],
+ "teaser": {
+  "en": "“…count nine for the drowned…”",
+  "it": "«…contane nove per gli annegati…»"
+ },
+ "budget": 8,
+ "lines": [
+  {
+   "id": "cm-mp-01",
+   "who": "minstrel",
+   "en": "You’re a scribe. Write this down before I lose it: the old ferry song from the river towns.",
+   "it": "Sei uno scrivano. Scrivi questa prima che la perda: la vecchia canzone del traghetto dei paesi del fiume."
+  },
+  {
+   "id": "cm-mp-02",
+   "who": "minstrel",
+   "en": "“Count nine for the drowned, and one for the stone, and one for the hand that was paid.”",
+   "it": "«Contane nove per gli annegati, e una per la pietra, e una per la mano che fu pagata.»",
+   "note": "r_song"
+  },
+  {
+   "id": "cm-mp-03",
+   "who": "pell",
+   "en": "Nine for the drowned. The bridge had nine arches. Who drowned?",
+   "it": "Nove per gli annegati. Il ponte aveva nove archi. Chi è annegato?"
+  },
+  {
+   "id": "cm-mp-04",
+   "who": "minstrel",
+   "en": "Nobody, the river towns say. The arches drowned. Songs aren’t careful with nouns.",
+   "it": "Nessuno, dicono i paesi del fiume. Sono annegati gli archi. Le canzoni non stanno attente ai nomi."
+  },
+  {
+   "id": "cm-mp-05",
+   "who": "pell",
+   "en": "And the hand that was paid?",
+   "it": "E la mano che fu pagata?"
+  },
+  {
+   "id": "cm-mp-06",
+   "who": "minstrel",
+   "en": "That verse came later. Ferrymen lost their trade when the bridge fell. They had their own idea whose fault it was.",
+   "it": "Quella strofa è venuta dopo. I traghettatori persero il mestiere quando cadde il ponte. Avevano una loro idea di chi fosse la colpa."
+  },
+  {
+   "id": "cm-mp-07",
+   "who": "pell",
+   "en": "I’ll write it down. Exactly. I don’t improve other people’s verses.",
+   "it": "La scrivo. Esatta. Non correggo i versi degli altri."
+  }
+ ]
+}

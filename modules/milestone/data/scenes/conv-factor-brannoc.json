@@ -1,0 +1,63 @@
+{
+ "id": "conv-factor-brannoc",
+ "cast": [
+  "factor",
+  "brannoc"
+ ],
+ "overheard": true,
+ "pair": [
+  "factor",
+  "brannoc"
+ ],
+ "teaser": {
+  "en": "“…a third more, after the charter…”",
+  "it": "«…un terzo in più, dopo la carta…»"
+ },
+ "budget": 8,
+ "lines": [
+  {
+   "id": "cm-fb-01",
+   "who": "factor",
+   "en": "You’re the toll-house’s man. Is it true? A third more on every wagon after Charter Night?",
+   "it": "Tu sei l’uomo del casello. È vero? Un terzo in più su ogni carro dopo la Notte della Carta?"
+  },
+  {
+   "id": "cm-fb-02",
+   "who": "brannoc",
+   "en": "It’s in the new schedule. I didn’t write it. I only carry it.",
+   "it": "È nella nuova tariffa. Non l’ho scritta io. La porto soltanto.",
+   "note": "f_toll_up"
+  },
+  {
+   "id": "cm-fb-03",
+   "who": "factor",
+   "en": "Thirty wagons of wool. I’ll go round by the hills next year, and add four days.",
+   "it": "Trenta carri di lana. L’anno prossimo giro dalle colline, e ci metto quattro giorni in più."
+  },
+  {
+   "id": "cm-fb-04",
+   "who": "factor",
+   "en": "From the hill road you can see the old bridge, you know. The arches still stand, most of them, in the river.",
+   "it": "Dalla strada delle colline si vede il vecchio ponte, sai. Gli archi sono ancora in piedi, quasi tutti, nel fiume.",
+   "note": "f_arches"
+  },
+  {
+   "id": "cm-fb-05",
+   "who": "brannoc",
+   "en": "Drowned to the knees. Nobody crosses there.",
+   "it": "Annegati fino alle ginocchia. Nessuno ci passa."
+  },
+  {
+   "id": "cm-fb-06",
+   "who": "factor",
+   "en": "Nobody’s let to. That’s a different thing, toll-man.",
+   "it": "A nessuno lo lasciano fare. È un’altra cosa, uomo del casello."
+  },
+  {
+   "id": "cm-fb-07",
+   "who": "narr",
+   "en": "Brannoc looks into his cup a long time, as if the answer had sunk to the bottom.",
+   "it": "Brannoc guarda a lungo nella tazza, come se la risposta fosse finita sul fondo."
+  }
+ ]
+}

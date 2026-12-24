@@ -1,0 +1,94 @@
+{
+ "id": "oduya-1-served",
+ "cast": [
+  "oduya",
+  "wenna"
+ ],
+ "beat": "oduya-1",
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-o1s-01",
+   "who": "narr",
+   "en": "She sets her cup on the milestone’s ledge, where the carved numbers catch the firelight.",
+   "it": "Appoggia la tazza sulla mensola del miliario, dove i numeri incisi prendono la luce del fuoco."
+  },
+  {
+   "id": "cm-o1s-02",
+   "who": "oduya",
+   "en": "North Road, twelve leagues. Salt Road, nine. Mill Road, five. And this face, smooth as an egg.",
+   "it": "Strada del Nord, dodici leghe. Strada del Sale, nove. Strada del Mulino, cinque. E questa faccia, liscia come un uovo."
+  },
+  {
+   "id": "cm-o1s-03",
+   "who": "wenna",
+   "en": "Aunt Bet said it was smooth when she bought the place.",
+   "it": "La zia Bet diceva che era già liscia quando ha comprato il posto."
+  },
+  {
+   "id": "cm-o1s-04",
+   "who": "oduya",
+   "en": "It said something once. I drove the last wagons over the road it pointed to, the spring the Ninefold Bridge fell.",
+   "it": "Una volta diceva qualcosa. Ho guidato gli ultimi carri sulla strada che indicava, la primavera che cadde il Ponte dei Nove Archi.",
+   "note": "o_lastcaravan"
+  },
+  {
+   "id": "cm-o1s-05",
+   "choice": [
+    {
+     "id": "cm-o1s-c1",
+     "en": "“Tell me about that road.”",
+     "it": "«Raccontami di quella strada.»",
+     "tag": {
+      "en": "she says a little",
+      "it": "racconta un poco"
+     },
+     "set": {
+      "flag": {
+       "oduya_asked": true
+      },
+      "mood": 1
+     },
+     "goto": "asked"
+    },
+    {
+     "id": "cm-o1s-c2",
+     "en": "“More tea?”",
+     "it": "«Ancora tè?»",
+     "tag": {
+      "en": "she keeps her quiet",
+      "it": "si tiene il suo silenzio"
+     },
+     "goto": "tea"
+    }
+   ]
+  },
+  {
+   "label": "asked"
+  },
+  {
+   "id": "cm-o1s-06",
+   "who": "oduya",
+   "en": "The Low Road. Down the river to the coast towns, two days instead of four. Nobody walks it now.",
+   "it": "La Strada Bassa. Giù lungo il fiume fino ai paesi della costa, due giorni invece di quattro. Nessuno la percorre più."
+  },
+  {
+   "id": "cm-o1s-07",
+   "who": "oduya",
+   "en": "Another evening. I count before I speak.",
+   "it": "Un’altra sera. Prima conto, poi parlo."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "tea"
+  },
+  {
+   "id": "cm-o1s-08",
+   "who": "oduya",
+   "en": "Warm, if you please. The cold comes in with the carters.",
+   "it": "Calda, per favore. Il freddo entra coi carrettieri."
+  }
+ ]
+}

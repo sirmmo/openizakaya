@@ -1,0 +1,57 @@
+{
+ "id": "conv-pilgrims",
+ "cast": [
+  "pilgrim-elder",
+  "pilgrim-young"
+ ],
+ "overheard": true,
+ "pair": [
+  "pilgrim-elder",
+  "pilgrim-young"
+ ],
+ "teaser": {
+  "en": "“…lights on the drowned bridge…”",
+  "it": "«…luci sul ponte annegato…»"
+ },
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-pi-01",
+   "who": "pilgrim-young",
+   "en": "Last night, from the hill path, I saw lights on the river. Down where the old bridge is.",
+   "it": "Ieri sera, dal sentiero della collina, ho visto delle luci sul fiume. Laggiù dov’è il vecchio ponte.",
+   "note": "g_lights"
+  },
+  {
+   "id": "cm-pi-02",
+   "who": "pilgrim-elder",
+   "en": "Lanterns. Moving, not flickering. People, then, not spirits. Spirits are worse at carrying things.",
+   "it": "Lanterne. Si muovevano, non tremolavano. Persone, quindi, non spiriti. Gli spiriti portano peggio le cose."
+  },
+  {
+   "id": "cm-pi-03",
+   "who": "pilgrim-young",
+   "en": "The woman at the well said the toll-house widow is cursed. That she screams about the river at night.",
+   "it": "La donna al pozzo ha detto che la vedova del casello è maledetta. Che di notte urla del fiume.",
+   "note": "g_curse"
+  },
+  {
+   "id": "cm-pi-04",
+   "who": "pilgrim-elder",
+   "en": "Old people speak to the past at night. That isn’t a curse. That’s an appointment.",
+   "it": "I vecchi di notte parlano al passato. Non è una maledizione. È un appuntamento."
+  },
+  {
+   "id": "cm-pi-05",
+   "who": "pilgrim-young",
+   "en": "You always make things sound less frightening.",
+   "it": "Tu fai sempre sembrare le cose meno spaventose."
+  },
+  {
+   "id": "cm-pi-06",
+   "who": "pilgrim-elder",
+   "en": "Nine years of walking. Most things are.",
+   "it": "Nove anni di cammino. La maggior parte lo sono."
+  }
+ ]
+}

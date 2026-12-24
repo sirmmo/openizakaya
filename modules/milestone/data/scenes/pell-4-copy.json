@@ -1,0 +1,48 @@
+{
+ "id": "pell-4-copy",
+ "cast": [
+  "pell"
+ ],
+ "beat": "pell-4",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-p4-01",
+   "who": "narr",
+   "en": "Pell comes in out of the rain with the leather tube under his coat, dry as a secret.",
+   "it": "Pell entra dalla pioggia col tubo di cuoio sotto il cappotto, asciutto come un segreto."
+  },
+  {
+   "id": "cm-p4-02",
+   "who": "pell",
+   "en": "The charter is read at midnight in the square. It says the toll stands while no other road crosses the river.",
+   "it": "La carta si legge a mezzanotte in piazza. Dice che il pedaggio vale finché nessun’altra strada attraversa il fiume."
+  },
+  {
+   "id": "cm-p4-03",
+   "who": "pell",
+   "en": "Within a day’s ride. I copied that clause too. I copy everything.",
+   "it": "Entro un giorno di cavallo. Ho copiato anche quella clausola. Copio tutto."
+  },
+  {
+   "id": "cm-p4-04",
+   "who": "pell",
+   "en": "Here: the Low Road, the ford, the ninth arch. True to the last hook on the last “r”.",
+   "it": "Ecco: la Strada Bassa, il guado, il nono arco. Fedele fino all’ultimo gancetto dell’ultima «r».",
+   "if": "flag:pell_true"
+  },
+  {
+   "id": "cm-p4-05",
+   "who": "pell",
+   "en": "Here is the true one. The reeve has the other, and is pleased with it.",
+   "it": "Ecco quella fedele. Il podestà ha l’altra, ed è contento.",
+   "if": "!flag:pell_true"
+  },
+  {
+   "id": "cm-p4-06",
+   "who": "pell",
+   "en": "A map is worth nothing until someone walks it. I don’t walk. I’m asking who does.",
+   "it": "Una mappa non vale niente finché qualcuno non la percorre. Io non cammino. Chiedo chi lo fa."
+  }
+ ]
+}

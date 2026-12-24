@@ -1,0 +1,34 @@
+{
+ "id": "oduya-1-door",
+ "cast": [
+  "oduya"
+ ],
+ "beat": "oduya-1",
+ "budget": 5,
+ "lines": [
+  {
+   "id": "cm-o1d-01",
+   "who": "narr",
+   "en": "A tall woman in a salt-white scarf ducks under the lintel and counts the steps to the hearth under her breath.",
+   "it": "Una donna alta con una sciarpa bianca di sale si china sotto l’architrave e conta i passi fino al focolare, sottovoce."
+  },
+  {
+   "id": "cm-o1d-02",
+   "who": "oduya",
+   "en": "Seven. It was seven last year too. Good: some things stay where you leave them.",
+   "it": "Sette. Erano sette anche l’anno scorso. Bene: certe cose restano dove le lasci."
+  },
+  {
+   "id": "cm-o1d-03",
+   "who": "wenna",
+   "en": "The hearth seat’s yours, Oduya. Your back to the wall, as ever.",
+   "it": "Il posto al focolare è tuo, Oduya. Con le spalle al muro, come sempre."
+  },
+  {
+   "id": "cm-o1d-04",
+   "who": "oduya",
+   "en": "Forty years of caravans. You learn to sit where you can see the door.",
+   "it": "Quarant’anni di carovane. Impari a sederti dove vedi la porta."
+  }
+ ]
+}

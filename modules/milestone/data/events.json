@@ -1,0 +1,68 @@
+{
+ "_about": "The four evenings’ events: each opens with a scene of Wenna’s (her own small arc, the lease). What they do to the room is in season.json, eventRules. Two walk-in conversations belong to no regular.",
+ "glossary": {},
+ "events": {
+  "market": {
+   "title": {
+    "en": "The eve of the market",
+    "it": "La vigilia del mercato"
+   },
+   "summary": {
+    "en": "Carts in the square, wool and sheep; a caravan factor at the long table.",
+    "it": "Carri in piazza, lana e pecore; un agente di carovana al tavolo lungo."
+   },
+   "intro": "keeper-1"
+  },
+  "storm": {
+   "title": {
+    "en": "The storm",
+    "it": "Il temporale"
+   },
+   "summary": {
+    "en": "The road patrol and a courier shelter from the storm; people stay late.",
+    "it": "La pattuglia e un corriere si riparano dal temporale; la gente resta fino a tardi."
+   },
+   "intro": "keeper-2"
+  },
+  "fair": {
+   "title": {
+    "en": "The Lantern Fair",
+    "it": "La Fiera delle Lanterne"
+   },
+   "summary": {
+    "en": "Lanterns in the yard; pilgrims and a minstrel; every regular comes.",
+    "it": "Lanterne in cortile; pellegrini e un menestrello; vengono tutti i clienti fissi."
+   },
+   "intro": "keeper-3"
+  },
+  "charter": {
+   "title": {
+    "en": "Charter Night",
+    "it": "La Notte della Carta"
+   },
+   "summary": {
+    "en": "The charter is read at midnight. The toll-house’s men are about.",
+    "it": "A mezzanotte si legge la carta. Gli uomini del casello sono in giro."
+   },
+   "intro": "keeper-4"
+  }
+ },
+ "conversations": [
+  {
+   "id": "conv-wardens",
+   "weeks": [
+    2,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-pilgrims",
+   "weeks": [
+    3,
+    3
+   ],
+   "needs": []
+  }
+ ]
+}

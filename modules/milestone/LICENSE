@@ -1,0 +1,10 @@
+The Crooked Milestone (an OpenIzakaya module: module.json, index.html, README.md, CREDITS.md and everything
+in data/) is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt it, for any purpose, as long as you give credit: "The Crooked Milestone, by Marco
+Montanari, CC BY 4.0", with a link to https://github.com/sirmmo/openizakaya, and say if you changed it.
+
+Everything in it is made up: the inn, its town, its people, its rumours. Its optional rules hints use
+material from the System Reference Document 5.2.1, also CC BY 4.0: see CREDITS.md for the attribution.
+The OpenIzakaya engine that plays it is GPL-3.0-or-later (the repository's LICENSE).

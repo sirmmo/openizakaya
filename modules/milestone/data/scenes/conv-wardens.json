@@ -1,0 +1,63 @@
+{
+ "id": "conv-wardens",
+ "cast": [
+  "warden-sergeant",
+  "warden-recruit"
+ ],
+ "overheard": true,
+ "pair": [
+  "warden-sergeant",
+  "warden-recruit"
+ ],
+ "teaser": {
+  "en": "“…turn them back, for the beast…”",
+  "it": "«…rimandarli indietro, per la bestia…»"
+ },
+ "budget": 8,
+ "lines": [
+  {
+   "id": "cm-wa-01",
+   "who": "warden-recruit",
+   "en": "Sergeant, why do we turn folk back at the Low Road gate? It’s a road.",
+   "it": "Sergente, perché rimandiamo indietro la gente alla porta della Strada Bassa? È una strada."
+  },
+  {
+   "id": "cm-wa-02",
+   "who": "warden-sergeant",
+   "en": "Orders. For the beast in the drowned bridge. For their own good.",
+   "it": "Ordini. Per la bestia nel ponte annegato. Per il loro bene.",
+   "note": "w_orders"
+  },
+  {
+   "id": "cm-wa-03",
+   "who": "warden-recruit",
+   "en": "Have you seen it? The beast?",
+   "it": "L’hai vista? La bestia?"
+  },
+  {
+   "id": "cm-wa-04",
+   "who": "warden-sergeant",
+   "en": "I’ve seen the orders. Signed at the reeve’s office, sealed at the toll-house. That’s enough beast for me.",
+   "it": "Ho visto gli ordini. Firmati all’ufficio del podestà, sigillati al casello. Per me è bestia abbastanza."
+  },
+  {
+   "id": "cm-wa-05",
+   "who": "warden-recruit",
+   "en": "The reeve and the toll-house. Do they always…",
+   "it": "Il podestà e il casello. Sempre insieme…"
+  },
+  {
+   "id": "cm-wa-06",
+   "who": "warden-sergeant",
+   "en": "The reeve dines at the toll-house every week. Eat your stew, and don’t ask that question in a uniform.",
+   "it": "Il podestà cena al casello ogni settimana. Mangia lo stufato, e non fare quella domanda in divisa.",
+   "note": "w_reeve_dines"
+  },
+  {
+   "id": "cm-wa-07",
+   "who": "narr",
+   "en": "The young warden eats his stew, and asks nothing else, very loudly.",
+   "it": "La guardia giovane mangia lo stufato, e non chiede nient’altro, a voce altissima."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "sefa-3-cups",
+ "cast": [
+  "sefa",
+  "wenna"
+ ],
+ "beat": "sefa-3",
+ "budget": 6,
+ "lines": [
+  {
+   "id": "cm-s3-01",
+   "who": "narr",
+   "en": "A cup of hearth tea set down for the empty seat, smoke-dark, before she asks for it.",
+   "it": "Una tazza di tè del focolare posata per il posto vuoto, scura di fumo, prima che lei la chieda."
+  },
+  {
+   "id": "cm-s3-02",
+   "who": "sefa",
+   "en": "Smoked. Like at the ford station. How did you…",
+   "it": "Affumicato. Come alla stazione del guado. Come hai fatto…"
+  },
+  {
+   "id": "cm-s3-03",
+   "who": "sefa",
+   "en": "He’s not dead. I would know. He’s somewhere he can’t leave, and he’s too stubborn to be quiet about it.",
+   "it": "Non è morto. Lo saprei. È da qualche parte da cui non può andarsene, ed è troppo testardo per stare zitto."
+  },
+  {
+   "id": "cm-s3-04",
+   "who": "sefa",
+   "en": "His last page said “reed-cutters by the ninth arch, good people, smoked tea”. I thought it was a list of supplies.",
+   "it": "La sua ultima pagina diceva «tagliatori di canne vicino al nono arco, brava gente, tè affumicato». Pensavo fosse una lista di provviste.",
+   "note": "s_hut"
+  },
+  {
+   "id": "cm-s3-05",
+   "who": "narr",
+   "en": "She wraps both hands around the second cup, the one that was never hers, and drinks it.",
+   "it": "Stringe con tutte e due le mani la seconda tazza, quella che non è mai stata sua, e la beve."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_about": "What the keeper can buy between evenings (the web host only).",
+ "upgrades": [
+  { "id": "third_tap", "price": 600, "effects": { "slots": { "cask": 1 } }, "name": { "en": "A third tap", "it": "Una terza spina" }, "effect": { "en": "three drinks at once from the casks", "it": "tre bevande insieme dalle botti" } },
+  { "id": "yard_lamp", "price": 400, "effects": { "walkins": 1 }, "name": { "en": "A lamp over the yard gate", "it": "Una lanterna sul cancello del cortile" }, "effect": { "en": "travellers see the inn from the crossroads", "it": "i viaggiatori vedono la locanda dal crocevia" } }
+ ]
+}

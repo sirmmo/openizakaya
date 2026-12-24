@@ -1,0 +1,29 @@
+{
+ "id": "pell-1-door",
+ "cast": [
+  "pell"
+ ],
+ "beat": "pell-1",
+ "budget": 4,
+ "lines": [
+  {
+   "id": "cm-p1d-01",
+   "who": "narr",
+   "en": "A thin man with ink to the second knuckle edges in sideways, a leather tube held to his chest like a sleeping cat.",
+   "it": "Un uomo magro con l’inchiostro fino alla seconda nocca entra di sbieco, un tubo di cuoio stretto al petto come un gatto addormentato."
+  },
+  {
+   "id": "cm-p1d-02",
+   "who": "pell",
+   "en": "The counter, please, under the lamp. The end seat. My eyes are worth more than my back.",
+   "it": "Il banco, per favore, sotto la lanterna. L’ultimo posto. I miei occhi valgono più della mia schiena."
+  },
+  {
+   "id": "cm-p1d-03",
+   "who": "pell",
+   "en": "I’m copying the roads survey for the reeve’s office. From the surveyor’s own sheets, if you please.",
+   "it": "Sto copiando il rilievo delle strade per l’ufficio del podestà. Dai fogli del rilevatore in persona, prego.",
+   "note": "p_survey"
+  }
+ ]
+}

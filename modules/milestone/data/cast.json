@@ -1,0 +1,125 @@
+{
+ "_about": "The Crooked Milestone's people who are not regulars: Wenna Tarrow, who keeps the inn (the host; at a tabletop, a character the game master plays); Kit and Joss, who work it; the narrator; and the walk-ins. Some walk-ins come only on an event's evening (only), and two pairs come together (data/gm.json, groups).",
+ "topics": ["roads", "trade", "weather", "music", "faith", "law", "herbs", "maps", "family"],
+ "clashes": [ { "a": "loud", "b": "quiet", "why": { "en": "one wants the room, the other wants a corner of it", "it": "uno vuole tutta la sala, l’altro un angolo" } } ],
+ "people": {
+  "wenna": { "kind": "host", "standin": { "skin": "#c98e62", "hair": "#3a2a1c", "coat": "#5a3a2a", "band": "#d9b44a" },
+   "name": { "en": "Wenna", "it": "Wenna" }, "full": { "en": "Wenna Tarrow", "it": "Wenna Tarrow" },
+   "role": { "en": "who keeps the Crooked Milestone", "it": "che manda avanti il Miliario Storto" } },
+  "kit": { "kind": "voice", "name": { "en": "Kit", "it": "Kit" }, "full": { "en": "Kit Ashby", "it": "Kit Ashby" },
+   "role": { "en": "fourteen, runs the plates and every errand", "it": "quattordici anni, porta i piatti e fa ogni commissione" } },
+  "joss": { "kind": "voice", "name": { "en": "Joss", "it": "Joss" }, "full": { "en": "Joss Merrow", "it": "Joss Merrow" },
+   "role": { "en": "cook and cellarman, says little", "it": "cuoco e cantiniere, parla poco" } },
+  "narr": { "kind": "voice", "name": { "en": "", "it": "" } },
+
+  "factor": { "kind": "walkin", "standin": { "skin": "#e0b48a", "hair": "#6a4a2a", "coat": "#2c4d6a", "band": "#e9b45a" },
+   "name": { "en": "Caravan factor", "it": "Agente di carovana" }, "ref": { "en": "the caravan factor", "it": "l’agente di carovana" },
+   "role": { "en": "keeps the accounts of a wool caravan, in town for the market", "it": "tiene i conti di una carovana della lana, in città per il mercato" },
+   "topics": ["trade", "roads", "law"], "traits": ["loud"], "patience": 3, "orders": [["ale", "pie"]],
+   "prefers": { "drinks": ["ale", "cider", "must"], "tags": ["hearty"] }, "likes": { "items": ["pie"], "tags": ["hearty"] }, "dislikes": { "tags": [] },
+   "barks": {
+    "arrive": [ { "id": "cm-fa-arr1", "en": "A seat with a table under it, if you please. I have sums to do.", "it": "Un posto con un tavolo sotto, per favore. Ho dei conti da fare." } ],
+    "order": [ { "id": "cm-fa-ord1", "en": "Ale, and whatever is hot and has meat in it.", "it": "Birra, e qualcosa di caldo con dentro della carne." } ],
+    "good": [ { "id": "cm-fa-good1", "en": "Now that is worth the toll.", "it": "Questo sì che vale il pedaggio." } ],
+    "ok": [ { "id": "cm-fa-ok1", "en": "It will do.", "it": "Va bene così." } ],
+    "leave": [ { "id": "cm-fa-leave1", "en": "Market at dawn. Good night to the house.", "it": "Mercato all’alba. Buonanotte alla casa." } ]
+   } },
+  "courier": { "kind": "walkin", "only": ["storm"], "standin": { "skin": "#8a5a3a", "hair": "#1c1410", "coat": "#6a2a2a", "band": "#c4432f" },
+   "name": { "en": "Courier", "it": "Corriere" }, "ref": { "en": "the courier", "it": "il corriere" },
+   "role": { "en": "a relay rider with a satchel of letters, caught by the storm", "it": "un corriere a staffetta con una borsa di lettere, sorpreso dal temporale" },
+   "topics": ["roads", "weather", "family"], "traits": ["hurry"], "patience": 2, "orders": [["hearthtea", "stew"]],
+   "prefers": { "drinks": ["hearthtea", "must"], "tags": ["warming"] }, "likes": { "items": ["stew"], "tags": ["warming"] }, "dislikes": { "tags": ["sweet"] },
+   "barks": {
+    "arrive": [ { "id": "cm-co-arr1", "en": "Is the stable dry? The horse first, then me.", "it": "La stalla è asciutta? Prima il cavallo, poi io." } ],
+    "order": [ { "id": "cm-co-ord1", "en": "Tea, black as you have it, and the stew.", "it": "Tè, nero come lo avete, e lo stufato." } ],
+    "good": [ { "id": "cm-co-good1", "en": "That gets the rain out of my bones.", "it": "Questo mi toglie la pioggia dalle ossa." } ],
+    "ok": [ { "id": "cm-co-ok1", "en": "Hot enough. Thank you.", "it": "Caldo abbastanza. Grazie." } ],
+    "leave": [ { "id": "cm-co-leave1", "en": "If the river holds, I ride at first light.", "it": "Se il fiume tiene, riparto alla prima luce." } ]
+   } },
+  "minstrel": { "kind": "walkin", "only": ["fair"], "standin": { "skin": "#f0c8a4", "hair": "#c0642c", "coat": "#6a4a8a", "band": "#e8e0d0" },
+   "name": { "en": "Minstrel", "it": "Menestrello" }, "ref": { "en": "the minstrel", "it": "il menestrello" },
+   "role": { "en": "collects old songs from every town on the river", "it": "raccoglie vecchie canzoni da ogni paese sul fiume" },
+   "topics": ["music", "roads", "family"], "traits": [], "patience": 4, "orders": [["cider", "oatcakes"]],
+   "prefers": { "drinks": ["cider", "must", "infusion"], "tags": ["sweet"] }, "likes": { "items": ["oatcakes"], "tags": ["sweet"] }, "dislikes": { "tags": ["hearty"] },
+   "barks": {
+    "arrive": [ { "id": "cm-mi-arr1", "en": "Fair night, and an inn with a stone in it. I had to come.", "it": "Sera di fiera, e una locanda con una pietra dentro. Dovevo venire." } ],
+    "order": [ { "id": "cm-mi-ord1", "en": "Cider, cool, and something sweet to sing on.", "it": "Sidro, fresco, e qualcosa di dolce per cantarci sopra." } ],
+    "good": [ { "id": "cm-mi-good1", "en": "That is a verse in itself.", "it": "Questa è già una strofa." } ],
+    "ok": [ { "id": "cm-mi-ok1", "en": "Kind of you.", "it": "Gentile." } ],
+    "leave": [ { "id": "cm-mi-leave1", "en": "If you hear an old song in the yard, it’s only me.", "it": "Se sentite una vecchia canzone in cortile, sono solo io." } ]
+   } },
+  "pilgrim-elder": { "kind": "walkin", "only": ["fair"], "standin": { "skin": "#b07a50", "hair": "#d9d0c0", "coat": "#8a7a5a", "band": "#e8e0d0" },
+   "name": { "en": "Elder pilgrim", "it": "Pellegrino anziano" }, "ref": { "en": "the elder pilgrim", "it": "il pellegrino anziano" },
+   "role": { "en": "walking to the spring at the river’s head, for the ninth year", "it": "in cammino verso la sorgente del fiume, per il nono anno" },
+   "topics": ["faith", "roads", "weather"], "traits": ["quiet"], "patience": 4, "orders": [["infusion", "bread"]],
+   "prefers": { "drinks": ["infusion", "hearthtea", "must"], "tags": ["light"] }, "likes": { "items": ["bread"], "tags": ["light"] }, "dislikes": { "tags": ["hearty"] },
+   "barks": {
+    "arrive": [ { "id": "cm-pe-arr1", "en": "Two of us, and a quiet place to sit.", "it": "Siamo in due, e cerchiamo un posto tranquillo." } ],
+    "order": [ { "id": "cm-pe-ord1", "en": "Something green and hot, and bread. We fast tomorrow.", "it": "Qualcosa di verde e caldo, e del pane. Domani digiuniamo." } ],
+    "good": [ { "id": "cm-pe-good1", "en": "Plain and good. Blessings on the kettle.", "it": "Semplice e buono. Benedetto il bollitore." } ],
+    "ok": [ { "id": "cm-pe-ok1", "en": "Thank you, friend.", "it": "Grazie, amica." } ],
+    "leave": [ { "id": "cm-pe-leave1", "en": "We walk before the sun. Peace on this house.", "it": "Partiamo prima del sole. Pace a questa casa." } ]
+   } },
+  "pilgrim-young": { "kind": "walkin", "only": ["fair"], "standin": { "skin": "#d9a57a", "hair": "#2b2230", "coat": "#8a7a5a", "band": "#9fae5a" },
+   "name": { "en": "Young pilgrim", "it": "Pellegrina giovane" }, "ref": { "en": "the young pilgrim", "it": "la pellegrina giovane" },
+   "role": { "en": "on her first pilgrimage, with blisters", "it": "al suo primo pellegrinaggio, con le vesciche" },
+   "topics": ["faith", "family", "music"], "traits": [], "patience": 3, "orders": [["must", "oatcakes"]],
+   "prefers": { "drinks": ["must", "infusion"], "tags": ["sweet"] }, "likes": { "items": ["oatcakes"], "tags": ["sweet"] }, "dislikes": { "tags": [] },
+   "barks": {
+    "arrive": [ { "id": "cm-py-arr1", "en": "Is that the stone? The one that leans?", "it": "È quella la pietra? Quella che pende?" } ],
+    "order": [ { "id": "cm-py-ord1", "en": "Warm apple, please. And something sweet, before the fast.", "it": "Mela calda, per favore. E qualcosa di dolce, prima del digiuno." } ],
+    "good": [ { "id": "cm-py-good1", "en": "Oh, that’s good. Don’t tell him I said so.", "it": "Oh, che buono. Non ditegli che l’ho detto." } ],
+    "ok": [ { "id": "cm-py-ok1", "en": "Thank you.", "it": "Grazie." } ],
+    "leave": [ { "id": "cm-py-leave1", "en": "Good night. I’ll dream of not walking.", "it": "Buonanotte. Sognerò di non camminare." } ]
+   } },
+  "warden-sergeant": { "kind": "walkin", "only": ["storm", "charter"], "standin": { "skin": "#6a4a3a", "hair": "#1c1410", "coat": "#3a4a3a", "band": "#c4432f" },
+   "name": { "en": "Road warden", "it": "Guardia della strada" }, "ref": { "en": "the road warden", "it": "la guardia della strada" },
+   "role": { "en": "a sergeant of the road patrol, twenty years on the Toll Road", "it": "una sergente della pattuglia, vent’anni sulla Strada del Pedaggio" },
+   "topics": ["law", "roads", "weather"], "traits": ["loud"], "patience": 3, "orders": [["ale", "stew"]],
+   "prefers": { "drinks": ["ale", "hearthtea"], "tags": ["hearty"] }, "likes": { "items": ["stew"], "tags": ["hearty"] }, "dislikes": { "tags": ["sweet"] },
+   "barks": {
+    "arrive": [ { "id": "cm-ws-arr1", "en": "Two of the patrol. We’ll take the long table, if it’s free.", "it": "Due della pattuglia. Prendiamo il tavolo lungo, se è libero." } ],
+    "order": [ { "id": "cm-ws-ord1", "en": "Ale for me, tea for the boy, stew for both.", "it": "Birra per me, tè per il ragazzo, stufato per tutti e due." } ],
+    "good": [ { "id": "cm-ws-good1", "en": "Better than the barracks. Don’t tell the barracks.", "it": "Meglio della caserma. Non ditelo alla caserma." } ],
+    "ok": [ { "id": "cm-ws-ok1", "en": "Fair.", "it": "Giusto." } ],
+    "leave": [ { "id": "cm-ws-leave1", "en": "Back on the road. Keep your doors barred tonight.", "it": "Di nuovo in strada. Stanotte sbarrate le porte." } ]
+   } },
+  "warden-recruit": { "kind": "walkin", "only": ["storm", "charter"], "standin": { "skin": "#e9c29b", "hair": "#c9a03a", "coat": "#3a4a3a", "band": "#c4432f" },
+   "name": { "en": "Young warden", "it": "Guardia giovane" }, "ref": { "en": "the young warden", "it": "la guardia giovane" },
+   "role": { "en": "three months in the patrol, asks too many questions", "it": "da tre mesi nella pattuglia, fa troppe domande" },
+   "topics": ["law", "roads", "family"], "traits": [], "patience": 3, "orders": [["hearthtea", "stew"]],
+   "prefers": { "drinks": ["hearthtea", "must"], "tags": ["hearty"] }, "likes": { "items": ["stew"], "tags": ["hearty"] }, "dislikes": { "tags": [] },
+   "barks": {
+    "arrive": [ { "id": "cm-wr-arr1", "en": "Evening. Is it true the stone moves?", "it": "Buonasera. È vero che la pietra si muove?" } ],
+    "order": [ { "id": "cm-wr-ord1", "en": "Tea, please. I’m on duty, she says.", "it": "Tè, per favore. Sono in servizio, dice lei." } ],
+    "good": [ { "id": "cm-wr-good1", "en": "My mother’s stew isn’t this good. Don’t tell her.", "it": "Lo stufato di mia madre non è così buono. Non diteglielo." } ],
+    "ok": [ { "id": "cm-wr-ok1", "en": "Thanks.", "it": "Grazie." } ],
+    "leave": [ { "id": "cm-wr-leave1", "en": "Good night. I’ll be the one on the bridge, freezing.", "it": "Buonanotte. Sarò quello sul ponte, a gelare." } ]
+   } },
+  "drover": { "kind": "walkin", "smokes": true, "standin": { "skin": "#a8744a", "hair": "#5a3a24", "coat": "#6a5a3a", "band": "#9fae5a" },
+   "name": { "en": "Drover", "it": "Mandriana" }, "ref": { "en": "the drover", "it": "la mandriana" },
+   "role": { "en": "brought forty sheep down the North Road for the market", "it": "ha portato quaranta pecore giù per la Strada del Nord per il mercato" },
+   "topics": ["roads", "weather", "trade"], "traits": [], "patience": 3, "orders": [["ale", "stew"], ["must", "bread"]],
+   "prefers": { "drinks": ["ale", "must", "smallbeer"], "tags": ["hearty"] }, "likes": { "items": ["stew"], "tags": ["hearty"] }, "dislikes": { "tags": [] },
+   "barks": {
+    "arrive": [ { "id": "cm-dr-arr1", "en": "Sheep are penned. Now feed the shepherd.", "it": "Le pecore sono nel recinto. Ora sfamate la pastora." } ],
+    "order": [ { "id": "cm-dr-ord1", "en": "Whatever’s in the big pot, and something to wash it down.", "it": "Quello che c’è nella pentola grande, e qualcosa per mandarlo giù." } ],
+    "good": [ { "id": "cm-dr-good1", "en": "That’s a stew that’s walked a long way.", "it": "Questo è uno stufato che ha fatto tanta strada." } ],
+    "ok": [ { "id": "cm-dr-ok1", "en": "Fills the hole.", "it": "Riempie il buco." } ],
+    "smoke": [ { "id": "cm-dr-smoke1", "en": "A pipe in the yard, by the trough. Back soon.", "it": "Una pipa in cortile, vicino all’abbeveratoio. Torno subito." } ],
+    "leave": [ { "id": "cm-dr-leave1", "en": "Up before the sheep. Good night.", "it": "In piedi prima delle pecore. Buonanotte." } ]
+   } },
+  "tinker": { "kind": "walkin", "standin": { "skin": "#d9a57a", "hair": "#7a4a28", "coat": "#4a3a5a", "band": "#e9b45a" },
+   "name": { "en": "Tinker", "it": "Stagnino" }, "ref": { "en": "the tinker", "it": "lo stagnino" },
+   "role": { "en": "mends pots and buckles, and knows every inn on three roads", "it": "ripara pentole e fibbie, e conosce ogni locanda su tre strade" },
+   "topics": ["trade", "roads", "family"], "traits": ["loud"], "patience": 4, "orders": [["cider", "loaf"]],
+   "prefers": { "drinks": ["cider", "ale", "must"], "tags": ["savoury"] }, "likes": { "items": ["loaf"], "tags": ["savoury"] }, "dislikes": { "tags": [] },
+   "barks": {
+    "arrive": [ { "id": "cm-ti-arr1", "en": "Wenna! Still leaning, your stone? Still standing, you?", "it": "Wenna! Pende ancora, la tua pietra? E tu, stai ancora in piedi?" } ],
+    "order": [ { "id": "cm-ti-ord1", "en": "The loaf. I walk two roads out of my way for that loaf.", "it": "La pagnotta. Faccio due strade in più per quella pagnotta." } ],
+    "good": [ { "id": "cm-ti-good1", "en": "Worth every mile.", "it": "Vale ogni miglio." } ],
+    "ok": [ { "id": "cm-ti-ok1", "en": "Not bad, not bad.", "it": "Niente male, niente male." } ],
+    "leave": [ { "id": "cm-ti-leave1", "en": "If anything of yours breaks, I’m in the hayloft till the fair’s over.", "it": "Se ti si rompe qualcosa, sono nel fienile fino alla fine della fiera." } ]
+   } }
+ }
+}

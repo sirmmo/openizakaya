@@ -1,0 +1,94 @@
+{
+ "_about": "The Crooked Milestone: an inn built around an old milestone at a crossroads, in a market town of any fantasy world. Twenty seats in seven places (the hearth bench, the long table, the counter, two booths, the gallery, the yard); ale, cider and mead from the cask or the cellar, and apple must, teas and infusions beside them; five regulars whose stories meet in one thing nobody in town says aloud. Four evenings. Written to be run at a tabletop by a game master (or an AI) with the GM runner (hosts/gm/, docs/GM.md), each player character a listener; it also plays in the web host, with the keeper as the player. data/gm.json is the game master's layer: what is true, the hooks, the levers, the optional rules hints.",
+ "format": "openizakaya/1",
+ "id": "crooked-milestone",
+ "title": { "en": "The Crooked Milestone", "it": "Il Miliario Storto" },
+ "venueName": { "en": "the Crooked Milestone", "it": "il Miliario Storto" },
+ "sign": "Inn",
+ "version": "1",
+ "languages": ["en", "it"],
+ "storage": "milestone",
+ "people": { "host": "wenna", "narrator": "narr" },
+ "money": { "symbol": "cp ", "decimals": 0, "locales": { "en": "en-GB", "it": "it-IT" }, "start": 4000, "overdraft": -1500 },
+ "time": { "from": "17:30" },
+ "venue": {
+  "seats": 20,
+  "_seats": "1–3 the hearth bench · 4–9 the long table (4 5 6 on one side, 7 8 9 facing them) · 10–12 the counter · 13–14 the Nook (a booth, its back against the counter's end) · 15–16 the Snug (a booth by the yard door) · 17–18 the gallery above the long table · 19–20 the yard (the mounting block, the trough). data/gm.json names them and says who can overhear whom from where.",
+  "neighbours": [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [7, 8], [8, 9], [4, 7], [5, 8], [6, 9], [10, 11], [11, 12], [13, 14], [15, 16], [17, 18], [19, 20]],
+  "quiet": [13, 14, 15, 16],
+  "draughty": [16, 19, 20]
+ },
+ "listeners": 1,
+ "attention": 3,
+ "timing": { "overheardAfter": 5, "overheardFor": 30, "listenCost": 6 },
+ "service": {
+  "default": "cask",
+  "guess": "cask",
+  "fallbackDrink": "ale",
+  "partnerDrink": "infusion",
+  "walkinDrinks": ["ale", "must", "hearthtea", "cider"]
+ },
+ "pantry": { "fallback": "bread", "firstWeek": ["stew", "bread", "pie", "loaf"] },
+ "closing": { "item": "oatcakes" },
+ "respect": { "careAfter": 2, "careDrink": "infusion", "smokingOutside": true, "drunkennessRewarded": false, "alcoholFreeEqual": true },
+ "stages": [
+  { "id": "stranger" },
+  { "id": "familiar", "visits": 1 },
+  { "id": "regular", "visits": 2 },
+  { "id": "board", "keepsake": true },
+  { "id": "friend", "keepsake": true, "afterBeat": 4 }
+ ],
+ "keepsake": { "afterBeat": 3, "shelf": 6 },
+ "tutorial": { "joinsFrom": 1, "returning": [] },
+ "scheduler": { "start": 6, "maxBeats": 5, "regularChance": 0.5, "walkins": { "base": 3, "min": 2, "max": 7, "crowd": 4, "repeat": 0.9 } },
+ "outcomes": { "drift": { "from": 2, "to": 3, "min": 1 }, "resolvedStages": ["board", "friend"], "settle": "end" },
+ "calendar": { "offNightsThisWeek": 0, "offNightsPerWeek": 0 },
+ "market": {
+  "steps": [6, 10, 16],
+  "peak": 0.8,
+  "perStation": 3,
+  "board": 5,
+  "stalls": [ { "id": "baker", "items": ["bread", "loaf", "pie", "oatcakes"] } ],
+  "stallDefault": "market"
+ },
+ "ending": {
+  "scenes": ["finale"],
+  "choiceFlag": null,
+  "lease": null,
+  "keepsakeColours": { "hearthtea": "#7a5a3a", "cider": "#c9a03a", "must": "#b5652a", "infusion": "#7f9a5a", "mead": "#d9a640", "ale": "#9a6a2a" }
+ },
+ "room": {
+  "_about": "For a room another engine runs (hosts/layer.js, hosts/gm/): every kind of guest is the person of that id.",
+  "people": { "oduya": "oduya", "pell": "pell", "ama": "ama", "brannoc": "brannoc", "sefa": "sefa" },
+  "walkins": {
+   "factor": ["factor"], "courier": ["courier"], "minstrel": ["minstrel"], "pilgrim-elder": ["pilgrim-elder"], "pilgrim-young": ["pilgrim-young"],
+   "warden-sergeant": ["warden-sergeant"], "warden-recruit": ["warden-recruit"], "drover": ["drover"], "tinker": ["tinker"]
+  },
+  "week": 1,
+  "arrive": [10, 240],
+  "meet": 4,
+  "cold": []
+ },
+ "web": {
+  "hook": "__milestone",
+  "scene": {
+   "_about": "Twenty-eight columns: the door at 0–1, the hearth bench (1–3), the long table (4–9), the counter (10–12), the Nook (13–14), the Snug (15–16), the gallery (17–18) and the yard (19–20), drawn in one row with the engine's stand-ins.",
+   "cols": 28,
+   "seats": [
+    { "x": 64, "y": 58 }, { "x": 96, "y": 58 }, { "x": 128, "y": 58 },
+    { "x": 192, "y": 58 }, { "x": 224, "y": 58 }, { "x": 256, "y": 58 }, { "x": 288, "y": 58 }, { "x": 320, "y": 58 }, { "x": 352, "y": 58 },
+    { "x": 416, "y": 58 }, { "x": 448, "y": 58 }, { "x": 480, "y": 58 },
+    { "x": 544, "y": 58 }, { "x": 576, "y": 58 },
+    { "x": 640, "y": 58 }, { "x": 672, "y": 58 },
+    { "x": 736, "y": 58 }, { "x": 768, "y": 58 },
+    { "x": 832, "y": 58 }, { "x": 864, "y": 58 }
+   ],
+   "tables": [ { "c": 2, "w": 3 }, { "c": 6, "w": 6 }, { "c": 13, "w": 3 }, { "c": 17, "w": 2 }, { "c": 20, "w": 2 }, { "c": 23, "w": 2 }, { "c": 26, "w": 2 } ],
+   "stools": "Chair",
+   "stations": { "cask": 12, "kitchen": 14, "kettle": 16, "counter": 13 },
+   "looks": { "cask": "tap", "kitchen": "pot", "kettle": "pot" },
+   "lights": { "from": 2, "to": 26 },
+   "plates": { "stew": "#7a4a2a", "bread": "#e3c98f", "pie": "#c98a40", "loaf": "#d9a55a", "oatcakes": "#e9c87a" }
+  }
+ }
+}

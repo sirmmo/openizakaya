@@ -1,0 +1,68 @@
+{
+ "id": "conv-pell-sefa",
+ "cast": [
+  "pell",
+  "sefa"
+ ],
+ "overheard": true,
+ "pair": [
+  "pell",
+  "sefa"
+ ],
+ "teaser": {
+  "en": "“…that’s my brother’s hand…”",
+  "it": "«…questa è la scrittura di mio fratello…»"
+ },
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-ps-01",
+   "who": "pell",
+   "en": "Forgive me. You’re looking at my sheet as if you could read it upside down.",
+   "it": "Mi scusi. Guarda il mio foglio come se sapesse leggerlo al contrario."
+  },
+  {
+   "id": "cm-ps-02",
+   "who": "sefa",
+   "en": "I can. That little hook on every “r”. That’s my brother’s hand. Teodor Ilun.",
+   "it": "Lo so leggere. Quel gancetto su ogni «r». È la scrittura di mio fratello. Teodor Ilun."
+  },
+  {
+   "id": "cm-ps-03",
+   "who": "pell",
+   "en": "The surveyor? The coast towns sent him. The reeve’s office only has his sheets, not him.",
+   "it": "Il rilevatore? Lo mandavano i paesi della costa. L’ufficio del podestà ha i suoi fogli, non lui."
+  },
+  {
+   "id": "cm-ps-04",
+   "who": "sefa",
+   "en": "He sent them ahead by the relay. Then he went down the river road to finish it. He hasn’t come back.",
+   "it": "Li ha mandati avanti con la staffetta. Poi è sceso per la strada del fiume a finire. Non è tornato.",
+   "note": "s_brother"
+  },
+  {
+   "id": "cm-ps-05",
+   "who": "pell",
+   "en": "His notes stop at a ford. The last page is a drawing of an arch, and nine strokes beside it.",
+   "it": "I suoi appunti si fermano a un guado. L’ultima pagina è il disegno di un arco, e nove trattini accanto."
+  },
+  {
+   "id": "cm-ps-06",
+   "who": "sefa",
+   "en": "Nine. He always counted things he was afraid to forget.",
+   "it": "Nove. Contava sempre le cose che aveva paura di dimenticare."
+  },
+  {
+   "id": "cm-ps-07",
+   "who": "pell",
+   "en": "May I copy that page true, for you? Not for the reeve. For you.",
+   "it": "Posso copiarle quella pagina fedele? Non per il podestà. Per lei."
+  },
+  {
+   "id": "cm-ps-08",
+   "who": "sefa",
+   "en": "Yes. And leave his “r”s as he made them.",
+   "it": "Sì. E lasci le sue «r» come le faceva lui."
+  }
+ ]
+}

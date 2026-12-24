@@ -1,0 +1,57 @@
+{
+ "id": "conv-courier-sefa",
+ "cast": [
+  "courier",
+  "sefa"
+ ],
+ "overheard": true,
+ "pair": [
+  "courier",
+  "sefa"
+ ],
+ "teaser": {
+  "en": "“…went down, never came back up…”",
+  "it": "«…è sceso, e non è più risalito…»"
+ },
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-cs-01",
+   "who": "sefa",
+   "en": "You ride the relay. Do you stop at the station by the ford, on the Low Road?",
+   "it": "Tu fai la staffetta. Ti fermi alla stazione vicino al guado, sulla Strada Bassa?"
+  },
+  {
+   "id": "cm-cs-02",
+   "who": "courier",
+   "en": "The old ford station? Once a month, for the reeve’s letters. Nothing else goes that way.",
+   "it": "La vecchia stazione del guado? Una volta al mese, per le lettere del podestà. Nient’altro passa di lì."
+  },
+  {
+   "id": "cm-cs-03",
+   "who": "sefa",
+   "en": "A surveyor. Tall, a hook on every “r”, four weeks ago.",
+   "it": "Un rilevatore. Alto, un gancetto su ogni «r», quattro settimane fa."
+  },
+  {
+   "id": "cm-cs-04",
+   "who": "courier",
+   "en": "Him. The station-keeper made him smoked tea, he said it was the best on the river. He went down. Never came back up.",
+   "it": "Lui. Il guardiano della stazione gli fece il tè affumicato, disse che era il migliore del fiume. È sceso. Non è più risalito.",
+   "note": "c_ford_station"
+  },
+  {
+   "id": "cm-cs-05",
+   "who": "courier",
+   "en": "There’s talk of a beast in the drowned bridge. Took a pedlar last spring, they say. I don’t stop long.",
+   "it": "Si parla di una bestia nel ponte annegato. Si è presa un ambulante la primavera scorsa, dicono. Io non mi fermo molto.",
+   "note": "c_beast"
+  },
+  {
+   "id": "cm-cs-06",
+   "who": "sefa",
+   "en": "He would have stopped. He would have measured it.",
+   "it": "Lui si sarebbe fermato. L’avrebbe misurata."
+  }
+ ]
+}

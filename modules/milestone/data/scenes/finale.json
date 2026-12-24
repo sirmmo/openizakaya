@@ -1,0 +1,21 @@
+{
+ "id": "finale",
+ "cast": [
+  "wenna"
+ ],
+ "budget": 3,
+ "lines": [
+  {
+   "id": "cm-fi-01",
+   "who": "narr",
+   "en": "Autumn turns. The carters still stop at the crossroads, and the stone still leans toward the fire.",
+   "it": "L’autunno gira. I carrettieri si fermano ancora al crocevia, e la pietra pende ancora verso il fuoco."
+  },
+  {
+   "id": "cm-fi-02",
+   "who": "wenna",
+   "en": "Four evenings. Whatever went down the Low Road, the hook board will say who came back.",
+   "it": "Quattro sere. Qualunque cosa sia scesa per la Strada Bassa, la bacheca dei ganci dirà chi è tornato."
+  }
+ ]
+}

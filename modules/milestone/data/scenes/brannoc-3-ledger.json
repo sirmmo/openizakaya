@@ -1,0 +1,87 @@
+{
+ "id": "brannoc-3-ledger",
+ "cast": [
+  "brannoc"
+ ],
+ "beat": "brannoc-3",
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-b3-01",
+   "who": "narr",
+   "en": "Brannoc hears the old ferry song through to the end, and his big hands go still on the table.",
+   "it": "Brannoc ascolta la vecchia canzone del traghetto fino in fondo, e le sue grandi mani si fermano sul tavolo."
+  },
+  {
+   "id": "cm-b3-02",
+   "who": "brannoc",
+   "en": "“One for the hand that was paid.” Ferrymen sang that. Before the toll was even built. They knew.",
+   "it": "«Una per la mano che fu pagata.» La cantavano i traghettatori. Prima ancora che si costruisse il pedaggio. Sapevano."
+  },
+  {
+   "id": "cm-b3-03",
+   "who": "brannoc",
+   "en": "The rest of that year’s ledger is in the strongbox under the counting-room floor. Corin has the only key.",
+   "it": "Il resto del registro di quell’anno è nella cassaforte sotto il pavimento della sala dei conti. Corin ha l’unica chiave.",
+   "note": "b_strongbox"
+  },
+  {
+   "id": "cm-b3-04",
+   "who": "brannoc",
+   "en": "If the bridge was bought down, the charter was bought with it. And I’ve been collecting on it for eleven years.",
+   "it": "Se il ponte è stato comprato per farlo cadere, anche la carta è stata comprata. E io ci riscuoto da undici anni."
+  },
+  {
+   "id": "cm-b3-05",
+   "choice": [
+    {
+     "id": "cm-b3-c1",
+     "en": "“Take the page to the reeve.”",
+     "it": "«Porta la pagina al podestà.»",
+     "tag": {
+      "en": "he says why not",
+      "it": "dice perché no"
+     },
+     "goto": "reeve"
+    },
+    {
+     "id": "cm-b3-c2",
+     "en": "“Then stop collecting.”",
+     "it": "«Allora smetti di riscuotere.»",
+     "tag": {
+      "en": "he thinks about it",
+      "it": "ci pensa"
+     },
+     "set": {
+      "flag": {
+       "brannoc_stop": true
+      },
+      "mood": 1
+     },
+     "goto": "stop"
+    }
+   ]
+  },
+  {
+   "label": "reeve"
+  },
+  {
+   "id": "cm-b3-06",
+   "who": "brannoc",
+   "en": "The reeve dines at the toll-house. The page would be ash by the soup.",
+   "it": "Il podestà cena al casello. La pagina sarebbe cenere prima della minestra."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "stop"
+  },
+  {
+   "id": "cm-b3-07",
+   "who": "brannoc",
+   "en": "On Charter Night they’ll send me here, to you, with the new lease. We’ll see what my hands do.",
+   "it": "La Notte della Carta mi manderanno qui, da te, col nuovo affitto. Vedremo cosa fanno le mie mani."
+  }
+ ]
+}

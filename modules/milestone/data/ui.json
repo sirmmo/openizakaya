@@ -1,0 +1,159 @@
+{
+ "_about": "The Crooked Milestone’s own interface words; everything else comes from the engine’s lang/ui.json.",
+ "title.sub": {
+  "en": "An inn built around an old milestone, at a crossroads in any world.",
+  "it": "Una locanda costruita attorno a un vecchio miliario, a un crocevia di qualunque mondo."
+ },
+ "title.goal": {
+  "en": "Four evenings at the Crooked Milestone: seat people well, listen, and find out what the stone’s smooth face used to say.",
+  "it": "Quattro sere al Miliario Storto: fai sedere bene la gente, ascolta, e scopri cosa diceva la faccia liscia della pietra."
+ },
+ "title.year": {
+  "en": "An OpenIzakaya module for a tabletop evening, or four.",
+  "it": "Un modulo di OpenIzakaya per una serata al tavolo, o quattro."
+ },
+ "day.eve": {
+  "en": "Evening",
+  "it": "sera"
+ },
+ "goal.final": {
+  "en": "Tonight: Charter Night, the last evening.",
+  "it": "Stasera: la Notte della Carta, l’ultima sera."
+ },
+ "stage.stranger": {
+  "en": "a stranger",
+  "it": "uno sconosciuto"
+ },
+ "stage.familiar": {
+  "en": "a familiar face",
+  "it": "un volto noto"
+ },
+ "stage.regular": {
+  "en": "a regular",
+  "it": "un cliente fisso"
+ },
+ "stage.board": {
+  "en": "on the hook board",
+  "it": "sulla bacheca dei ganci"
+ },
+ "stage.friend": {
+  "en": "a friend of the house",
+  "it": "un amico della casa"
+ },
+ "topic.roads": {
+  "en": "roads",
+  "it": "le strade"
+ },
+ "topic.trade": {
+  "en": "trade",
+  "it": "i commerci"
+ },
+ "topic.weather": {
+  "en": "the weather",
+  "it": "il tempo"
+ },
+ "topic.music": {
+  "en": "music",
+  "it": "la musica"
+ },
+ "topic.faith": {
+  "en": "faith",
+  "it": "la fede"
+ },
+ "topic.law": {
+  "en": "the law",
+  "it": "la legge"
+ },
+ "topic.herbs": {
+  "en": "herbs",
+  "it": "le erbe"
+ },
+ "topic.maps": {
+  "en": "maps",
+  "it": "le mappe"
+ },
+ "topic.family": {
+  "en": "family",
+  "it": "la famiglia"
+ },
+ "tag.light": {
+  "en": "light",
+  "it": "leggero"
+ },
+ "tag.hearty": {
+  "en": "hearty",
+  "it": "sostanzioso"
+ },
+ "tag.sweet": {
+  "en": "sweet",
+  "it": "dolce"
+ },
+ "tag.warming": {
+  "en": "warming",
+  "it": "scalda"
+ },
+ "tag.savoury": {
+  "en": "savoury",
+  "it": "saporito"
+ },
+ "tag.cooling": {
+  "en": "cooling",
+  "it": "rinfresca"
+ },
+ "weather.clear": {
+  "en": "clear, {deg}°",
+  "it": "sereno, {deg}°"
+ },
+ "weather.storm": {
+  "en": "storm, {deg}°",
+  "it": "temporale, {deg}°"
+ },
+ "weather.rain": {
+  "en": "rain, {deg}°",
+  "it": "pioggia, {deg}°"
+ },
+ "weather.cold": {
+  "en": "a cold evening",
+  "it": "sera fredda"
+ },
+ "season.autumn": {
+  "en": "autumn",
+  "it": "autunno"
+ },
+ "sun.stall.baker": {
+  "en": "from the baker",
+  "it": "dal fornaio"
+ },
+ "sun.stall.market": {
+  "en": "from the market",
+  "it": "dal mercato"
+ },
+ "help.1": {
+  "en": "You are Wenna. The Crooked Milestone is open from half past five to eleven.",
+  "it": "Sei Wenna. Il Miliario Storto è aperto dalle cinque e mezza alle undici."
+ },
+ "help.2": {
+  "en": "Greet whoever comes in, seat them, take the order, choose how it is poured (warmed, from the cask, from the cellar), serve, bring the bill.",
+  "it": "Accogli chi entra, fallo sedere, prendi l’ordine, scegli come versarlo (scaldato, dalla botte, dalla cantina), servi, porta il conto."
+ },
+ "help.3": {
+  "en": "Neighbours talk. Listen, and what you hear goes in your notebook; two notes on one subject make a question.",
+  "it": "I vicini parlano. Ascolta: quel che senti va nel taccuino; due appunti sullo stesso argomento fanno una domanda."
+ },
+ "help.4": {
+  "en": "Getting someone drunk leads nowhere: the apple must counts as much as the mead.",
+  "it": "Ubriacare qualcuno non porta a niente: il mosto di mele vale quanto l’idromele."
+ },
+ "cr.1": {
+  "en": "The Crooked Milestone is an OpenIzakaya module. Everything in it is made up: the inn, its town, its people and its rumours.",
+  "it": "Il Miliario Storto è un modulo di OpenIzakaya. È tutto inventato: la locanda, la sua città, la sua gente e le sue voci."
+ },
+ "cr.2": {
+  "en": "Writing CC BY 4.0. Optional rules hints use the SRD 5.2.1 (CC BY 4.0): see CREDITS.md.",
+  "it": "Testi CC BY 4.0. I suggerimenti di regole facoltativi usano l’SRD 5.2.1 (CC BY 4.0): vedi CREDITS.md."
+ },
+ "cr.3": {
+  "en": "No bought art: every picture is the engine’s own stand-in drawing.",
+  "it": "Nessuna grafica comprata: ogni immagine è un disegno sostitutivo del motore."
+ }
+}

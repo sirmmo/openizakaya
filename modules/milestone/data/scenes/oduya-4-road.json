@@ -1,0 +1,47 @@
+{
+ "id": "oduya-4-road",
+ "cast": [
+  "oduya"
+ ],
+ "beat": "oduya-4",
+ "budget": 7,
+ "lines": [
+  {
+   "id": "cm-o4-01",
+   "who": "narr",
+   "en": "Oduya comes in with her old travelling pack, the straps oiled, a water skin tied on the side.",
+   "it": "Oduya entra col suo vecchio zaino da viaggio, le cinghie unte, un otre legato di lato."
+  },
+  {
+   "id": "cm-o4-02",
+   "who": "oduya",
+   "en": "I’ve been counting again. Two days down the Low Road, if the ford is low. It is low at summer’s end.",
+   "it": "Ho contato di nuovo. Due giorni giù per la Strada Bassa, se il guado è basso. A fine estate è basso."
+  },
+  {
+   "id": "cm-o4-03",
+   "who": "oduya",
+   "en": "I know where the bank is solid and where it only looks it. I’d want company that listens.",
+   "it": "So dove la riva è solida e dove lo sembra soltanto. Vorrei una compagnia che sa ascoltare."
+  },
+  {
+   "id": "cm-o4-04",
+   "who": "oduya",
+   "en": "And I want to see that ninth pier in daylight. I’ve owed it a look for thirty years.",
+   "it": "E voglio vedere quel nono pilone alla luce del giorno. Gli devo un’occhiata da trent’anni.",
+   "if": "flag:oduya_named"
+  },
+  {
+   "id": "cm-o4-05",
+   "who": "oduya",
+   "en": "First light, at the Mill Road gate. I won’t wait past the bell.",
+   "it": "Alla prima luce, alla porta della Strada del Mulino. Non aspetto oltre la campana."
+  },
+  {
+   "id": "cm-o4-06",
+   "who": "narr",
+   "en": "She leaves a worn caravan tally on the counter: a strip of horn with forty notches. “Keep it till I’m back.”",
+   "it": "Lascia sul banco una vecchia tacca di carovana: una striscia di corno con quaranta tacche. «Tienila finché torno.»"
+  }
+ ]
+}

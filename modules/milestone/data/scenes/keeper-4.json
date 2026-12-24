@@ -1,0 +1,111 @@
+{
+ "id": "keeper-4",
+ "cast": [
+  "wenna",
+  "joss"
+ ],
+ "budget": 10,
+ "lines": [
+  {
+   "id": "cm-k4-01",
+   "who": "narr",
+   "en": "Charter Night. Rain on the square, where the charter is read at midnight. The lease lies on the counter, unsigned.",
+   "it": "La Notte della Carta. Pioggia sulla piazza, dove a mezzanotte si legge la carta. L’affitto è sul banco, senza firma."
+  },
+  {
+   "id": "cm-k4-02",
+   "who": "joss",
+   "en": "Sign it, or don’t. The stew doesn’t care. I do.",
+   "it": "Firmalo, o non firmarlo. Allo stufato non importa. A me sì."
+  },
+  {
+   "id": "cm-k4-03",
+   "who": "wenna",
+   "en": "Aunt Bet kept this place forty years with the stone in the middle of it. I’d like to know whose ground it is.",
+   "it": "La zia Bet ha tenuto questo posto quarant’anni con la pietra nel mezzo. Vorrei sapere di chi è il terreno."
+  },
+  {
+   "id": "cm-k4-04",
+   "choice": [
+    {
+     "id": "cm-k4-c1",
+     "en": "Sign the lease tonight.",
+     "it": "Firmare l’affitto stasera.",
+     "tag": {
+      "en": "the inn is safe for a year",
+      "it": "la locanda è al sicuro per un anno"
+     },
+     "set": {
+      "flag": {
+       "wenna_lease": "signed"
+      }
+     },
+     "goto": "signed"
+    },
+    {
+     "id": "cm-k4-c2",
+     "en": "Wait until the charter is read.",
+     "it": "Aspettare che si legga la carta.",
+     "tag": {
+      "en": "she waits",
+      "it": "aspetta"
+     },
+     "set": {
+      "flag": {
+       "wenna_lease": "waiting"
+      }
+     },
+     "goto": "wait"
+    },
+    {
+     "id": "cm-k4-c3",
+     "en": "Put the lease in the fire.",
+     "it": "Mettere l’affitto nel fuoco.",
+     "tag": {
+      "en": "she refuses",
+      "it": "rifiuta"
+     },
+     "set": {
+      "flag": {
+       "wenna_lease": "refused"
+      }
+     },
+     "goto": "fire"
+    }
+   ]
+  },
+  {
+   "label": "signed"
+  },
+  {
+   "id": "cm-k4-05",
+   "who": "wenna",
+   "en": "One more year. In a year, a lot of things get counted.",
+   "it": "Un anno ancora. In un anno, si contano tante cose."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "wait"
+  },
+  {
+   "id": "cm-k4-06",
+   "who": "wenna",
+   "en": "Midnight, then. The stone has waited longer than that.",
+   "it": "A mezzanotte, allora. La pietra ha aspettato di più."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "fire"
+  },
+  {
+   "id": "cm-k4-07",
+   "who": "narr",
+   "en": "The paper curls, blackens and goes up the chimney. Joss nods once and stirs the stew.",
+   "it": "La carta si arriccia, annerisce e sale su per il camino. Joss annuisce una volta e mescola lo stufato."
+  }
+ ]
+}

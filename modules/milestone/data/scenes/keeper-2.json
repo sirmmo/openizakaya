@@ -1,0 +1,87 @@
+{
+ "id": "keeper-2",
+ "cast": [
+  "wenna",
+  "kit"
+ ],
+ "budget": 9,
+ "lines": [
+  {
+   "id": "cm-k2-01",
+   "who": "narr",
+   "en": "The storm comes down the North Road like a cart without a driver. Rain runs down the milestone’s smooth face.",
+   "it": "Il temporale scende per la Strada del Nord come un carro senza cocchiere. La pioggia cola sulla faccia liscia del miliario."
+  },
+  {
+   "id": "cm-k2-02",
+   "who": "kit",
+   "en": "Weather did that, Joss says. Wore the face smooth. A hundred years of rain through the roof.",
+   "it": "L’ha fatto il tempo, dice Joss. Ha consumato la faccia. Cent’anni di pioggia dal tetto.",
+   "note": "k_worn"
+  },
+  {
+   "id": "cm-k2-03",
+   "who": "narr",
+   "en": "Kit hums while she wipes the tables: an old ferry tune from the river towns, half the words missing.",
+   "it": "Kit canticchia mentre pulisce i tavoli: una vecchia aria del traghetto dei paesi del fiume, con metà delle parole che mancano."
+  },
+  {
+   "id": "cm-k2-04",
+   "who": "kit",
+   "en": "“…nine for the drowned, and one for the stone, and one for the hand that was paid…” I don’t know the rest.",
+   "it": "«…nove per gli annegati, e una per la pietra, e una per la mano che fu pagata…» Il resto non lo so.",
+   "note": "k_song"
+  },
+  {
+   "id": "cm-k2-05",
+   "choice": [
+    {
+     "id": "cm-k2-c1",
+     "en": "Run a thumb along the smooth face.",
+     "it": "Passare il pollice sulla faccia liscia.",
+     "tag": {
+      "en": "Wenna looks closer",
+      "it": "Wenna guarda meglio"
+     },
+     "set": {
+      "flag": {
+       "wenna_chisel": true
+      }
+     },
+     "goto": "look"
+    },
+    {
+     "id": "cm-k2-c2",
+     "en": "“Let it be, Kit. Bar the yard door.”",
+     "it": "«Lascia stare, Kit. Sbarra la porta del cortile.»",
+     "tag": {
+      "en": "the storm first",
+      "it": "prima il temporale"
+     },
+     "goto": "storm"
+    }
+   ]
+  },
+  {
+   "label": "look"
+  },
+  {
+   "id": "cm-k2-06",
+   "who": "wenna",
+   "en": "Rain doesn’t leave straight lines. These are a chisel’s. Someone took this face off on purpose.",
+   "it": "La pioggia non lascia righe dritte. Queste sono di uno scalpello. Qualcuno ha tolto questa faccia apposta."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "storm"
+  },
+  {
+   "id": "cm-k2-07",
+   "who": "wenna",
+   "en": "And put the big pot on. Whoever the storm brings in will be wet through.",
+   "it": "E metti su la pentola grande. Chiunque porti il temporale sarà fradicio."
+  }
+ ]
+}

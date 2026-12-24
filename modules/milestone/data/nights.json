@@ -1,0 +1,5 @@
+{
+ "_about": "The clock: the doors open at half past five and close at eleven; last orders at half past ten; the oatcakes come out from half past nine. No evening is written by hand: the four are built from the calendar, the regulars' arcs and the events.",
+ "clock": { "open": 0, "lastOrders": 300, "close": 330, "closingFrom": 240 },
+ "nights": []
+}
