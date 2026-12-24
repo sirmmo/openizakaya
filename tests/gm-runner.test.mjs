@@ -167,6 +167,20 @@ test('the suggestion keeps the evening alive without flooding it', () => {
   if (n.for) assert.notEqual(n.for, 'ada');
 });
 
+test('the board and the questions a character can ask: what a player may see', () => {
+  const T = tavern();
+  T.dispatch({ c: 'open', evening: 1 });
+  const b = T.board();
+  assert.equal(b.title, 'The Crooked Milestone');
+  assert.ok(b.menu.length >= 8 && b.menu.every((x) => x.id && x.name && x.coins && typeof x.price === 'number'));
+  assert.ok(b.menu.some((x) => x.options.length && x.options.every((o) => o.id && o.name)));
+  assert.ok(b.menu.some((x) => !x.alcohol), 'alcohol-free drinks on the board');
+  assert.deepEqual(b.areas.map((a) => a.id), G.areas.map((a) => a.id));
+  assert.deepEqual(b.party.map((p) => p.id), ['ada', 'ben', 'cai']);
+  assert.deepEqual(T.asks('ada'), []);
+  assert.deepEqual(T.asks('nobody'), []);
+});
+
 test('four evenings replay identically from the log, and the GM layer never reaches the players', () => {
   const T = tavern({ system: 'srd-5.2.1' });
   const outs = [];
@@ -187,8 +201,8 @@ test('four evenings replay identically from the log, and the GM layer never reac
   walk(gmOnly);
   const player = [];
   for (const r of outs) { player.push(...r.table); for (const v of Object.values(r.private)) player.push(...v); }
-  for (const pc of ['ada', 'ben', 'cai']) player.push(overhearText(T, pc), notebookText(T, pc), billText(T, pc));
-  player.push(roomText(T));
+  for (const pc of ['ada', 'ben', 'cai']) player.push(overhearText(T, pc), notebookText(T, pc), billText(T, pc), JSON.stringify(T.asks(pc)));
+  player.push(roomText(T), JSON.stringify(T.board()));
   const all = player.join('\n');
   for (const s of secret) assert.ok(!all.includes(s), `GM-only text reached the players: ${s.slice(0, 60)}…`);
   assert.ok(!/\b(true|half|false) — /.test(all), 'no truth tags for the players');

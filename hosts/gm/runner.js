@@ -14,6 +14,7 @@
 //   T.overhear('ada');  T.dispatch({ c: 'listen', pc: 'ada', conv: 'conv-oduya-pell' });
 //   T.nextBeat();  T.gmView();  T.notebook('ada');  T.bill('ada');
 //   const again = replayTavern(content, gm, T.save());          // the same tavern, byte for byte
+//   T.board();  T.asks('ada');                                   // what a player's own screen may show
 //
 // Commands (plain JSON, all in T.log; the state is rebuilt from { seed, party, commands } alone):
 //   open {evening?}                  an evening opens (the next one by default)
@@ -90,6 +91,7 @@ export function createTavern(content, gm, opts = {}) {
     // queries (they change nothing and are not logged)
     room: () => roomView(T), overhear: (pc) => overhearView(T, pc), notebook: (pc) => notebookView(T, pc), bill: (pc) => billView(T, pc),
     gmView: () => gmViewOf(T), nextBeat: () => suggest(T), scene: () => sceneView(T), summary: () => summaryOf(T),
+    board: () => boardView(T), asks: (pc) => asksView(T, pc),
     save: () => clone(log),
   };
   return T;
@@ -736,6 +738,28 @@ function billView(T, pc) {
   const lines = (T.tabs[pc] || []).filter((x) => !x.paid).map((x) => ({ item: x.item, name: tx(T, C.items.get(x.item).name), option: x.option, to: x.to, price: x.price, coins: coins(T, x.price) }));
   const total = lines.reduce((s, x) => s + x.price, 0);
   return { pc, name: pcName(T, pc), lines, total, coins: coins(T, total) };
+}
+
+/** What every player may see of the house (TABLE): the board with its prices, the places to sit,
+ *  the party. For a player's own screen (a Tabula sheet, integrations/openizakaya.md). */
+function boardView(T) {
+  const C = T.content;
+  const menu = C.menu.items.filter((x) => !x.offmenu && !x.special).map((it) => ({
+    id: it.id, kind: it.kind || null, name: tx(T, it.name), sub: tx(T, it.sub) || null, price: it.price, coins: coins(T, it.price), alcohol: !!it.alcohol,
+    options: it.options ? C.options.filter((o) => it.options === true || (Array.isArray(it.options) && it.options.includes(o.id))).map((o) => ({ id: o.id, name: tx(T, o.name) })) : [],
+  }));
+  return {
+    title: tx(T, C.M.title), lang: T.log.lang, menu,
+    areas: T.gm.areas.map((a) => ({ id: a.id, name: tx(T, a.name), about: tx(T, a.about), seats: a.seats.slice(), outside: !!a.outside })),
+    party: T.party.map((p) => ({ id: p.id, name: p.name })),
+  };
+}
+
+/** The questions that character can ask now (a join made, the person seated here), as the
+ *  players call that person (FOR that player). */
+function asksView(T, pc) {
+  if (!T.E || !T.party.some((p) => p.id === pc)) return [];
+  return T.L.questions(byOf(T, pc)).map((q) => ({ join: q.join, who: seenAs(T, q.who), text: tx(T, T.content.joins.find((j) => j.id === q.join)) }));
 }
 
 function sceneView(T) {
